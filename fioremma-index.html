@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FiorEmma — Floral Artisanry in Milano</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="styles/fioremma-hero-video.css" rel="stylesheet" type="text/css">
+    <link href="styles/christmas-style.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+
+<!-- HEADER & NAVIGATION -->
+<header id="siteHeader" class="website-header">
+    <div class="container-header">
+
+<!-- Hamburger menu for mobile -->
+        <input type="checkbox" id="menuToggle" class="menu-toggle" aria-hidden="true">
+        <label for="menuToggle" class="hamburger" tabindex="0">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <!-- FiorEmma logo to the left -->
+        <div class="logo-wrapper">
+            <a href="fioremma-index.html" aria-label="FiorEmma Home">
+                <img src="images/logo-fioremma.png" alt="Logo FiorEmma" class="site-logo" title="Logo FiorEmma - Remember to bloom">
+                <div class="logo-text-group">
+                    <span class="logo-title">FiorEmma</span>
+                    <span class="logo-subtitle">Remember to bloom</span>
+                </div>
+            </a>
+        </div>
+
+        <!-- search bar in the centre, see Javascript Runsearch function at the end of body -->
+        <div class="header-search">
+            <input type="text" id="siteSearchInput" placeholder="What are you looking for?" aria-label="Search">
+            <button type="button" id="siteSearchBtn" aria-label="Search">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+            </button>
+        </div>
+
+        <!--search button for mobile-->
+        <button type="button" id="mobileSearchBtn" class="mobile-search-btn" aria-label="Cerca">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+        </button>
+
+        <nav class="nav-menu" aria-label="Main navigation">
+            <ul>
+                <li><a href="fioremma-index.html">Home</a></li>
+                <li><a href="fioremma-index.html#collections">Collections</a></li>
+                <li><a href="services-stub.html">Services</a></li>
+                <li><a href="fioremma-index.html#workshop">Events &amp; Workshop</a></li>
+                <li><a href="gallery-stub.html">Gallery</a></li>
+                <li><a href="fioremma-index.html#philosophy">Our Philosophy</a></li>
+                <li><a href="fioremma-index.html#contacts">Contacts</a></li>
+            </ul>
+        </nav> 
+    </div>
+</header>
+
+
+<a href="#workshop" class="ticker-banner">
+    <div class="ticker-track">
+        <span>JOIN OUR WINTER WREATH WORKSHOP • 5-6 DECEMBER 2026 • BOOK YOUR SPOT &nbsp;&nbsp;—&nbsp;&nbsp; </span>
+        <span>JOIN OUR WINTER WREATH WORKSHOP • 5-6 DECEMBER 2026 • BOOK YOUR SPOT &nbsp;&nbsp;—&nbsp;&nbsp; </span>
+        <span>JOIN OUR WINTER WREATH WORKSHOP • 5-6 DECEMBER 2026 • BOOK YOUR SPOT &nbsp;&nbsp;—&nbsp;&nbsp; </span>
+        <span>JOIN OUR WINTER WREATH WORKSHOP • 5-6 DECEMBER 2026 • BOOK YOUR SPOT &nbsp;&nbsp;—&nbsp;&nbsp; </span>
+    </div>
+</a>
+
+
+
+<section id="home" class="hero-section">
+    <video src="images/hero-video-hands.mp4" 
+           poster="images/hero-video-poster.jpg" 
+           preload="auto"
+           autoplay
+           muted
+           loop
+           playsinline
+           class="hero-video">
+        Il tuo browser non supporta il tag video.
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <span class="hero-location">MILAN - SINCE 2025</span>
+        <h1 class="hero-title">FiorEmma</h1>
+        <p class="hero-tagline">Plants & Flowers</p>
+        <p class="hero-description">
+            Signature floral arrangements for life's most precious moments. <br> Each creation is a unique work of art, crafted with artisanal love.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#collections" class="btn-primary">DISCOVER COLLECTIONS</a>
+            <a href="#contacts" class="btn-secondary">BOOK AN APPOINTMENT</a>
+        </div>
+    </div>
+</section>
+
+<hr class="section-divider">
+
+
+<section id="philosophy" class="philosophy-section">
+    <div class="philosophy-container">
+        <div class="philosophy-media-column">
+            <figure class="philosophy-card philosophy-card--team">
+                <img src="images/emma-raffa.jpg" alt="FiorEmma staff: Emma and Raffaella" class="philosophy-img">
+                <figcaption>Emma &amp; Raffaella — Two generations, one shared love for botanical storytelling.</figcaption>
+            </figure>
+
+            <figure class="philosophy-card philosophy-card--mascot">
+                <img src="images/miuccia-cat.jpeg" alt="Miuccia, the FiorEmma boutique mascot cat" class="philosophy-img">
+                <figcaption> Every floral boutique needs a muse, ours is Miuccia (our Creative Director).</figcaption>
+            </figure>
+        </div>
+        
+        <div class="philosophy-content">
+            <span class="section-subtitle">OUR PHILOSOPHY</span>
+            <h2 class="section-title">Beauty lies in <br><span>simple things</span></h2>
+
+            <p class="philosophy-text philosophy-text-lead">
+                Every composition stems from a precise gesture: choosing the right flower at the exact right moment. Seasonality guides our every creation, turning nature into visual poetry.
+            </p>
+
+            <p class="pullquote">
+                “The earth laughs in flowers.” <br><small>— Ralph Waldo Emerson</small>
+            </p>
+
+            <p class="philosophy-text">
+                We are the first within Bareggio to bring a new way of experiencing floral design: <strong>stabilized flowers</strong>, a technique that preserves the softness and vibrancy of fresh flowers forever, with no water or maintenance required. So that the memory remains indelible.
+            </p>
+
+            <p class="philosophy-text">
+                In our boutique, we personally select every single stem from the finest growers to guarantee freshness and beauty in every detail—from the rose to the sprig of eucalyptus.
+            </p>
+        </div>
+    </div>
+</section>
+
+
+
+ 
+<section id="workshop" class="workshop-section">
+    <div class="workshop-container">   
+        <div class="workshop-image-wrapper">
+            <img src="images/natale-speziato2.jpeg" alt="Wreath Workshop" class="workshop-img">
+            <img src="images/wreath2.jpeg" alt="Woodland Whisper wreath"  class="secondary-image">
+        </div>         
+
+        <div class="workshop-content">
+            <span class="section-subtitle">WHAT'S ON</span>
+            <h2 class="section-title">Winter Wreath Workshop</h2>
+            <img id="snowflake-icon" src="images/christmas-outline-snowflake-svgrepo-com.svg" alt="Snowflake Illustration">
+            
+            <p class="workshop-intro">
+                Delve into a world of natural perfumes and colors: pine, cinnamon and orange are only few of the ingredients you will encounter as you join our hands-on workshop to create your own seasonal wreath. Learn the art of floral arrangement and take home a beautiful piece of nature, while tasting Christmas handmade cookies and tea.
+            </p>
+
+            <div class="workshop-details">
+                <div class="detail-item">
+                    <span class="detail-label">DATES</span>
+                    <span class="detail-value">5 - 6 December 2026</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">LOCATION</span>
+                    <span class="detail-value">FiorEmma Boutique, Bareggio</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">PRICE</span>
+                    <span class="detail-value">€40 <small>/ participant (all included)</small></span>
+                </div>
+            </div>
+
+            <a href="booking-stub.html" class="btn-third">BOOK YOUR SPOT</a>
+        </div>
+    </div>
+</section>
+
+
+<section id="collections" class="collections-section">
+    <div class="collections-header">
+        <div class="collections-heading-group">
+            <h1 class="collections-title">Explore Our Collections</h1>
+            <p class="collections-subtitle">through our gallery</p>
+        </div>
+
+        <a href="collections.html" target="_blank" class="discover-all-btn">Discover All</a>
+    </div>
+
+    <div id="collectionsCarousel" class="carousel slide" data-bs-ride="false" data-bs-interval="false">
+        <div class="carousel-inner">
+        
+   <!--only the first 4 cards-->
+   <div class="carousel-item active">
+      <div class="collections-container">
+        <div class="collection-card">
+            <div class="collections-photo custom-card-image">
+                <img src="images/carousel/bouquet.jpeg" alt="Garden Style Bouquet" class="primary-image">
+                <img src="images/carousel/bouquet-2.jpeg" alt="Autumn bouquet" class="secondary-image">
+            </div>
+            <p class="tag">Garden Style Bouquets</p>
+            <h2>Romantic</h2>
+            <p class="mood">Capturing in a fresh-flowers-bouquet the very essence of a vibrant garden in full bloom.</p>
+        </div>
+
+        <div class="collection-card">
+            <div class="collections-photo custom-card-image">
+                <img src="images/carousel/wedding.jpeg" alt="Wedding Bouquet" class="primary-image">
+                <img src="images/carousel/wedding2.jpeg" alt="Wedding" class="secondary-image">
+            </div>
+            <p class="tag">Weddings</p>
+            <h3>Celebrating love</h3>
+            <p class="mood">Your most beautiful days, in love...and in bloom</p>
+        </div>
+        
+        <div class="collection-card">
+            <div class="collections-photo custom-card-image">
+                <img src="images/carousel/stabilized.jpeg" alt="Stabilized Flowers Composition" class="primary-image">
+                <img src="images/carousel/composition.jpeg" alt="Stabilized wreath" class="secondary-image">
+            </div>
+            <p class="tag">Stabilized Flowers and Plants</p>
+            <h3>Eternity</h3>
+            <p class="mood">The softness and freshness of fresh flowers captured for eternity in evergreen floral compositions</p>
+        </div>
+
+        <div class="collection-card">
+            <div class="collections-photo custom-card-image">
+                <img src="images/carousel/kokedama.jpeg" alt="Hanging Kokedama" class="primary-image">
+                <img src="images/carousel/kokedama-2.jpeg" alt="Kokedamas" class="secondary-image">
+            </div>
+            <p class="tag">Kokedama</p>
+            <h3>The Japanese art of hanging gardens</h3>
+            <p class="mood">Fascinating, green spheres as guardians of your favourite plants</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 2: four other cards -->
+            <div class="carousel-item">
+                <div class="collections-container collections-container--four">
+                    <div class="collection-card">
+                        <div class="collections-photo custom-card-image">
+                            <img src="images/carousel/laurea.jpeg" alt="Graduation Laurel Crown and Bouquet" class="primary-image">
+                            <img src="images/carousel/graduation.jpeg" alt="Graduation floral composition" class="secondary-image">
+                        </div>
+                        <p class="tag">Graduation Milestones</p>
+                        <h3>Crowned in Bloom</h3>
+                        <p class="mood">Handcrafted laurel crowns and celebratory bouquets to honour every academic milestone</p>
+                    </div>
+
+                    <div class="collection-card">
+                        <div class="collections-photo custom-card-image">
+                            <img src="images/carousel/stabilizzato-2.jpeg" alt="Bespoke Floral Gifts" class="primary-image">
+                            <img src="images/carousel/autumn-wreath.jpeg" alt="Botanical gift selection" class="secondary-image">
+                        </div>
+                        <p class="tag">Custom &amp; Wreaths</p>
+                        <h3>Wreaths</h3>
+                        <p class="mood">Artisanal circles of nature, crafted to welcome every season at your doorstep</p>
+                    </div>
+
+                    <div class="collection-card">
+                        <div class="collections-photo custom-card-image">
+                            <img src="images/carousel/anniversary.jpeg" alt="Proposals/Anniversary flowers with ring" class="primary-image">
+                            <img src="images/carousel/event.jpeg" alt="Floral details for sacraments" class="secondary-image">
+                        </div>
+                        <p class="tag">Ceremonies & Events</p>
+                        <h3>Proposals and love stories</h3>
+                        <p class="mood">Refined floral details for anniversaries, sacraments and family milestones with understated grace</p>
+                    </div>
+
+                    <div class="collection-card">
+                        <div class="collections-photo custom-card-image">
+                            <img src="images/carousel/funeral2.jpeg" alt="Floral coffin" class="primary-image">
+                            <img src="images/carousel/funeral.jpeg" alt="Funeral composition" class="secondary-image">
+                        </div>
+                        <p class="tag">Farewell</p>
+                        <h3>Memorial tributes</h3>
+                        <p class="mood">Sobriety, grace and quiet botanical compositions crafted to accompany a final farewell with respect and tenderness</p>
+                    </div>
+                </div>
+        </div>
+
+        </div>
+
+        <!-- Bootstrap buttons -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#collectionsCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#collectionsCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+</section>
+
+<div class="flourish-divider" aria-hidden="true">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 2641.465 318.75" enable-background="new 0 0 2641.465 318.75" xml:space="preserve">
+<g>
+	<path enable-background="new    " d="M1742.073,193.971c-8.155,0.553-8.818,14.018-1.059,15.756
+		c7.902,1.975,16.151,0.774,24.195,1.027c268.657-0.016,537.314-0.016,805.971,0c7.68-0.19,15.487,0.758,23.057-0.759
+		c3.856-0.743,6.542-4.551,6.495-8.344c-0.095-5.547-5.452-8.613-10.541-8.107c-272.876,0.047-545.769,0-818.661,0.031
+		C1761.732,193.829,1751.855,192.849,1742.073,193.971z"/>
+	<path enable-background="new    " d="M899.392,193.971c8.155,0.553,8.818,14.018,1.059,15.756
+		c-7.902,1.975-16.151,0.774-24.195,1.027c-268.657-0.016-537.314-0.016-805.971,0c-7.68-0.19-15.487,0.758-23.057-0.759
+		c-3.856-0.743-6.542-4.551-6.495-8.344c0.095-5.547,5.452-8.613,10.541-8.107c272.877,0.047,545.769,0,818.661,0.031
+		C879.733,193.829,889.61,192.849,899.392,193.971z"/>
+	<path enable-background="new    " d="M1686.018,201.383c-0.743,12.169,12.943,22.757,24.448,17.969
+		c9.166-2.845,14.35-13.117,11.805-22.251c-1.849-7.017-8.233-12.88-15.614-13.275
+		C1696.274,182.008,1685.939,190.874,1686.018,201.383z M1713.753,198.997c2.781,6.4-4.488,14.176-11.141,12.564
+		c-4.488-0.996-8.076-5.373-7.933-10.003c0.458-4.757,4.536-8.676,9.071-9.592C1708.079,191.996,1712.331,194.856,1713.753,198.997z
+		"/>
+	<path enable-background="new    " d="M955.447,201.383c0.743,12.169-12.943,22.757-24.448,17.969
+		c-9.166-2.845-14.35-13.117-11.805-22.251c1.849-7.017,8.233-12.88,15.614-13.275C945.191,182.008,955.526,190.874,955.447,201.383
+		z M927.712,198.997c-2.781,6.4,4.488,14.176,11.141,12.564c4.488-0.996,8.076-5.373,7.933-10.003
+		c-0.458-4.757-4.536-8.676-9.071-9.592C933.386,191.996,929.134,194.856,927.712,198.997z"/>
+	<path enable-background="new    " d="M1320.732,237.401c4.371-0.255,8.733-0.635,13.076-1.14
+		c48.453-4.931,94.441-23.974,135.798-49.085c20.544-12.248,38.845-27.845,59.326-40.204c20.323-12.406,43.127-22.077,67.212-22.82
+		c26.044,0.49,51.298,16.056,63.213,39.255c9.071,17.463,9.925,38.371,4.804,57.161c-3.003,11.695-8.36,23.184-17.399,31.433
+		c-8.518,7.743-20.228,11.426-31.654,11.015c-15.456,0.442-32.223-5.705-40.694-19.264c-9.751-15.092-5.784-38.276,10.193-47.489
+		c11.22-6.653,25.349-4.757,36.632,0.695c5.484,2.544,6.795,9.055,10.857,13.085c1.264-4.156,2.876-8.55,1.596-12.864
+		c-1.849-6.827-7.286-12.137-13.417-15.361c-9.466-5.184-20.876-5.816-31.259-3.414c-14.681,3.572-26.455,16.325-29.236,31.117
+		c-1.896,10.92-0.616,22.709,5.294,32.27c7.886,13.702,23.531,21.461,38.908,22.773c11.173,0.268,22.725,1.011,33.408-2.971
+		c16.246-5.373,29.015-19.027,34.578-35.052c6.306-18.3,6.59-38.702,0.379-57.066c-7.791-23.231-27.214-41.673-50.223-49.686
+		c-12.089-4.788-25.396-4.425-38.133-3.366c-30.643,4.694-57.619,21.477-82.019,39.73c-15.329,11.726-30.991,23.073-47.694,32.823
+		c-40.599,23.794-86.317,41.083-133.545,43.728c-47.228-2.644-92.947-19.933-133.545-43.728
+		c-16.704-9.751-32.365-21.098-47.694-32.823c-24.4-18.253-51.376-35.036-82.019-39.73c-12.738-1.059-26.044-1.422-38.134,3.366
+		c-23.01,8.012-42.432,26.455-50.223,49.686c-6.211,18.364-5.926,38.766,0.379,57.066c5.563,16.025,18.332,29.679,34.578,35.052
+		c10.683,3.983,22.235,3.24,33.408,2.971c15.377-1.312,31.022-9.071,38.908-22.773c5.91-9.561,7.191-21.35,5.294-32.27
+		c-2.781-14.792-14.555-27.545-29.236-31.117c-10.383-2.402-21.793-1.77-31.259,3.414c-6.132,3.224-11.568,8.534-13.417,15.361
+		c-1.28,4.314,0.332,8.708,1.596,12.864c4.062-4.03,5.373-10.541,10.857-13.085c11.284-5.452,25.412-7.348,36.632-0.695
+		c15.977,9.213,19.944,32.397,10.193,47.489c-8.471,13.559-25.238,19.706-40.694,19.264c-11.426,0.411-23.136-3.272-31.654-11.015
+		c-9.039-8.249-14.397-19.738-17.399-31.433c-5.12-18.79-4.267-39.698,4.804-57.161c11.916-23.199,37.169-38.766,63.213-39.255
+		c24.084,0.743,46.889,10.414,67.212,22.82c20.481,12.358,38.782,27.956,59.326,40.204c41.357,25.111,87.345,44.154,135.798,49.085
+		C1312,236.766,1316.361,237.146,1320.732,237.401z M1320.732,221.02c23.825-0.755,48.012-9.056,64.959-26.211
+		c14.539-15.14,24.495-34.23,40.441-48.09c8.076-7.601,17.716-13.101,26.834-19.264c-9.751-0.901-19.296-3.461-29.094-3.998
+		c-14.871-0.158-30.295,0.427-44.012,6.827c-20.339,9.15-34.847,27.419-55.201,36.506c-1.296,0.53-2.605,1.027-3.926,1.493
+		c-1.321-0.466-2.63-0.964-3.926-1.493c-20.355-9.087-34.862-27.355-55.201-36.506c-13.717-6.401-29.141-6.985-44.012-6.827
+		c-9.798,0.537-19.343,3.097-29.094,3.998c9.119,6.163,18.758,11.663,26.834,19.264c15.945,13.859,25.901,32.95,40.441,48.09
+		C1272.72,211.964,1296.907,220.264,1320.732,221.02z M1320.732,178.946c6.04-1.938,11.825-4.583,17.09-8.174
+		c18.158-11.6,31.038-30.516,51.361-38.813c18.174-6.716,38.228-7.933,56.987-2.908c-13.259,8.455-26.186,17.668-36.996,29.189
+		c-14.745,15.772-28.035,34.372-48.564,43.112c-12.601,5.464-26.157,8.587-39.879,9.44c-13.721-0.853-27.278-3.975-39.879-9.44
+		c-20.529-8.739-33.819-27.34-48.564-43.112c-10.81-11.521-23.737-20.734-36.996-29.189c18.759-5.025,38.813-3.809,56.987,2.908
+		c20.323,8.297,33.203,27.213,51.361,38.813C1308.907,174.364,1314.693,177.009,1320.732,178.946z M1320.732,161.979
+		c11.662-8.17,20.736-20.059,25.671-33.433c7.286-19.659,6.416-43.839-7.269-60.558c-4.911-6.165-11.296-10.88-18.402-14.036
+		c-7.106,3.156-13.491,7.87-18.402,14.036c-13.686,16.72-14.555,40.899-7.269,60.558
+		C1299.997,141.919,1309.07,153.809,1320.732,161.979z M1320.732,57.922c8.436,4.271,15.62,10.925,19.982,19.437
+		c6.084,10.73,6.701,23.5,5.405,35.51c-2.426,16.99-11.841,32.882-25.387,43.352c-13.546-10.47-22.961-26.362-25.387-43.352
+		c-1.296-12.01-0.679-24.78,5.405-35.51C1305.112,68.847,1312.296,62.193,1320.732,57.922z"/>
+	<path enable-background="new    " d="M1529.28,230.477c-3.145-7.617-10.588-12.152-17.304-16.277
+		c-21.745-12.437-48.532-12.011-71.921-4.789c-12.532,4.03-25.175,8.803-35.684,16.957c31.212-0.806,59.263,14.681,89.178,20.892
+		c9.166,1.691,18.948,1.422,27.624-2.149C1526.752,242.914,1531.682,236.609,1529.28,230.477z M1495.698,238.047
+		c-26.692-4.804-52.531-15.74-80.044-14.95c17.225-6.543,35.605-10.841,54.095-10.636c18.648,0.727,38.671,6.669,50.792,21.682
+		C1513.161,238.695,1504.121,239.359,1495.698,238.047z"/>
+	<path enable-background="new    " d="M1112.185,230.477c3.145-7.617,10.588-12.152,17.304-16.277
+		c21.745-12.437,48.532-12.011,71.921-4.789c12.532,4.03,25.175,8.803,35.684,16.957c-31.212-0.806-59.263,14.681-89.178,20.892
+		c-9.166,1.691-18.948,1.422-27.624-2.149C1114.713,242.914,1109.782,236.609,1112.185,230.477z M1145.767,238.047
+		c26.692-4.804,52.531-15.74,80.044-14.95c-17.225-6.543-35.605-10.841-54.095-10.636c-18.648,0.727-38.671,6.669-50.792,21.682
+		C1128.304,238.695,1137.343,239.359,1145.767,238.047z"/>
+</g>
+</svg>
+
+</div>
+
+<!-- REVIEWS AND TESTIMONIALS -->
+<section id="reviews" class="reviews-section">
+
+        <div class="review-header-box">
+            <p class="review-top-text">Our floral universe would not exist without you!<br>
+                 We would love to hear your thoughts!</p>
+            <a href="https://g.page/r/CeO93KDPjHg5EAE/review" target="_blank" rel="noopener" class="btn-third">Write a Review</a>
+        </div>
+
+        <div class="reviews-heading-center">
+            <span class="section-subtitle">TESTIMONIALS</span>
+            <h2 class="section-title">What Our Customers Say</h2>
+            <div class="reviews-divider" aria-hidden="true"></div>
+        </div>
+
+        <div id="reviewsCarousel" class="carousel slide reviews-carousel" data-bs-ride="false" data-bs-interval="false">
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <div class="review-card mx-auto">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">"FiorEmma is an Eden. The founder, Emma, is a special girl, a true artist who actually knows the game and embellishes it with her empathy. She's a flower"</p>
+                        <div class="review-meta">
+                            <span class="review-author">— Silvia L.</span>
+                            <span class="review-tag">Atelier &amp; Blooms</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="review-card mx-auto">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">"The winter wreath workshop was a delightful experience. I learned so much and created a beautiful wreath to take home."</p>
+                        <div class="review-meta">
+                            <span class="review-author">— Marco L.</span>
+                            <span class="review-tag">Floral Workshop</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="review-card mx-auto">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">"I love the seasonal bouquets from FiorEmma. They always brighten up my home and bring joy!"</p>
+                        <div class="review-meta">
+                            <span class="review-author">— Sofia M.</span>
+                            <span class="review-tag">Seasonal Bouquets</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="carousel-indicators review-indicators">
+                <button type="button" data-bs-target="#reviewsCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Review 1"></button>
+                <button type="button" data-bs-target="#reviewsCarousel" data-bs-slide-to="1" aria-label="Review 2"></button>
+                <button type="button" data-bs-target="#reviewsCarousel" data-bs-slide-to="2" aria-label="Review 3"></button>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#reviewsCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#reviewsCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+</section>
+
+<!--COME VISIT US-->
+<section id="contacts" class="contact-section">
+    <img src="images/shop.jpg" alt="Shop" class="contact-bg">
+
+    <div class="contact-content">
+        <div class="contact-box">
+            <h2 class="contact-title">Step into our blooming universe!</h2>
+        </div>
+
+        <div class="contact-info">
+            <div class="contact-block">
+            <p class="contact-text">
+                <span class="contact-label">Address</span>
+                <p class="contact-text">Via IV Novembre, 57 — Bareggio (MI)</p>
+                <div class="contact-map-frame">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2797.690191038527!2d8.995207011539593!3d45.476044470953624!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4786ec8ef2a38d01%3A0x39788ccfa0dcbde3!2sFiorEmma!5e0!3m2!1sit!2sit!4v1796118554804!5m2!1sit!2sit" width="600" height="450" style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="strict-origin-when-cross-origin">
+                    </iframe>
+                </div>
+            </div>
+
+            <div class="contact-block contact-hours-wrapper">
+                <span class="contact-label">Opening Hours</span>
+                <ul class="hours-list">
+                    <li class="hours-row">
+                        <span class="hours-day">Monday</span>
+                        <span class="hours-time">09:00  12:00 / 16:00  19:00</span>
+                    </li>
+                    <li class="hours-row">
+                        <span class="hours-day">Tuesday</span>
+                        <span class="hours-time">09:00  12:00 / 16:00  19:00</span>
+                    </li>
+                    <li class="hours-row">
+                        <span class="hours-day">Wednesday</span>
+                        <span class="hours-time">09:00  12:00 / 16:00  19:00</span>
+                    </li>
+                    <li class="hours-row">
+                        <span class="hours-day">Thursday</span>
+                        <span class="hours-time">09:00  12:00 / 16:00  19:00</span>
+                    </li>
+                    <li class="hours-row">
+                        <span class="hours-day">Friday</span>
+                        <span class="hours-time">09:00  12:00 / 16:00  19:00</span>
+                    </li>
+                    <li class="hours-row">
+                        <span class="hours-day">Saturday</span>
+                        <span class="hours-time">09:00  13:00</span>
+                    </li>
+                    <li class="hours-row">
+                        <span class="hours-day">Sunday</span>
+                        <span class="hours-time">Closed</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<hr class="contact-divider">
+
+<!-- WHATSAPP ICON -->
+<div class="whatsapp-icon">
+    <a href="https://api.whatsapp.com/send?phone=393272126975">
+        <img src="images/social/whatsapp.png" alt="WhatsApp">
+    </a>
+</div>
+
+<!-- FOOTER -->
+    <footer class="site-footer">
+  <div class="footer-grid">
+    
+     <!-- Column 1: Brand & Info -->
+    <div class="footer-col">
+      <h3 class="footer-brand">FiorEmma</h3>
+      <p class="footer-tagline">Remember to bloom — Botanical studio &amp; floral design in Bareggio (MI).</p>
+
+      <div class="footer-hours">
+        <p><strong>Tue – Fri:</strong> 09:00 – 12:00 / 16:00 – 19:00</p>
+        <p><strong>Saturday:</strong> 09:00 – 13:00</p>
+        <p><strong>Mon &amp; Sun:</strong> Closed</p>
+      </div>
+
+      <p class="footer-phone">
+        <strong>Tel:</strong> <a href="tel:029013398">+39 02 9013398</a>
+      </p>
+      
+      <div class="social-media-button">
+        <a href="https://www.instagram.com/fioremma_/" target="_blank" rel="noopener noreferrer">
+          <img src="images/social/instagram.svg" alt="Instagram icon" height="20" width="20">
+          Instagram
+        </a>
+      </div>
+    
+    </div>
+
+    <!-- Column 2: links -->
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <ul class="footer-links">
+        <li><a href="fioremma-index.html#collections">Collections</a></li>
+        <li><a href="booking-stub.html">Events &amp; Workshop</a></li>
+        <li><a href="gallery-stub.html">Gallery</a></li>
+        <li><a href="fioremma-index.html#philosophy">Our Philosophy</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3: Newsletter -->
+    <div class="footer-col">
+      <h4>Seasonal Newsletter</h4>
+      <p>Receive previews of seasonal collections and upcoming workshops.</p>
+      <form id="newsletter-form" class="newsletter-form">
+        <label for="newsletter-email" class="visually-hidden">Email address</label>
+        <input type="email" id="newsletter-email" placeholder="Your email address" required>
+        <button type="submit">Join</button>
+      </form>
+      <p id="newsletter-msg" class="newsletter-msg" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <!-- Copyright and credits -->
+  <div class="footer-bottom">
+    <p>&copy; 2026 FiorEmma. All rights reserved.</p>
+    <p class="footer-credits">Photography by <strong>Daniela Reina</strong> · Web design by Greta Bertocchi</p>
+    <button type="button" id="christmasToggleBtn" class="christmas-toggle-btn" aria-pressed="false">
+      Christmas Mode
+    </button>
+  </div>
+</footer>
+
+<script src="scripts/search-function.js"></script>
+<script src="scripts/header-scroll-function.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js">
+</script>
+<script src="scripts/newsletter-submit.js"></script>
+<script src="scripts/christmas-script.js">
+</script>
+</body>
+</html>
+
+<!--Ascolto dell'evento di scorrimento (window.addEventListener('scroll', ...)):
+Il browser monitora costantemente se l'utente sta muovendo la rotellina del mouse o trascinando la pagina verso il basso o verso l'alto.
+
+Controllo della posizione verticale (window.scrollY):
+La funzione misura a quanti pixel dall'inizio della pagina si trova attualmente la visuale dell'utente.
+
+Condizione di attivazione (if / else):
+
+    Se l'utente scende di oltre 50 pixel (window.scrollY > 50), lo script seleziona l'header tramite il suo ID (siteHeader) e gli aggiunge dinamicamente una classe CSS chiamata .scrolled. Questa classe applica lo sfondo semi-trasparente e l'ombra delicata.
+
+    Se l'utente torna in cima alla pagina (tornando sotto i 50 pixel), la classe .scrolled viene rimossa automaticamente, facendo tornare la barra completamente trasparente sopra l'immagine della hero section.-->
