@@ -11,8 +11,20 @@ A modular, seasonal website for **FiorEmma**, an independent floral boutique fou
 - **Limit:** Social grids lack structured info on **workshops, custom bouquets, and bookings**.
 - **Goal:** Translate the boutique's calm, tactile identity into an interactive web hub.
 
-<img src="pitch%20deck/color-palette.png" alt="FiorEmma Color Palette" width="48%" />
 <img src="pitch%20deck/fioremma-moodboard.png" alt="FiorEmma Moodboard" width="48%" />
+<img src="pitch%20deck/fioremma-instagram.jpeg" alt="FiorEmma Instagram profile" width="48%" />
+
+---
+
+## Visual Identity: Palette & Typography
+
+- **Primary / Base:** Warm ivory (`#FAF8F5`) and deep botanical green (`#3C4A43`) for calm legibility and structure
+- **Secondary / Supporting:** Sage green (`#96BEA0`) and soft floral tones (`#D9A2A9`) to echo natural arrangements
+- **Accent:** Terracotta (`#C85A32`) for highlights, tags, pullquotes, and key visual cues
+- **Typography:** Editorial and tactile pairing of **Playfair Display**, **Cormorant Garamond**, **Special Elite**, and **IBM Plex Mono**
+
+<img src="pitch%20deck/color-palette.png" alt="FiorEmma Color Palette" width="48%" />
+<img src="pitch%20deck/typography.png" alt="FiorEmma Typography" width="48%" />
 
 ---
 
@@ -21,7 +33,7 @@ A modular, seasonal website for **FiorEmma**, an independent floral boutique fou
 - **Mission:** Turn flower arrangements into lasting everyday memories with artisanal care.
 - **Vision:** Become a recognizable botanical hub in the Milan area without losing local warmth.
 - **Values:** Craft over mass production, clear and accessible interaction.
- 
+
 ---
 
 ## Website Architecture & User Flow
@@ -46,16 +58,16 @@ Modular structure combining section anchors (`fioremma-index.html`) and connecte
 - **Desktop:** Flexbox single-row bar (`display: flex`)
 - **Compact (`≤ 1024px`):** 3-column CSS Grid & collapsible drawer
 - **Scroll Feedback:** `position: sticky` + `.scrolled` state toggled via JS
-- 
+
 ---
 
 ## Hero section
 
 **The hero sets mood and immediate clarity.**
 
-- **Desktop**: full visual impact with full-viewport video
-- **Mobile**: legibility and vertical rhythm
-- **Fix applied**: `min-height: auto` + gradient overlay
+- **Desktop:** Full visual impact with full-viewport video
+- **Mobile:** Legibility and vertical rhythm
+- **Fix applied:** `min-height: auto` + gradient overlay
 
 ---
 
@@ -84,21 +96,20 @@ Curated placeholders for sections in expansion.
 Tested through DevTools; the layout adapts cleanly across screen sizes.
 
 - **≤ 1024px:** 3-column header grid and menu
-- **≤ 760px:** stacked sections and mobile tuning
-- **≤ 576px:** compact contacts and spacing
+- **≤ 760px:** Stacked sections and mobile tuning
+- **≤ 576px:** Compact contacts and spacing
 
 Same content, adapted layout across devices.
+
 <img src="pitch%20deck/desktop-view.png" alt="Desktop layout view" width="48%" />
 <img src="pitch%20deck/mobile-view.png" alt="Mobile layout view" width="48%" />
 
+<img src="screen%20code/media-query-screen.png" alt="Media query 1024px" width="80%" />
+
+<img src="screen%20code/media-query-screen-760.png" alt="Media query 760px" width="48%" />
+<img src="screen%20code/media-query-screen-576.png" alt="Media query 576px" width="48%" />
+
 ---
-
-<img src="screen%20code/media-query-screen.png" alt="Media query 1024px" width="65%" />
-
-<img src="screen%20code/media-query-screen-760.png" alt="Media query 760px" width="45%" />
-<img src="screen%20code/media-query-screen-576.png" alt="Media query 576px" width="45%" />
----
-
 
 ## JavaScript for User Interactivity
 
@@ -108,15 +119,11 @@ Lightweight scripts handle feedback, state, and navigation.
 - **Seasonal Theme:** `body.season-christmas` toggle with 30-day cookie persistence
 - **Dynamic UI:** Scroll-triggered header (`.scrolled`) and instant site search
 
----
-
 ### Scroll State & Booking Validation
 
 <img src="screen%20code/header-scrolled-screen.png" alt="Header scrolled JavaScript code" width="85%" />
 
 <img src="screen%20code/booking-submit-screen.png" alt="Booking form validation and confirmation code" width="85%" />
-
----
 
 ---
 
@@ -137,7 +144,7 @@ Switching theme from the footer felt disconnected from the hero change.
 - **Problem:** Users did not see the updated hero after clicking in the footer but needed to scroll manually up
 - **Solution:** Smooth automatic scroll back to top (`prefers-reduced-motion` aware)
 
-![scroll behaviour](screen%20code/scrolling-code.png)
+![Scroll behaviour](screen%20code/scrolling-code.png)
 
 ---
 
@@ -151,9 +158,8 @@ Controls overlapped images and lacked visual contrast.
 <img src="screen%20code/before-code-arrows.png" alt="Gallery carousel before styling the external controls" width="48%" />
 <img src="screen%20code/after-code-arrows.png" alt="Gallery carousel after moving arrows outside and updating contrast" width="48%" />
 
----
-
 **Results:**
+
 <img src="screen%20code/before-arrows.png" alt="Before transformation" width="48%" />
 <img src="screen%20code/after-arrows.png" alt="After transformation" width="48%" />
 
@@ -163,11 +169,11 @@ Controls overlapped images and lacked visual contrast.
 
 Connecting social discovery with direct boutique interaction.
 
-- **Instagram:** already established and continously growing presence (reels, posts, stories) monitored through Meta Business Suite
+- **Instagram:** Already established and continuously growing presence (reels, posts, stories) monitored through Meta Business Suite
 - **WhatsApp API & Newsletter:** Direct inquiries, bookings, and seasonal updates
 - **Local Collaborations:** Community initiatives in Bareggio (*Nuove Energie*, *Gelateria della Lety*)
 
-<img src="images/social/whatsapp.png" alt="Whatsapp API" width="18%" />
+<img src="images/social/whatsapp.png" alt="WhatsApp API" width="18%" />
 <img src="pitch%20deck/fioremma-instagram.jpeg" alt="Instagram profile screenshot" width="48%" />
 
 ---
