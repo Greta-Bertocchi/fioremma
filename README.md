@@ -1,88 +1,193 @@
 # FiorEmma - Botanical Artisanry in Bareggio
 
 ### Technical Presentation
-Web Communication project: responsive brand website and seasonal showcase for FiorEmma floral boutique
----
-
-## "Remember to bloom": The FiorEmma identity
-
-A botanical boutique established in 2025 by a young florist, Emma, and her mother, Raffaella, in Bareggio, the outskirts of Milan.
-
-**More than a flower shop**:
-
-- A friendly space blending nature, human sensitivity, and storytelling
-- A recognizable place-to-be: a quiet, natural world built around genuine human connection
-- A digital showcase growing out of an initial Instagram presence
-- Designed for interactivity and clearness
+A modular, seasonal website for **FiorEmma**, an independent floral boutique founded in 2025 by **Emma** and **Raffaella** in Bareggio (Milan).
 
 ---
 
-![Concept and mood reference](images/concept.jpeg)
+## From Instagram to Digital Boutique: The FiorEmma identity
+
+- **Context:** Active Instagram community built around seasonal blooms, stabilized arrangements, and shop life.
+- **Limit:** Social grids lack structured info on **workshops, custom bouquets, and bookings**.
+- **Goal:** Translate the boutique's calm, tactile identity into an interactive web hub.
+
+<img src="pitch%20deck/color-palette.png" alt="FiorEmma Color Palette" width="48%" />
+<img src="pitch%20deck/fioremma-moodboard.png" alt="FiorEmma Moodboard" width="48%" />
 
 ---
 
-## Mission
+## Brand Context: Mission, Vision & Values
 
-- **Shaping Emotions**: Giving form to feelings and messages through floral craftsmanship when words fall short.
-- **Sartorial Creation**: Crafting unique pieces with meticulous care, from hanging kokedamas to custom-tailored arrangements, stem by stem.
-- **Human Connection**: Creating an offline environment in a lively setting where people can step into a quiet, natural universe, surrounded by a welcoming atmosphere and genuine face-to-face interaction.
+- **Mission:** Turn flower arrangements into lasting everyday memories with artisanal care.
+- **Vision:** Become a recognizable botanical hub in the Milan area without losing local warmth.
+- **Values:** Craft over mass production, clear and accessible interaction.
+ 
+---
+
+## Website Architecture & User Flow
+
+Modular structure combining section anchors (`fioremma-index.html`) and connected stub views (`services-stub.html`, `gallery-stub.html`, `booking-stub.html`).
+
+**Objective:** Expand FiorEmma's Instagram presence into a cohesive, interactive website.
+
+- **Shared Foundation:** Common header, footer, scripts, WhatsApp API, three-color palette, Flexbox shell, and unified `#thank-you-banner`
+- **1. Atmosphere (`Hero` + `Philosophy`):** Full-viewport desktop video + gradient overlay
+- **2. Craft (`Workshop` + `Collections`):** Hover image-swap cards + hybrid collections (Bootstrap 5 carousel on desktop, `scroll-snap` track on mobile)
+- **3. Action (`Reviews` + `Contacts` + `Stubs`):** Social proof, direct contacts, and dedicated expansion pages
+
+*Home · Collections · Services · Events & Workshop · Gallery · Our philosophy · Contacts*
 
 ---
 
-## Vision
+## Header & Navigation
 
-- **Redefining the Flower Shop**: Transforming FiorEmma into a benchmark for mindful lifestyle, slow beauty, and deep connection with nature.
-- **Experiential Community**: Building a space for shared learning and slowing down through recurring workshops and community events.
-- **Coherent Digital Growth**: Expanding the brand's online presence through a lightweight web stub and an omnichannel strategy while preserving its local, artisanal soul.
+**Navigation connects sections and dedicated views**
+
+- **Desktop:** Flexbox single-row bar (`display: flex`)
+- **Compact (`≤ 1024px`):** 3-column CSS Grid & collapsible drawer
+- **Scroll Feedback:** `position: sticky` + `.scrolled` state toggled via JS
+- 
+---
+
+## Hero section
+
+**The hero sets mood and immediate clarity.**
+
+- **Desktop**: full visual impact with full-viewport video
+- **Mobile**: legibility and vertical rhythm
+- **Fix applied**: `min-height: auto` + gradient overlay
 
 ---
 
-## Values
+## Cards & Sections: Interactivity
 
-- **Slow Living**: Respecting natural cycles by offering seasonal flowers and a relaxed, restorative customer experience.
-- **Artisanal Authenticity**: Rejecting mass production in favor of unique, handmade creations crafted with dedication by Emma and Raffaella.
-- **Emotional Sensitivity**: Putting human stories and authentic gestures at the center—such as handwritten dedication notes accompanying every bouquet.
-- **Social Responsibility**: Translating the beauty of nature into concrete support by partnering with local charities like *Il Cuore nel Mondo*.
+**Concise information on the very same home page**
 
----
-
-### Website Architecture
-
-A project of expansion in informative and more interactive terms further from Instagram presence
-
-
-- **Multi-Page Ready Structure**: Designed around a fixed top navigation bar linking the core brand areas (*Home*, *Services*, *Events*, *Collections*, *About Us*).
-- **Homepage Prototype**: The current release serves as a fully functional homepage prototype, showcasing visual identity, layout responsiveness, and core interaction patterns.
-- **Scalability**: The modular navigation and CSS architecture are structured to expand seamlessly into a complete multi-page website in future iterations.
-- **Clear Interface & Visual Hierarchy**: Intentional spacing, typographic contrast, and uncluttered sections guide the user effortlessly through the brand narrative and key calls to action.
-- **Brand Identity**: three-color-structure and loyalty towards distinctive color palette and moodboard
-
-![Color palette](....)
-![Moodboard](...)
+- **Carousels:** Restyled Bootstrap 5 `#collectionsCarousel` and `#reviewsCarousel` on desktop; horizontal `scroll-snap` track on mobile
+- **Visual Hierarchy:** CSS Grid cards with hover image swap across philosophy, collections, and workshops
+- **Mobile Flow:** Single-column stacking and tuned spacing
 
 ---
 
-## Social Presence
+## Stub pages
 
--Instagram: already established and continously-growing presence (reels, posts, stories) monitored through Meta Business Suite
-- Whatsapp API on website and Instagram's in-bio feature for reservations, information requests, pick-ups
-- Newsletter with seasonal flowers alert, tips, events
-- Collaboration with local businesses (e.g.: Nuove Energie Bareggio and La Gelateria della Lety - an ice cream
-- and a flower for mother's day)
+Curated placeholders for sections in expansion.
+
+- `booking-stub.html`, `gallery-stub.html`, `services-stub.html`
+- Shared header, footer, scripts, and WhatsApp API
+- Consistent visual identity with `fioremma-index.html`
 
 ---
+
+## Design & Responsiveness
+
+Tested through DevTools; the layout adapts cleanly across screen sizes.
+
+- **≤ 1024px:** 3-column header grid and menu
+- **≤ 760px:** stacked sections and mobile tuning
+- **≤ 576px:** compact contacts and spacing
+
+Same content, adapted layout across devices.
+<img src="pitch%20deck/desktop-view.png" alt="Desktop layout view" width="48%" />
+<img src="pitch%20deck/mobile-view.png" alt="Mobile layout view" width="48%" />
+
+---
+
+<img src="screen%20code/media-query-screen.png" alt="Media query 1024px" width="65%" />
+
+<img src="screen%20code/media-query-screen-760.png" alt="Media query 760px" width="45%" />
+<img src="screen%20code/media-query-screen-576.png" alt="Media query 576px" width="45%" />
+---
+
+
+## JavaScript for User Interactivity
+
+Lightweight scripts handle feedback, state, and navigation.
+
+- **Newsletter & Booking:** Form validation, `preventDefault()`, and timed alerts
+- **Seasonal Theme:** `body.season-christmas` toggle with 30-day cookie persistence
+- **Dynamic UI:** Scroll-triggered header (`.scrolled`) and instant site search
+
+---
+
+### Scroll State & Booking Validation
+
+<img src="screen%20code/header-scrolled-screen.png" alt="Header scrolled JavaScript code" width="85%" />
+
+<img src="screen%20code/booking-submit-screen.png" alt="Booking form validation and confirmation code" width="85%" />
+
+---
+
+---
+
+## User Testing: Real Feedback
+
+Testing navigation with real users to uncover fixing opportunities
+
+- **Goal:** Evaluate clarity, affordance, and intuitive flow
+- **Method:** Observed tasks with family and friends across devices
+- **Outcome:** Targeted CSS and JavaScript refinements
+
+---
+
+## UX Fix 1: Christmas Mode Scroll
+
+Switching theme from the footer felt disconnected from the hero change.
+
+- **Problem:** Users did not see the updated hero after clicking in the footer but needed to scroll manually up
+- **Solution:** Smooth automatic scroll back to top (`prefers-reduced-motion` aware)
+
+![scroll behaviour](screen%20code/scrolling-code.png)
+
+---
+
+## UX Fix 2: Gallery Carousel Arrows
+
+Controls overlapped images and lacked visual contrast.
+
+- **Problem:** Low affordance and obstructed floral photos
+- **Solution:** Moved arrows outside frame (`.fioremma-carousel`) with dark high-contrast
+
+<img src="screen%20code/before-code-arrows.png" alt="Gallery carousel before styling the external controls" width="48%" />
+<img src="screen%20code/after-code-arrows.png" alt="Gallery carousel after moving arrows outside and updating contrast" width="48%" />
+
+---
+
+**Results:**
+<img src="screen%20code/before-arrows.png" alt="Before transformation" width="48%" />
+<img src="screen%20code/after-arrows.png" alt="After transformation" width="48%" />
+
+---
+
+## Omnichannel Ecosystem
+
+Connecting social discovery with direct boutique interaction.
+
+- **Instagram:** already established and continously growing presence (reels, posts, stories) monitored through Meta Business Suite
+- **WhatsApp API & Newsletter:** Direct inquiries, bookings, and seasonal updates
+- **Local Collaborations:** Community initiatives in Bareggio (*Nuove Energie*, *Gelateria della Lety*)
+
+<img src="images/social/whatsapp.png" alt="Whatsapp API" width="18%" />
+<img src="pitch%20deck/fioremma-instagram.jpeg" alt="Instagram profile screenshot" width="48%" />
+
+---
+
 ## Future Improvements
 
-Possible next steps for future iterations.
+Next steps to evolve the website into a fully functioning and active one
 
-### Technical & UX Enhancements
-- **Full Multi-Page Expansion**: implementing "services" and "gallery" pages
-- **Persistent User Preferences & Dynamic Banner**: Expanding JavaScript cookie/localStorage logic to remember user interactions (such as dismissing the seasonal banner or retaining the chosen seasonal theme across pages)
-- **SEO optimization**
-- **Interactive Booking & Contact Validation**: Adding client-side form validation and micro-interactions for workshop reservations and custom bouquet inquiries.
-- **Catalogue section**: an always-updated catalogue
+- **Full Multi-Page & Catalogue:** Complete *Services*, *Gallery*, and live floral catalogue
+- **Dynamic Workshop Booking:** Real-time calendar availability and full validation
+- **Multi-Season & Bilingual (IT/EN):** Extend `body.season-christmas` into a CSS custom-architecture to support additional botanical seasons (e.g., Spring Blooms, Autumn Foliage) through CSS custom properties
 
-### Brand & Content Evolution
-- **Seasonal Theme Engine**: Extending the `body.season-christmas` architecture to support additional botanical seasons (e.g., Spring Blooms, Autumn Foliage) through CSS custom properties
-- **Dynamic Workshop Calendar**: Integrating an interactive schedule for recurring events in Bareggio with real-time seat availability indicators
-- **Multilingual Support (IT/EN)**: Introducing a lightweight language toggle to serve both the local Bareggio community and international visitors
+---
+
+## Lessons Learned
+
+- What feels intuitive to the developer can confuse a real user
+- CSS specificity and mobile breakpoints require section-by-section care
+- Interactivity needs to be implemented to show product quality
+
+---
+
+## THANK YOU!

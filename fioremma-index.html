@@ -14,7 +14,7 @@
 <header id="siteHeader" class="website-header">
     <div class="container-header">
 
-<!-- Hamburger menu for mobile -->
+        <!-- CSS mobile menu toggle: hidden checkbox, hamburger menu for mobile -->
         <input type="checkbox" id="menuToggle" class="menu-toggle" aria-hidden="true">
         <label for="menuToggle" class="hamburger" tabindex="0">
             <span></span>
@@ -22,7 +22,7 @@
             <span></span>
         </label>
 
-        <!-- FiorEmma logo to the left -->
+        <!-- Logo & tagline wrapped together to be eventually clicked as home link-->
         <div class="logo-wrapper">
             <a href="fioremma-index.html" aria-label="FiorEmma Home">
                 <img src="images/logo-fioremma.png" alt="Logo FiorEmma" class="site-logo" title="Logo FiorEmma - Remember to bloom">
@@ -33,7 +33,7 @@
             </a>
         </div>
 
-        <!-- search bar in the centre, see Javascript Runsearch function at the end of body -->
+       <!-- Desktop search bar: triggers JS Run search (hidden below 1024px) -->
         <div class="header-search">
             <input type="text" id="siteSearchInput" placeholder="What are you looking for?" aria-label="Search">
             <button type="button" id="siteSearchBtn" aria-label="Search">
@@ -44,7 +44,7 @@
             </button>
         </div>
 
-        <!--search button for mobile-->
+        <!-- Compact mobile search button (shown only at <= 1024px) -->
         <button type="button" id="mobileSearchBtn" class="mobile-search-btn" aria-label="Cerca">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                 <circle cx="11" cy="11" r="8"></circle>
@@ -52,6 +52,7 @@
             </svg>
         </button>
 
+        <!--Navigation: mix of internal anchor links and multi-page stubs links-->
         <nav class="nav-menu" aria-label="Main navigation">
             <ul>
                 <li><a href="fioremma-index.html">Home</a></li>
@@ -77,8 +78,9 @@
 </a>
 
 
-
+<!-- HERO SECTION: Full-viewport visual entry point-->
 <section id="home" class="hero-section">
+    <!-- Default video-->
     <video src="images/hero-video-hands.mp4" 
            poster="images/hero-video-poster.jpg" 
            preload="auto"
@@ -87,9 +89,10 @@
            loop
            playsinline
            class="hero-video">
-        Il tuo browser non supporta il tag video.
+        Your browser does not support video.
     </video>
-
+    
+    <!-- Alternative seasonal video: toggled via CSS when body has .season-christmas -->
     <video src="images/christmas-video.mp4"
            poster="images/hero-video-poster.jpg" 
            preload="auto"
@@ -98,11 +101,14 @@
            loop
            playsinline
            class="hero-video-christmas">
-        Il tuo browser non supporta il tag video.
+        Your browser does not support video.
     </video>   
 
+    <!-- From left to right radient overlays to guarantee text contrast over video media -->
     <div class="hero-overlay"></div>
     <div class="hero-overlay-christmas"></div>
+
+    <!--content and CTAs -->
     <div class="hero-content">
         <div class="wreath-decoration">
             <img src="images/decoration.png">
@@ -113,6 +119,8 @@
         <p class="hero-description">
             Signature floral arrangements for life's most precious moments. <br> Each creation is a unique work of art, crafted with artisanal love.
         </p>
+
+        <!-- Announcing newsletter feedback-->
         <div id="thank-you-banner" class="hero-newsletter-msg" role="status" aria-live="polite">
         <span id="thank-you-text"></span>
         </div>
@@ -206,7 +214,8 @@
     </div>
 </section>
 
-
+<!-- COLLECTIONS SECTION: displays a Bootstrap 2-slide carousel on desktop (> 760px)
+     and a horizontal scroll-snap gallery of all 8 cards on mobile (<= 760px) -->
 <section id="collections" class="collections-section">
     <div class="collections-header">
         <div class="collections-heading-group">
@@ -214,15 +223,119 @@
             <p class="collections-subtitle">through our gallery</p>
         </div>
 
-        <a href="collections.html" target="_blank" class="discover-all-btn">Discover All</a>
+<a href="gallery-stub.html" target="_blank" class="discover-all-btn">Discover All</a>
     </div>
 
-    <div id="collectionsCarousel" class="carousel slide" data-bs-ride="false" data-bs-interval="false">
+    <!-- Desktop carousel (> 760px): hidden on mobile via CSS (.collections-desktop-carousel) -->
+    <div id="collectionsCarousel" class="carousel slide collections-desktop-carousel" data-bs-ride="false" data-bs-interval="false">
         <div class="carousel-inner">
-        
-   <!--only the first 4 cards-->
-   <div class="carousel-item active">
-      <div class="collections-container">
+
+            <!-- Slide 1: first 4 collection cards arranged in a 4-column grid -->
+            <div class="carousel-item active">
+                <div class="collections-container">
+                    <div class="collection-card">
+                        <div class="collections-photo custom-card-image">
+                            <img src="images/carousel/bouquet.jpeg" alt="Garden Style Bouquet" class="primary-image">
+                            <img src="images/carousel/bouquet-2.jpeg" alt="Autumn bouquet" class="secondary-image">
+                        </div>
+                        <p class="tag">Garden Style Bouquets</p>
+                        <h2>Romantic</h2>
+                        <p class="mood">Capturing in a fresh-flowers-bouquet the very essence of a vibrant garden in full bloom.</p>
+                    </div>
+
+                    <div class="collection-card">
+                        <div class="collections-photo custom-card-image">
+                            <img src="images/carousel/wedding.jpeg" alt="Wedding Bouquet" class="primary-image">
+                            <img src="images/carousel/wedding2.jpeg" alt="Wedding" class="secondary-image">
+                        </div>
+                        <p class="tag">Weddings</p>
+                        <h2>Celebrating love</h2>
+                        <p class="mood">Your most beautiful days, in love...and in bloom</p>
+                    </div>
+
+                    <div class="collection-card">
+                        <div class="collections-photo custom-card-image">
+                            <img src="images/carousel/stabilized.jpeg" alt="Stabilized Flowers Composition" class="primary-image">
+                            <img src="images/carousel/composition.jpeg" alt="Stabilized wreath" class="secondary-image">
+                        </div>
+                        <p class="tag">Stabilized Flowers and Plants</p>
+                        <h2>Eternity</h2>
+                        <p class="mood">The softness and freshness of fresh flowers captured for eternity in evergreen floral compositions</p>
+                    </div>
+
+                    <div class="collection-card">
+                        <div class="collections-photo custom-card-image">
+                            <img src="images/carousel/kokedama.jpeg" alt="Hanging Kokedama" class="primary-image">
+                            <img src="images/carousel/kokedama-2.jpeg" alt="Kokedamas" class="secondary-image">
+                        </div>
+                        <p class="tag">Kokedama</p>
+                        <h2>The Japanese art of hanging gardens</h2>
+                        <p class="mood">Fascinating, green spheres as guardians of your favourite plants</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2: remaining 4 collection cards arranged in a 4-column grid -->
+            <div class="carousel-item">
+                <div class="collections-container collections-container--four">
+                    <div class="collection-card">
+                        <div class="collections-photo custom-card-image">
+                            <img src="images/carousel/laurea.jpeg" alt="Graduation Laurel Crown and Bouquet" class="primary-image">
+                            <img src="images/carousel/graduation.jpeg" alt="Graduation floral composition" class="secondary-image">
+                        </div>
+                        <p class="tag">Graduation Milestones</p>
+                        <h2>Crowned in Bloom</h2>
+                        <p class="mood">Handcrafted laurel crowns and celebratory bouquets to honour every academic milestone</p>
+                    </div>
+
+                    <div class="collection-card">
+                        <div class="collections-photo custom-card-image">
+                            <img src="images/carousel/stabilizzato-2.jpeg" alt="Bespoke Floral Gifts" class="primary-image">
+                            <img src="images/carousel/autumn-wreath.jpeg" alt="Botanical gift selection" class="secondary-image">
+                        </div>
+                        <p class="tag">Custom &amp; Wreaths</p>
+                        <h2>Wreaths</h2>
+                        <p class="mood">Artisanal circles of nature, crafted to welcome every season at your doorstep</p>
+                    </div>
+
+                    <div class="collection-card">
+                        <div class="collections-photo custom-card-image">
+                            <img src="images/carousel/anniversary.jpeg" alt="Proposals/Anniversary flowers with ring" class="primary-image">
+                            <img src="images/carousel/event.jpeg" alt="Floral details for sacraments" class="secondary-image">
+                        </div>
+                        <p class="tag">Ceremonies &amp; Events</p>
+                        <h2>Proposals and love stories</h2>
+                        <p class="mood">Refined floral details for anniversaries, sacraments and family milestones with understated grace</p>
+                    </div>
+
+                    <div class="collection-card">
+                        <div class="collections-photo custom-card-image">
+                            <img src="images/carousel/funeral2.jpeg" alt="Floral coffin" class="primary-image">
+                            <img src="images/carousel/funeral.jpeg" alt="Funeral composition" class="secondary-image">
+                        </div>
+                        <p class="tag">Farewell</p>
+                        <h2>Memorial tributes</h2>
+                        <p class="mood">Sobriety, grace and quiet botanical compositions crafted to accompany a final farewell with respect and tenderness</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Bootstrap buttons -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#collectionsCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#collectionsCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+<!-- Mobile track (<= 760px): all 8 cards in a single-card horizontal scroll-snap row -->
+    <div id="collectionsMobileTrack" class="collections-mobile-track" aria-label="Collections mobile gallery">
         <div class="collection-card">
             <div class="collections-photo custom-card-image">
                 <img src="images/carousel/bouquet.jpeg" alt="Garden Style Bouquet" class="primary-image">
@@ -239,17 +352,17 @@
                 <img src="images/carousel/wedding2.jpeg" alt="Wedding" class="secondary-image">
             </div>
             <p class="tag">Weddings</p>
-            <h3>Celebrating love</h3>
+            <h2>Celebrating love</h2>
             <p class="mood">Your most beautiful days, in love...and in bloom</p>
         </div>
-        
+
         <div class="collection-card">
             <div class="collections-photo custom-card-image">
                 <img src="images/carousel/stabilized.jpeg" alt="Stabilized Flowers Composition" class="primary-image">
                 <img src="images/carousel/composition.jpeg" alt="Stabilized wreath" class="secondary-image">
             </div>
             <p class="tag">Stabilized Flowers and Plants</p>
-            <h3>Eternity</h3>
+            <h2>Eternity</h2>
             <p class="mood">The softness and freshness of fresh flowers captured for eternity in evergreen floral compositions</p>
         </div>
 
@@ -259,71 +372,50 @@
                 <img src="images/carousel/kokedama-2.jpeg" alt="Kokedamas" class="secondary-image">
             </div>
             <p class="tag">Kokedama</p>
-            <h3>The Japanese art of hanging gardens</h3>
+            <h2>The Japanese art of hanging gardens</h2>
             <p class="mood">Fascinating, green spheres as guardians of your favourite plants</p>
         </div>
-      </div>
-    </div>
 
-    <!-- SLIDE 2: four other cards -->
-            <div class="carousel-item">
-                <div class="collections-container collections-container--four">
-                    <div class="collection-card">
-                        <div class="collections-photo custom-card-image">
-                            <img src="images/carousel/laurea.jpeg" alt="Graduation Laurel Crown and Bouquet" class="primary-image">
-                            <img src="images/carousel/graduation.jpeg" alt="Graduation floral composition" class="secondary-image">
-                        </div>
-                        <p class="tag">Graduation Milestones</p>
-                        <h3>Crowned in Bloom</h3>
-                        <p class="mood">Handcrafted laurel crowns and celebratory bouquets to honour every academic milestone</p>
-                    </div>
-
-                    <div class="collection-card">
-                        <div class="collections-photo custom-card-image">
-                            <img src="images/carousel/stabilizzato-2.jpeg" alt="Bespoke Floral Gifts" class="primary-image">
-                            <img src="images/carousel/autumn-wreath.jpeg" alt="Botanical gift selection" class="secondary-image">
-                        </div>
-                        <p class="tag">Custom &amp; Wreaths</p>
-                        <h3>Wreaths</h3>
-                        <p class="mood">Artisanal circles of nature, crafted to welcome every season at your doorstep</p>
-                    </div>
-
-                    <div class="collection-card">
-                        <div class="collections-photo custom-card-image">
-                            <img src="images/carousel/anniversary.jpeg" alt="Proposals/Anniversary flowers with ring" class="primary-image">
-                            <img src="images/carousel/event.jpeg" alt="Floral details for sacraments" class="secondary-image">
-                        </div>
-                        <p class="tag">Ceremonies & Events</p>
-                        <h3>Proposals and love stories</h3>
-                        <p class="mood">Refined floral details for anniversaries, sacraments and family milestones with understated grace</p>
-                    </div>
-
-                    <div class="collection-card">
-                        <div class="collections-photo custom-card-image">
-                            <img src="images/carousel/funeral2.jpeg" alt="Floral coffin" class="primary-image">
-                            <img src="images/carousel/funeral.jpeg" alt="Funeral composition" class="secondary-image">
-                        </div>
-                        <p class="tag">Farewell</p>
-                        <h3>Memorial tributes</h3>
-                        <p class="mood">Sobriety, grace and quiet botanical compositions crafted to accompany a final farewell with respect and tenderness</p>
-                    </div>
-                </div>
+        <div class="collection-card">
+            <div class="collections-photo custom-card-image">
+                <img src="images/carousel/laurea.jpeg" alt="Graduation Laurel Crown and Bouquet" class="primary-image">
+                <img src="images/carousel/graduation.jpeg" alt="Graduation floral composition" class="secondary-image">
+            </div>
+            <p class="tag">Graduation Milestones</p>
+            <h2>Crowned in Bloom</h2>
+            <p class="mood">Handcrafted laurel crowns and celebratory bouquets to honour every academic milestone</p>
         </div>
 
+        <div class="collection-card">
+            <div class="collections-photo custom-card-image">
+                <img src="images/carousel/stabilizzato-2.jpeg" alt="Bespoke Floral Gifts" class="primary-image">
+                <img src="images/carousel/autumn-wreath.jpeg" alt="Botanical gift selection" class="secondary-image">
+            </div>
+            <p class="tag">Custom &amp; Wreaths</p>
+            <h2>Wreaths</h2>
+            <p class="mood">Artisanal circles of nature, crafted to welcome every season at your doorstep</p>
         </div>
 
-        <!-- Bootstrap buttons -->
-        <button class="carousel-control-prev" type="button" data-bs-target="#collectionsCarousel" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Previous</span>
-        </button>
+        <div class="collection-card">
+            <div class="collections-photo custom-card-image">
+                <img src="images/carousel/anniversary.jpeg" alt="Proposals/Anniversary flowers with ring" class="primary-image">
+                <img src="images/carousel/event.jpeg" alt="Floral details for sacraments" class="secondary-image">
+            </div>
+            <p class="tag">Ceremonies &amp; Events</p>
+            <h2>Proposals and love stories</h2>
+            <p class="mood">Refined floral details for anniversaries, sacraments and family milestones with understated grace</p>
+        </div>
 
-        <button class="carousel-control-next" type="button" data-bs-target="#collectionsCarousel" data-bs-slide="next">
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Next</span>
-        </button>
+        <div class="collection-card">
+            <div class="collections-photo custom-card-image">
+                <img src="images/carousel/funeral2.jpeg" alt="Floral coffin" class="primary-image">
+                <img src="images/carousel/funeral.jpeg" alt="Funeral composition" class="secondary-image">
+            </div>
+            <p class="tag">Farewell</p>
+            <h2>Memorial tributes</h2>
+            <p class="mood">Sobriety, grace and quiet botanical compositions crafted to accompany a final farewell with respect and tenderness</p>
+        </div>
     </div>
-</section>
 
 <div class="flourish-divider" aria-hidden="true">
     <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 2641.465 318.75" enable-background="new 0 0 2641.47 318.75"><path enable-background="new " d="M1742.07 193.97c-8.15.55-8.82 14.02-1.06 15.76 7.9 1.98 16.15.77 24.2 1.03q402.98-.03 805.97 0c7.68-.19 15.49.76 23.06-.76 3.86-.74 6.54-4.55 6.5-8.34-.1-5.55-5.45-8.61-10.54-8.11-272.88.05-545.77 0-818.66.03-9.81.25-19.68-.73-29.47.39m-842.68 0c8.15.55 8.82 14.02 1.06 15.76-7.9 1.98-16.15.77-24.2 1.03q-402.98-.03-805.97 0c-7.68-.19-15.49.76-23.06-.76-3.86-.74-6.54-4.55-6.5-8.34.1-5.55 5.45-8.61 10.54-8.11 272.88.05 545.77 0 818.66.03 9.81.25 19.69-.73 29.47.39m786.63 7.41c-.74 12.17 12.94 22.76 24.45 17.97 9.17-2.85 14.35-13.12 11.8-22.25-1.85-7.02-8.23-12.88-15.61-13.28-10.39-1.81-20.72 7.05-20.64 17.56m27.73-2.38c2.78 6.4-4.49 14.18-11.14 12.56-4.49-1-8.08-5.37-7.93-10 .46-4.76 4.54-8.68 9.07-9.59 4.33.03 8.58 2.89 10 7.03m-758.3 2.38c.74 12.17-12.94 22.76-24.45 17.97-9.17-2.85-14.35-13.12-11.8-22.25 1.85-7.02 8.23-12.88 15.61-13.28 10.38-1.81 20.72 7.05 20.64 17.56M927.71 199c-2.78 6.4 4.49 14.18 11.14 12.56 4.49-1 8.08-5.37 7.93-10-.46-4.76-4.54-8.68-9.07-9.59-4.32.03-8.58 2.89-10 7.03m393.02 38.4q6.55-.39 13.08-1.14c48.45-4.93 94.44-23.97 135.8-49.09 20.54-12.25 38.84-27.84 59.33-40.2 20.32-12.41 43.13-22.08 67.21-22.82 26.04.49 51.3 16.06 63.21 39.26 9.07 17.46 9.93 38.37 4.8 57.16-3 11.7-8.36 23.18-17.4 31.43-8.52 7.74-20.23 11.43-31.65 11.02-15.46.44-32.22-5.71-40.69-19.26-9.75-15.09-5.78-38.28 10.19-47.49 11.22-6.65 25.35-4.76 36.63.69 5.48 2.54 6.79 9.05 10.86 13.09 1.26-4.16 2.88-8.55 1.6-12.86-1.85-6.83-7.29-12.14-13.42-15.36-9.47-5.18-20.88-5.82-31.26-3.41-14.68 3.57-26.45 16.32-29.24 31.12-1.9 10.92-.62 22.71 5.29 32.27 7.89 13.7 23.53 21.46 38.91 22.77 11.17.27 22.73 1.01 33.41-2.97 16.25-5.37 29.02-19.03 34.58-35.05 6.31-18.3 6.59-38.7.38-57.07-7.79-23.23-27.21-41.67-50.22-49.69-12.09-4.79-25.4-4.42-38.13-3.37-30.64 4.69-57.62 21.48-82.02 39.73-15.33 11.73-30.99 23.07-47.69 32.82-40.6 23.79-86.32 41.08-133.54 43.73-47.23-2.64-92.95-19.93-133.54-43.73-16.7-9.75-32.37-21.1-47.69-32.82-24.4-18.25-51.38-35.04-82.02-39.73-12.74-1.06-26.04-1.42-38.13 3.37-23.01 8.01-42.43 26.45-50.22 49.69-6.21 18.36-5.93 38.77.38 57.07 5.56 16.02 18.33 29.68 34.58 35.05 10.68 3.98 22.23 3.24 33.41 2.97 15.38-1.31 31.02-9.07 38.91-22.77 5.91-9.56 7.19-21.35 5.29-32.27-2.78-14.79-14.55-27.55-29.24-31.12-10.38-2.4-21.79-1.77-31.26 3.41-6.13 3.22-11.57 8.53-13.42 15.36-1.28 4.31.33 8.71 1.6 12.86 4.06-4.03 5.37-10.54 10.86-13.09 11.28-5.45 25.41-7.35 36.63-.69 15.98 9.21 19.94 32.4 10.19 47.49-8.47 13.56-25.24 19.71-40.69 19.26-11.43.41-23.14-3.27-31.65-11.02-9.04-8.25-14.4-19.74-17.4-31.43-5.12-18.79-4.27-39.7 4.8-57.16 11.92-23.2 37.17-38.77 63.21-39.26 24.08.74 46.89 10.41 67.21 22.82 20.48 12.36 38.78 27.96 59.33 40.2 41.36 25.11 87.34 44.15 135.8 49.09q6.47.77 13.04 1.14m0-16.38c23.82-.76 48.01-9.06 64.96-26.21 14.54-15.14 24.5-34.23 40.44-48.09 8.08-7.6 17.72-13.1 26.83-19.26-9.75-.9-19.3-3.46-29.09-4-14.87-.16-30.3.43-44.01 6.83-20.34 9.15-34.85 27.42-55.2 36.51a77 77 0 01-3.93 1.49 93 93 0 01-3.93-1.49c-20.36-9.09-34.86-27.36-55.2-36.51-13.72-6.4-29.14-6.99-44.01-6.83-9.8.54-19.34 3.1-29.09 4 9.12 6.16 18.76 11.66 26.83 19.26 15.95 13.86 25.9 32.95 40.44 48.09 16.95 17.15 41.14 25.45 64.96 26.21m0-42.07a66 66 0 0017.09-8.17c18.16-11.6 31.04-30.52 51.36-38.81 18.17-6.72 38.23-7.93 56.99-2.91-13.26 8.46-26.19 17.67-37 29.19-14.74 15.77-28.04 34.37-48.56 43.11a119 119 0 01-39.88 9.44 119 119 0 01-39.88-9.44c-20.53-8.74-33.82-27.34-48.56-43.11-10.81-11.52-23.74-20.73-37-29.19 18.76-5.03 38.81-3.81 56.99 2.91 20.32 8.3 33.2 27.21 51.36 38.81a66 66 0 0017.09 8.17m0-16.97a71 71 0 0025.67-33.43c7.29-19.66 6.42-43.84-7.27-60.56a49 49 0 00-18.4-14.04 48.6 48.6 0 00-18.4 14.04c-13.69 16.72-14.55 40.9-7.27 60.56a71.3 71.3 0 0025.67 33.43m0-104.06c8.44 4.27 15.62 10.93 19.98 19.44 6.08 10.73 6.7 23.5 5.41 35.51a67.7 67.7 0 01-25.39 43.35 67.7 67.7 0 01-25.39-43.35c-1.3-12.01-.68-24.78 5.41-35.51 4.36-8.51 11.55-15.17 19.98-19.44"/><path enable-background="new " d="M1529.28 230.48c-3.15-7.62-10.59-12.15-17.3-16.28-21.75-12.44-48.53-12.01-71.92-4.79-12.53 4.03-25.18 8.8-35.68 16.96 31.21-.81 59.26 14.68 89.18 20.89 9.17 1.69 18.95 1.42 27.62-2.15 5.57-2.2 10.5-8.5 8.1-14.63m-33.58 7.57c-26.69-4.8-52.53-15.74-80.04-14.95 17.23-6.54 35.6-10.84 54.09-10.64 18.65.73 38.67 6.67 50.79 21.68-7.38 4.55-16.42 5.22-24.84 3.91m-383.52-7.57c3.15-7.62 10.59-12.15 17.3-16.28 21.75-12.44 48.53-12.01 71.92-4.79 12.53 4.03 25.18 8.8 35.68 16.96-31.21-.81-59.26 14.68-89.18 20.89-9.17 1.69-18.95 1.42-27.62-2.15-5.57-2.2-10.5-8.5-8.1-14.63m33.59 7.57c26.69-4.8 52.53-15.74 80.04-14.95-17.23-6.54-35.6-10.84-54.09-10.64-18.65.73-38.67 6.67-50.79 21.68 7.37 4.55 16.41 5.22 24.84 3.91"/>
@@ -528,7 +620,7 @@
     <p class="footer-credits">Photography by <strong>Daniela Reina</strong> · Web design by Greta Bertocchi</p>
     <button type="button" id="christmasToggleBtn" class="christmas-toggle-btn" aria-pressed="false">
       Christmas Mode
-    </button>
+    </a></button>
   </div>
 </footer>
 
@@ -541,15 +633,3 @@
 </script>
 </body>
 </html>
-
-<!--Ascolto dell'evento di scorrimento (window.addEventListener('scroll', ...)):
-Il browser monitora costantemente se l'utente sta muovendo la rotellina del mouse o trascinando la pagina verso il basso o verso l'alto.
-
-Controllo della posizione verticale (window.scrollY):
-La funzione misura a quanti pixel dall'inizio della pagina si trova attualmente la visuale dell'utente.
-
-Condizione di attivazione (if / else):
-
-    Se l'utente scende di oltre 50 pixel (window.scrollY > 50), lo script seleziona l'header tramite il suo ID (siteHeader) e gli aggiunge dinamicamente una classe CSS chiamata .scrolled. Questa classe applica lo sfondo semi-trasparente e l'ombra delicata.
-
-    Se l'utente torna in cima alla pagina (tornando sotto i 50 pixel), la classe .scrolled viene rimossa automaticamente, facendo tornare la barra completamente trasparente sopra l'immagine della hero section.-->

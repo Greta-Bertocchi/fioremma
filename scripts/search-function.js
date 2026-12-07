@@ -1,5 +1,7 @@
+// Runs once the initial HTML document has been completely shown
 document.addEventListener("DOMContentLoaded", () => {
-        const keywordMap = {
+  // Maps search keywords/stems to target sections or subpages
+  const keywordMap = {
           bouquet: "fioremma-index.html#collections",
           bouquets: "fioremma-index.html#collections",
           collection: "fioremma-index.html#collections",
@@ -16,45 +18,58 @@ document.addEventListener("DOMContentLoaded", () => {
           gallery: "gallery.html",
         };
 
+        // Grabs the search input and submit button; exits early if the input is missing
         const input = document.getElementById("siteSearchInput");
         const button = document.getElementById("siteSearchBtn");
         if (!input) return;
 
+  /*
+   * Reads the user's query, finds the first matching keyword in `keywordMap`
+   * (falling back to `#collections`), and either smooth-scrolls in place or navigates.
+   */
         function runSearch() {
-          const query = input.value.trim().toLowerCase();
-          if (!query) return;
+        // Normalizes input text and aborts if empty
+    const query = input.value.trim().toLowerCase();
+    if (!query) return;
 
-          const matchedKey = Object.keys(keywordMap).find((key) =>
-            query.includes(key)
-          );
+    // Finds the first mapped keyword contained inside the user's query
+    const matchedKey = Object.keys(keywordMap).find((key) =>
+      query.includes(key)
+    );
 
-          const targetUrl = matchedKey
-            ? keywordMap[matchedKey]
-            : "fioremma-index.html#collections";
+    // Resolves destination URL; defaults to the Collections section on unmatched queries
+    const targetUrl = matchedKey
+      ? keywordMap[matchedKey]
+      : "fioremma-index.html#collections";
 
-          const isHome =
-            window.location.pathname.endsWith("fioremma-index.html") ||
-            window.location.pathname === "/";
+    // Checks whether the user is already on the home page
+    const isHome =
+      window.location.pathname.endsWith("fioremma-index.html") ||
+      window.location.pathname === "/";
 
-          if (targetUrl === "fioremma-index.html#collections" && isHome) {
-            const collectionsSection = document.getElementById("collections");
-            if (collectionsSection) {
-              collectionsSection.scrollIntoView({ behavior: "smooth" });
-              return;
-            }
-          }
+    // Smooth-scrolls directly to #collections instead of reloading when already on home
+    if (targetUrl === "fioremma-index.html#collections" && isHome) {
+      const collectionsSection = document.getElementById("collections");
+      if (collectionsSection) {
+        collectionsSection.scrollIntoView({ behavior: "smooth" });
+        return;
+      }
+    }
 
-          window.location.href = targetUrl;
-        }
+    // Navigates to the matched page or anchor
+    window.location.href = targetUrl;
+  }
 
-        input.addEventListener("keydown", (e) => {
-          if (e.key === "Enter") {
-            e.preventDefault();
-            runSearch();
-          }
-        });
+  // Triggers search on Enter key and prevents default form/key behavior
+  input.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") {
+      e.preventDefault();
+      runSearch();
+    }
+  });
 
-        if (button) {
-          button.addEventListener("click", runSearch);
-        }
-      });
+  // Triggers search when clicking the search button
+  if (button) {
+    button.addEventListener("click", runSearch);
+  }
+});

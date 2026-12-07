@@ -42,6 +42,13 @@ document.addEventListener("DOMContentLoaded", () => {
       const nextState = !document.body.classList.contains(THEME_CLASS);
       applyChristmasMode(nextState);
       setCookie(nextState);
+
+      // Scrolls smoothly to the beginning of the page on click
+      const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({
+        top: 0,
+        behavior: prefersReducedMotion ? "auto" : "smooth"
+      });
     });
   }
 });
