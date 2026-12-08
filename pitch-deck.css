@@ -1,0 +1,347 @@
+/* =====================================================================
+   FiorEmma – Reveal.js Presentation Stylesheet
+   Editorial serif styling for the Web Communication pitch deck
+   ===================================================================== */
+
+:root {
+  --fe-bg: #FAF8F5;
+  --fe-ink: #242B27;
+  --fe-primary: #3C4A43;
+  --fe-accent: #C85A32;
+  --fe-sage: #96BEA0;
+  --fe-muted: #66706A;
+  --fe-surface: rgba(60, 74, 67, 0.05);
+}
+
+/* Base presentation container */
+.reveal {
+  background-color: var(--fe-bg);
+  color: var(--fe-ink);
+  font-family: "Cormorant Garamond", "Georgia", serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Noto Color Emoji";
+  line-height: 1.32;
+}
+
+/* Keep slide blocks compact and readable */
+.reveal .slides section > h1,
+.reveal .slides section > h2,
+.reveal .slides section > h3,
+.reveal .slides section > p,
+.reveal .slides section > ul,
+.reveal .slides section > ol {
+  max-width: 1080px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.reveal section {
+  padding-top: 0.25em;
+  padding-bottom: 0.25em;
+}
+
+/* Headings */
+.reveal h1 {
+  color: var(--fe-primary);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.45em;
+}
+
+.reveal h2 {
+  color: var(--fe-primary);
+  font-weight: 600;
+  letter-spacing: 0.015em;
+  margin-bottom: 0.4em;
+  border-bottom: 1px solid rgba(60, 74, 67, 0.16);
+  padding-bottom: 0.15em;
+}
+
+.reveal h3 {
+  color: var(--fe-accent);
+  font-weight: 600;
+  margin-bottom: 0.35em;
+}
+
+/* Text in erracotta */
+.reveal p,
+.reveal li {
+  font-size: 0.88em;
+  line-height: 1.34;
+}
+
+.reveal p {
+  margin: 0.35em auto;
+}
+
+.reveal ul {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 0.35em;
+}
+
+.reveal ul li {
+  position: relative;
+  padding-left: 1.2em;
+  margin: 0.3em 0;
+}
+
+.reveal ul li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: var(--fe-accent);
+  font-weight: 600;
+}
+
+/* Emphasis & code */
+.reveal strong {
+  color: var(--fe-primary);
+  font-weight: 700;
+}
+
+.reveal code {
+  background-color: var(--fe-surface);
+  color: var(--fe-primary);
+  padding: 0.12em 0.4em;
+  border-radius: 5px;
+  font-size: 0.84em;
+}
+
+.reveal pre {
+  margin: 0.7rem auto;
+  border-radius: 10px;
+  background-color: #F2EFE9;
+  border: 1px solid rgba(60, 74, 67, 0.14);
+  box-shadow: none;
+}
+
+.reveal pre code {
+  background: transparent;
+  font-size: 0.78em;
+  line-height: 1.35;
+}
+
+/* Links */
+.reveal a {
+  color: var(--fe-accent);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(200, 90, 50, 0.35);
+}
+
+.reveal a:hover {
+  color: var(--fe-primary);
+  border-bottom-color: var(--fe-primary);
+}
+
+/* Columns & side-by-side layouts */
+.reveal .columns {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  margin-top: 0.35rem;
+}
+
+.reveal .column {
+  box-sizing: border-box;
+}
+
+/* Images: never cropped, always scaled to fit cleanly inside 720p slide */
+.reveal figure {
+  margin: 0.3rem auto;
+}
+
+.reveal section img {
+  display: block;
+  margin: 0.25rem auto;
+  max-width: 100%;
+  max-height: 44vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.reveal .columns img {
+  max-height: 36vh;
+}
+
+/* Project Overview: larger shop photo on the right */
+.reveal .fe-overview-layout .column:last-child img {
+  max-height: 440px !important;
+  max-width: 100% !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain !important;
+}
+
+/* From Instagram to Digital Boutique: taller, clearer mobile profile screenshot */
+.reveal .fe-ig-layout .column:last-child img {
+  max-height: 490px !important;
+  max-width: 100% !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain !important;
+}
+
+.reveal .fe-sub-note,
+.reveal .fe-sub-note p {
+  font-size: 0.85em;
+  line-height: 1.3em;
+  color: var(--fe-muted);
+}
+
+
+/* Design & Responsiveness: centered desktop view on left, raised mobile view on top-right */
+.reveal .fe-resp-layout {
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+
+.reveal .fe-resp-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.reveal .fe-resp-left img {
+  display: block;
+  margin: 0.7rem auto 0 auto; /* centers desktop-view inside the left column */
+  max-height: 295px;
+  width: auto;
+  object-fit: contain;
+}
+
+.reveal .fe-mobile-top-right {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  margin-top: -0.6rem; /* raises mobile-view alongside the bullet list */
+}
+
+.reveal .fe-mobile-top-right img {
+  width: auto !important;
+  height: auto !important;
+  max-width: 100% !important;
+  max-height: 475px !important; /* fits completely from top to bottom */
+  object-fit: contain !important;
+}
+
+/* Responsive Breakpoints Slide 1: single 1024px screenshot with caption */
+.reveal .fe-bp-single {
+  max-height: 410px !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain !important;
+  margin-top: 0.4rem !important;
+}
+
+/* Responsive Breakpoints Slide 2: 760px & 576px side-by-side with captions */
+.reveal .fe-bp-mobile-pair {
+  align-items: center !important;
+  gap: 1.5rem !important;
+  margin-top: 1.2rem !important;
+}
+
+.reveal .fe-bp-mobile-pair img {
+  max-height: 240px !important;
+  max-width: 100% !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain !important;
+}
+
+/* UX Fix 2 Visual Results */
+.reveal .fe-visual-results {
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.reveal .fe-visual-results .fe-bouquet-small img {
+  max-width: 100%;
+  max-height: 60vh; /* ~374px on a 720px slide */
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.reveal .fe-visual-results .fe-after-shot img {
+  max-width: 96%;
+  max-height: 50vh; /* ~345px on a 720px slide */
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+/* JavaScript slide: tighter list spacing so both code screenshots fit completely */
+.reveal section.fe-js-slide ul {
+  margin-top: 0.15em !important;
+  margin-bottom: 0.25em !important;
+}
+
+.reveal section.fe-js-slide ul li {
+  font-size: 0.8em !important;
+  line-height: 1.22 !important;
+  margin: 0.16em 0 !important;
+}
+
+.reveal section.fe-js-slide .columns {
+  margin-top: 0.2rem !important;
+  align-items: flex-start !important;
+}
+
+.reveal section.fe-js-slide .columns img {
+  max-height: 255px !important;
+  max-width: 100% !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain !important;
+  margin-top: 0 !important;
+}
+
+/* Centered final THANK YOU slide */
+.reveal section.fe-thank-you {
+  text-align: center !important;
+}
+
+.reveal section.fe-thank-you h2 {
+  border-bottom: none !important;
+  font-size: 2em;
+  letter-spacing: 0.06em;
+  margin: 0 auto !important;
+  padding: 0 !important;
+}
+
+.reveal figcaption {
+  font-size: 0.7em;
+  color: var(--fe-muted);
+  margin-top: 0.15rem;
+  text-align: center;
+}
+
+/* Reveal.js navigation chrome */
+.reveal .slide-number {
+  color: var(--fe-muted);
+  font-size: 13px;
+}
+
+.reveal .progress {
+  height: 3px;
+  background-color: rgba(60, 74, 67, 0.12);
+}
+
+.reveal .progress span {
+  background-color: var(--fe-accent);
+}
+
+.reveal .controls {
+  color: var(--fe-primary);
+}
+
+@media (max-width: 760px) {
+  .reveal p,
+  .reveal li {
+    font-size: 0.88em;
+  }
+
+  .reveal section img {
+    max-height: 38vh;
+  }
+}

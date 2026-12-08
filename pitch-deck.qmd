@@ -1,0 +1,255 @@
+---
+title: "FiorEmma — Botanical Artisanry in Bareggio"
+subtitle: "Web Communication Exam — Project & Technical Presentation"
+author: "Greta Bertocchi"
+format:
+  revealjs:
+    theme: serif
+    css: pitch-deck.css
+    slide-number: true
+    transition: fade
+    width: 1280
+    height: 720
+    margin: 0.06
+    center: false
+---
+
+## Project Overview
+
+:::: {.columns .fe-overview-layout}
+::: {.column width="48%"}
+A modular, seasonal website for **FiorEmma**, an independent floral boutique founded in 2025 by **Emma** and **Raffaella** in Bareggio (Milan).
+:::
+
+::: {.column width="52%"}
+![FiorEmma shop](pitch%20deck/shop.jpeg){width="100%"}
+:::
+::::
+
+---
+
+## From Instagram to Digital Boutique
+
+:::: {.columns .fe-ig-layout}
+::: {.column width="60%"}
+- **Context:** Active Instagram community around seasonal blooms and shop life.
+- **Limit:** Social grids lack structured info on **workshops, bouquets, and bookings**.
+- **Goal:** Build an interactive web hub matching the boutique's calm identity.
+:::
+
+::: {.column width="40%"}
+![FiorEmma instagram](pitch%20deck/fioremma-instagram.jpeg){width="78%"}
+:::
+::::
+
+---
+
+## Visual Identity: Palette & Typography {.smaller}
+
+- **Base:** Warm ivory (`#FAF8F5`) and deep botanical green (`#3C4A43`)
+- **Supporting:** Sage green (`#96BEA0`) and soft floral tones (`#D9A2A9`)
+- **Accent:** Terracotta (`#C85A32`) for highlights, tags, and pullquotes
+- **Fonts:** **Playfair Display**, **Cormorant Garamond**, **Special Elite**, and **IBM Plex Mono**
+
+:::: {.columns}
+::: {.column width="50%"}
+![](pitch%20deck/color-palette.png){fig-alt="FiorEmma Color Palette"}
+:::
+
+::: {.column width="50%"}
+![](pitch%20deck/typography.png){fig-alt="FiorEmma Typography"}
+:::
+::::
+
+---
+
+## Brand Context: Mission, Vision & Values
+
+:::: {.columns}
+::: {.column width="56%"}
+- **Mission:** Turn flower arrangements into lasting everyday memories with artisanal care.
+- **Vision:** Become a recognizable botanical hub near Milan while keeping local warmth.
+- **Values:** Craft over mass production; clear, accessible interaction.
+:::
+
+::: {.column width="44%"}
+![](pitch%20deck/fioremma-moodboard.png){fig-alt="FiorEmma Moodboard"}
+:::
+::::
+
+---
+
+## Website Architecture & User Flow
+
+::: {.fe-sub-note}
+Modular structure:
+
+`fioremma-index.html` anchors and stub views (`services-stub.html`, `gallery-stub.html`, `booking-stub.html`).
+:::
+
+- **Shared Foundation:** Header, footer, scripts, WhatsApp API, palette, Flexbox shell, `#thank-you-banner`
+- **1. Atmosphere (`Hero` + `Philosophy`):** Full-viewport desktop video + gradient overlay
+- **2. Craft (`Workshop` + `Collections`):** Hover image-swap cards + desktop carousel / mobile `scroll-snap`
+- **3. Action (`Reviews` + `Contacts` + `Stubs`):** Social proof, contacts, and dedicated sub-views
+
+---
+
+## Header, Hero & Navigation
+
+- **Header:** Single-row Flexbox on desktop; 3-column CSS Grid & drawer at `≤ 1024px`; `sticky` + `.scrolled` via JS
+- **Hero:** Full-viewport video on desktop; `min-height: auto` + gradient overlay for mobile legibility
+- **Sections & Stubs:** Bootstrap 5 carousels (`#collectionsCarousel`, `#reviewsCarousel`), hover card swaps, and consistent stub pages
+
+---
+
+## Design & Responsiveness {.smaller}
+
+:::: {.columns .fe-resp-layout}
+::: {.column .fe-resp-left width="62%"}
+- **≤ 1024px:** 3-column header grid and collapsible menu
+- **≤ 760px:** Stacked sections and mobile spacing
+- **≤ 576px:** Compact contact layout
+
+![Desktop layout view](pitch%20deck/desktop-view.png)
+:::
+
+::: {.column .fe-mobile-top-right width="30%"}
+![Mobile layout view](pitch%20deck/mobile-view.png)
+:::
+::::
+
+---
+
+## Responsive Breakpoints: Tablet (`≤ 1024px`)
+
+![Media query `≤ 1024px`: 3-column header grid and collapsible navigation drawer](screen%20code/media-query-screen.png){.fe-bp-single}
+
+---
+
+## Responsive Breakpoints: Mobile (`≤ 760px` & `≤ 576px`)
+
+:::: {.columns .fe-bp-mobile-pair}
+::: {.column width="50%"}
+![Media query `≤ 760px`: stacked layout and adjusted spacing](screen%20code/media-query-screen-760.png)
+:::
+
+::: {.column width="50%"}
+![Media query `≤ 576px`: compact contact and footer layout](screen%20code/media-query-screen-576.png)
+:::
+::::
+
+---
+
+## JavaScript for User Interactivity {.fe-js-slide}
+
+- **Forms:** Validation, `preventDefault()`, and timed alerts for newsletter & booking
+- **Seasonal Theme:** `body.season-christmas` toggle persisted for 30 days via cookie
+- **Dynamic UI:** Scroll-triggered `.scrolled` header and instant site search
+
+:::: {.columns}
+::: {.column width="50%"}
+![](screen%20code/header-scrolled-screen.png){fig-alt="Header scrolled JavaScript code"}
+:::
+
+::: {.column width="50%"}
+![](screen%20code/booking-submit-screen.png){fig-alt="Booking form validation and confirmation code"}
+:::
+::::
+
+---
+
+## User Testing & UX Fix 1: Christmas Scroll
+
+:::: {.columns}
+::: {.column width="50%"}
+- **Testing:** Observed tasks with family and friends across devices.
+- **Problem:** Switching theme from the footer left the updated hero out of view.
+- **Fix:** Smooth automatic scroll to top (`prefers-reduced-motion` aware).
+:::
+
+::: {.column width="50%"}
+![](screen%20code/scrolling-code.png){fig-alt="Scroll behaviour"}
+:::
+::::
+
+---
+
+## UX Fix 2: Gallery Carousel Arrows
+
+- **Problem:** Controls overlapped floral photos with low contrast
+- **Solution:** Moved arrows outside frame (`.fioremma-carousel`) with dark high-contrast styling
+
+:::: {.columns}
+::: {.column width="48%"}
+![](screen%20code/before-code-arrows.png){fig-alt="Gallery carousel before styling the external controls"}
+:::
+
+::: {.column width="48%"}
+![](screen%20code/after-code-arrows.png){fig-alt="Gallery carousel after moving arrows outside and updating contrast" width="55%"}
+:::
+::::
+
+---
+
+## UX Fix 2: Visual Results
+
+:::: {.columns .fe-visual-results}
+::: {.column .fe-bouquet-small width="50%"}
+![](screen%20code/before-arrows.png){fig-alt="Before transformation" width="100%"}
+:::
+
+::: {.column .fe-after-shot width="50%"}
+![](screen%20code/after-arrows.png){fig-alt="After transformation" width="100%"}
+:::
+::::
+
+---
+
+## Omnichannel Ecosystem
+
+- **Instagram:** Reels, posts, and stories tracked via Meta Business Suite.
+- **Direct Contact:** WhatsApp API and newsletter for bookings and updates.
+- **Local Ties:** Bareggio initiatives (*Nuove Energie*, *Gelateria della Lety*).
+
+![Whatsapp API](images/social/whatsapp.png){fig-alt="WhatsApp API" width="15%"}
+
+---
+
+## Future Improvements
+
+- **Full Catalogue & Multi-Page:** Complete *Services*, *Gallery*, and live floral catalogue
+- **Dynamic Booking:** Real-time workshop availability and full validation
+- **Seasons & Languages:** Extend `body.season-christmas` with CSS custom properties for more seasons and IT/EN support
+
+---
+
+## Lessons Learned
+
+- What feels obvious to the developer can confuse real users
+- CSS specificity and mobile breakpoints demand continuous section-by-section testing
+- Working interactivity is essential to demonstrate real product quality
+
+---
+
+## Reference Sources & Adapted Patterns {.smaller}
+
+- **Lectures:** Course examples adapted to FiorEmma
+- **UI & Footer:** [Vasofashion](https://vasofashion.it/) (carousels & footer layout)
+- **CSS Marquee:** [JavaScript in Plain English](https://javascript.plainenglish.io/how-to-do-a-marquee-animation-in-html-and-css-200221fb6d0e)
+- **JS Events & Search:** [W3Schools](https://www.w3schools.com/js/js_htmldom_eventlistener.asp) & [Google AI Mode](https://share.google/aimode/5jYLkuquTtnRfAzMK)
+- **Menu & Forms:** [Mobile menu](https://share.google/aimode/6zKIq2wUQw2QJ0xSn) & [Form handlers](https://share.google/aimode/NX8EIqR56l5oPMr1G)
+- **Stack & Media:** Bootstrap 5, Google Fonts, [SVG Repo](https://www.svgrepo.com/), [Quarto](https://quarto.org/docs/reference/formats/html.html), photos by **Daniela Reina**
+
+*All external patterns were reviewed, tested, and adapted to FiorEmma.*
+
+---
+
+## AI Fair Use & Active Learning
+
+- **AI Role:** Error debugging, reasoning support, and Markdown proofreading
+- **Hands-on Testing:** Multiple solutions tested directly to pick the best fit
+- **Authorship:** Design choices, adaptations, and final code owned and verified by me
+
+---
+
+## THANK YOU! {.center .fe-thank-you}
