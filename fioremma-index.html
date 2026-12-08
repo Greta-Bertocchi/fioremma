@@ -45,7 +45,7 @@
         </div>
 
         <!-- Compact mobile search button (shown only at <= 1024px) -->
-        <button type="button" id="mobileSearchBtn" class="mobile-search-btn" aria-label="Cerca">
+        <button type="button" id="mobileSearchBtn" class="mobile-search-btn" aria-label="Search">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                 <circle cx="11" cy="11" r="8"></circle>
                 <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
@@ -124,7 +124,8 @@
         <div id="thank-you-banner" class="hero-newsletter-msg" role="status" aria-live="polite">
         <span id="thank-you-text"></span>
         </div>
-
+        
+        <!--hero buttons-->
         <div class="hero-buttons">
             <a href="#collections" class="btn-primary">DISCOVER COLLECTIONS</a>
             <a href="#contacts" class="btn-secondary">BOOK AN APPOINTMENT</a>
@@ -132,12 +133,15 @@
     </div>
 </section>
 
+<!-- Divider between Hero and Philosophy; hidden in Christmas mode in favor of .section-divider-christmas -->
 <hr class="section-divider">
 
+<!-- Seasonal divider shown only when body has .season-christmas -->
 <div class="section-divider-christmas" aria-hidden="true">
     <img src="images/snowflake.png" alt="" class="section-divider-christmas__img">
 </div>
 
+<!--PHILOSOPHY SECTION-->
 <section id="philosophy" class="philosophy-section">
     <div class="philosophy-container">
         <div class="philosophy-media-column">
@@ -146,12 +150,14 @@
                 <figcaption>Emma &amp; Raffaella — Two generations, one shared love for botanical storytelling.</figcaption>
             </figure>
 
+            <!-- Left column: team photo and mascot card -->
             <figure class="philosophy-card philosophy-card--mascot">
                 <img src="images/miuccia-cat.jpeg" alt="Miuccia, the FiorEmma boutique mascot cat" class="philosophy-img">
                 <figcaption> Every floral boutique needs a muse, ours is Miuccia (our Creative Director).</figcaption>
             </figure>
         </div>
         
+        <!-- Right column: copy-->
         <div class="philosophy-content">
             <span class="section-subtitle">OUR PHILOSOPHY</span>
             <h2 class="section-title">Beauty lies in <br><span>simple things</span></h2>
@@ -176,15 +182,16 @@
 </section>
 
 
-
- 
+<!-- WORKSHOP SECTION: Winter Wreath Workshop with hover image swap and booking link -->
 <section id="workshop" class="workshop-section">
-    <div class="workshop-container">   
+    <div class="workshop-container">
+        <!-- Image wrapper with primary and hover-revealed secondary photo -->
         <div class="workshop-image-wrapper">
             <img src="images/natale-speziato2.jpeg" alt="Wreath Workshop" class="workshop-img">
             <img src="images/wreath2.jpeg" alt="Woodland Whisper wreath"  class="secondary-image">
         </div>         
-
+        
+        <!-- Workshop description, information, and CTA to booking stub -->
         <div class="workshop-content">
             <span class="section-subtitle">WHAT'S ON</span>
             <h2 class="section-title">Winter Wreath Workshop</h2>
@@ -217,6 +224,7 @@
 <!-- COLLECTIONS SECTION: displays a Bootstrap 2-slide carousel on desktop (> 760px)
      and a horizontal scroll-snap gallery of all 8 cards on mobile (<= 760px) -->
 <section id="collections" class="collections-section">
+    <!-- Section heading and link to the full gallery stub page -->
     <div class="collections-header">
         <div class="collections-heading-group">
             <h1 class="collections-title">Explore Our Collections</h1>
@@ -230,7 +238,7 @@
     <div id="collectionsCarousel" class="carousel slide collections-desktop-carousel" data-bs-ride="false" data-bs-interval="false">
         <div class="carousel-inner">
 
-            <!-- Slide 1: first 4 collection cards arranged in a 4-column grid -->
+            <!-- Slide 1: first 4 collection cards arranged in a 4-column grid (Bouquets, Weddings, Stabilized, Kokedama) -->
             <div class="carousel-item active">
                 <div class="collections-container">
                     <div class="collection-card">
@@ -275,7 +283,7 @@
                 </div>
             </div>
 
-            <!-- Slide 2: remaining 4 collection cards arranged in a 4-column grid -->
+            <!-- Slide 2: remaining 4 collection cards arranged in a 4-column grid (Graduation, Wreaths, Ceremonies, Farewell) -->
             <div class="carousel-item">
                 <div class="collections-container collections-container--four">
                     <div class="collection-card">
@@ -422,7 +430,7 @@
     </svg>
 </div>
 
-<!-- REVIEWS AND TESTIMONIALS -->
+<!-- REVIEWS AND TESTIMONIALS: customer feedback CTA so by clicking the review space opens and Bootstrap carousel -->
 <section id="reviews" class="reviews-section">
 
         <div class="review-header-box">
@@ -431,12 +439,14 @@
             <a href="https://g.page/r/CeO93KDPjHg5EAE/review" target="_blank" rel="noopener" class="btn-third">Write a Review</a>
         </div>
 
+        <!-- Testimonials section heading -->
         <div class="reviews-heading-center">
             <span class="section-subtitle">TESTIMONIALS</span>
             <h2 class="section-title">What Our Customers Say</h2>
             <div class="reviews-divider" aria-hidden="true"></div>
         </div>
-
+        
+        <!-- Reviews carousel with slide indicators and prev/next arrows -->
         <div id="reviewsCarousel" class="carousel slide reviews-carousel" data-bs-ride="false" data-bs-interval="false">
             <div class="carousel-inner">
 
@@ -620,7 +630,7 @@
     <p class="footer-credits">Photography by <strong>Daniela Reina</strong> · Web design by Greta Bertocchi</p>
     <button type="button" id="christmasToggleBtn" class="christmas-toggle-btn" aria-pressed="false">
       Christmas Mode
-    </a></button>
+    </button>
   </div>
 </footer>
 

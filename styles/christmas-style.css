@@ -1,48 +1,58 @@
-
 /* Base page background and default text color in Christmas mode */
 body.season-christmas {
     background-color: #fff7f7;
     color: #2b2b2b;
 }
 
-/* Header & navigation */
+/*--- Header & navigation ---*/
 
-/* Brand title and navigation links in top (unscrolled) state */
+/* Unscrolled state brand title and navigation links */
 body.season-christmas .logo-title,
 body.season-christmas .nav-menu a {
     color: #3C4A3C;
 }
 
-/* Link hover and keyboard focus states */
+/* Hover/focus state for nav links */
 body.season-christmas .nav-menu a:hover,
 body.season-christmas .nav-menu a:focus {
     color: #ffffff;
 }
 
-
-body.season-christmas .nav-menu.active a {
+/* Mobile search icon and hamburger bars in unscrolled state */
+body.season-christmas .mobile-search-btn {
     color: #3C4A3C;
 }
 
-body.season-christmas .nav-menu.active a:hover,
-body.season-christmas .nav-menu.active a:focus {
+/* Hamburger menu bars color */
+body.season-christmas .hamburger span {
+    background-color: #3C4A3C;
+}
+
+/* High-contrast white header elements over crimson scrolled or stub header */
+body.season-christmas .website-header.scrolled .nav-menu a,
+body.season-christmas .stub-page .website-header .nav-menu a {
+    color: #ffffff;
+}
+
+body.season-christmas .website-header.scrolled .nav-menu a:hover,
+body.season-christmas .website-header.scrolled .nav-menu a:focus,
+body.season-christmas .stub-page .website-header .nav-menu a:hover,
+body.season-christmas .stub-page .website-header .nav-menu a:focus {
     color: #ffdca6;
 }
 
-/*over red header when scrolled hamburger needs to be white*/
-body.season-christmas .website-header.scrolled .hamburger span,
-body.season-christmas .website-header.menu-open .hamburger span,
-body.season-christmas .hamburger.active span,
-body.season-christmas .hamburger.open span {
+/* Open mobile dropdown (.menu-toggle:checked): white panel with readable text */
+body.season-christmas .menu-toggle:checked ~ .nav-menu {
     background-color: #ffffff;
 }
 
-/*When open menu has white background, so writings need to be readable*/
-body.season-christmas .website-header.scrolled .nav-menu.active,
-body.season-christmas .website-header.scrolled .nav-menu.active a,
-body.season-christmas .website-header.scrolled .nav-menu.active a:hover,
-body.season-christmas .website-header.scrolled .nav-menu.active a:focus{
-    background-color:  #3C4A3C;
+body.season-christmas .menu-toggle:checked ~ .nav-menu a {
+    color: #2b2b2b;
+}
+
+body.season-christmas .menu-toggle:checked ~ .nav-menu a:hover,
+body.season-christmas .menu-toggle:checked ~ .nav-menu a:focus {
+    color: #8a0000;
 }
 
 /* High-contrast white text/icons inside scrolled or stub header */
@@ -52,9 +62,20 @@ body.season-christmas .website-header.scrolled .mobile-search-btn {
     color: #ffffff;
 }
 
-/* Mobile search icon color in top state */
-body.season-christmas .mobile-search-btn {
-    color: #3C4A3C;
+/* Header background when page is scrolled or on stub pages */
+body.season-christmas .website-header.scrolled,
+body.season-christmas .stub-page .website-header {
+    background-color: rgba(138, 0, 0, 0.96);
+    border-bottom-color: rgba(180, 137, 62, 0.35); /* Subtle gold border */
+}
+
+/* --- Ticker Banner & Scrolled / Stub Header --- */
+
+/* Christmas mode: switches ticker banner to red with gold border */
+body.season-christmas .ticker-banner {
+    background-color: #8a0000; /* Festive crimson */
+    color: #ffffff;
+    border-bottom-color: rgba(255, 220, 166, 0.25);
 }
 
 /* Shows decorative Christmas wreath container and image
@@ -64,9 +85,25 @@ body.season-christmas .wreath-decoration img {
     display: block;
 }
 
-body.season-christmas .hero-location {
-    color: #9e7632;
-    letter-spacing: 0.22em;
+/* Swaps default hero video and overlay for Christmas variants */
+body.season-christmas .hero-video,
+body.season-christmas .hero-overlay {
+    display: none;
+}
+
+/*Christmas hero overlay and video shown, with the very same attributes as hero video default.
+They are in CSS fioremma-hero-video*/
+body.season-christmas .hero-video-christmas,
+body.season-christmas .hero-overlay-christmas {
+    display: block;
+}
+
+/* Red hero accent and main headings */
+body.season-christmas .hero-location,
+body.season-christmas .hero-title,
+body.season-christmas .section-title,
+body.season-christmas .collections-title {
+    color: #8a0000;
 }
 
 /* Secondary CTA button inside hero section */
@@ -82,55 +119,9 @@ body.season-christmas .hero-section .btn-secondary:hover {
     color: #fffdf9;
 }
 
-/*in Christmas mode, we hide default hero video and replace it with christmas video*/
-body.season-christmas .hero-video {
-    display: none;
-}
+/* --- Dividers, Sections & Cards --- */
 
-/*Christmas hero video shown, with the very same attributes as hero video default.
-They are in CSS fioremma-hero-video*/
-body.season-christmas .hero-video-christmas {
-    display: block;
-}
-
-/* Hamburger menu bars color */
-body.season-christmas .hamburger span {
-    background-color:#3C4A3C;;
-}
-
-/* Swaps standard hero overlay for the seasonal Christmas overlay */
-body.season-christmas .hero-overlay {
-    display: none;
-}
-
-body.season-christmas .hero-overlay-christmas {
-    display: block;
-}
-
-/* --- Ticker Banner & Scrolled / Stub Header --- */
-
-/* Top announcement/ticker bar */
-body.season-christmas .ticker-banner {
-    background-color: #8a0000; /* Festive crimson */
-    color: #ffffff;
-    border-bottom-color: rgba(255, 220, 166, 0.25);
-}
-
-/* Header background when page is scrolled or on stub pages */
-body.season-christmas .website-header.scrolled,
-body.season-christmas .stub-page .website-header {
-    background-color: rgba(138, 0, 0, 0.96);
-    border-bottom-color: rgba(180, 137, 62, 0.35); /* Subtle gold border */
-}
-
-/* Changes hero location text to red */
-body.season-christmas .hero-location {
-    color: #8a0000;
-}
-
-/*Section Dividers & Headings */
-
-/* Replaces standard section divider with the Christmas divider */
+/* Swaps standard divider for seasonal snowflake divider */
 body.season-christmas .section-divider {
     display: none;
 }
@@ -139,27 +130,18 @@ body.season-christmas .section-divider-christmas {
     display: block;
 }
 
-/* Main section and collection headings */
-body.season-christmas .hero-title,
-body.season-christmas .section-title,
-body.season-christmas .collections-title {
-    color: #8a0000;
-}
-
-/* --- Philosophy, Workshop, Collections & Reviews --- */
-
-/* Soft evergreen tint for the philosophy section */
+/* Evergreen wash on philosophy section */
 body.season-christmas .philosophy-section {
     background-color: rgba(50, 110, 64, 0.3);
 }
 
-/* Section subtitles across philosophy and general sections */
+/* Crimson section subtitles */
 body.season-christmas .philosophy-content .section-subtitle,
 body.season-christmas .section-subtitle {
     color: #8a0000;
 }
 
-/* Gold hairline borders around key cards and containers */
+/* Gold hairline borders on cards and containers */
 body.season-christmas .philosophy-card,
 body.season-christmas .workshop-container,
 body.season-christmas .collection-card,
@@ -167,19 +149,20 @@ body.season-christmas .reviews-container {
     border: 1px solid rgba(180, 137, 62, 0.5);
 }
 
-/* Labels, collection tags, and pullquotes */
+/* Crimson labels, tags, and pullquotes with gold left accent */
 body.season-christmas .detail-label,
 body.season-christmas .collection-card .tag,
 body.season-christmas .pullquote {
     color: #8a0000;
 }
 
-/* Left accent border on pullquotes */
 body.season-christmas .pullquote {
     border-left-color: #b4893e;
 }
 
-/* Buttons */
+/* --- Buttons & Footer --- */
+
+/* Primary CTA and action buttons in festive red with gold border */
 body.season-christmas .btn-primary,
 body.season-christmas .btn-third,
 body.season-christmas .discover-all-btn,
@@ -189,7 +172,6 @@ body.season-christmas .newsletter-form button {
     border: 1px solid #b4893e;
 }
 
-/* Hover state for primary/action buttons */
 body.season-christmas .btn-primary:hover,
 body.season-christmas .btn-third:hover,
 body.season-christmas .discover-all-btn:hover,
@@ -208,20 +190,19 @@ body.season-christmas .btn-secondary:hover {
     background-color: rgba(179, 0, 0, 0.08);
 }
 
-/* Footer */
+/* Crimson footer with warm cream/gold typography */
 body.season-christmas .site-footer {
     background-color: #8a0000;
     color: #ffdca6;
 }
 
-/* Footer navigation links, phone link, and social links */
 body.season-christmas .footer-links a,
 body.season-christmas .footer-phone a,
 body.season-christmas .social-media-button a {
     color: #fff7f7;
 }
 
-/* Christmas mode toggle button styling */
+/* Christmas toggle button inside footer */
 body.season-christmas .christmas-toggle-btn {
     background-color: #b30000;
     color: #ffdca6;
@@ -229,6 +210,6 @@ body.season-christmas .christmas-toggle-btn {
 }
 
 body.season-christmas .christmas-toggle-btn:hover {
-    background-color: #6e0000; /* Deeper burgundy on hover */
+    background-color: #6e0000;
     color: #ffffff;
 }

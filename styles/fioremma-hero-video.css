@@ -31,11 +31,12 @@
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
+    box-sizing: border-box;/*fundamental setting for media responsiveness: prevents padding and borders from making the element wider than the available space, 
+    which would otherwise break layout on smaller screens*/
 }
 
 html {
-    font-size: 100%; /* Base standard: 16px = 1rem */
+    font-size: 100%; /* default: 16px = 1 rem */
     scroll-behavior: smooth;
 }
 
@@ -45,8 +46,9 @@ body {
     color: #2C3531;
 }
 
-/* HEADER & NAVIGATION STYLE */
+/* --- HEADER & NAVIGATION STYLE ---*/
 
+/* Outer bar: sticky positioning, z-index & dynamic states (.scrolled, Christmas/stub) */
 .website-header {
     position: sticky;/* Stays in normal flow at top like relative position, then pins without overlapping hero like fixed position */
     top: 0;
@@ -66,6 +68,7 @@ activates a light blurred background and guarantees redability*/
     box-shadow: 0 0.25rem 1.25rem rgba(44, 53, 49, 0.05); /* REM as box shadow needs to be fixed*/
 }
 
+/* Inner wrapper: handles content alignment/spacing (Flex on desktop, Grid on mobile)*/
 .container-header {
     width: 100%;
     max-width: 100%;
@@ -73,7 +76,7 @@ activates a light blurred background and guarantees redability*/
     display: flex;
     flex-direction: row;
     align-items: center; /* Horizontal alignment of logo, search bar, and nav links */
-    justify-content: space-between;
+    justify-content: space-between; 
     gap: 2.5rem;
 }
 
@@ -105,6 +108,7 @@ activates a light blurred background and guarantees redability*/
     line-height: 1;
 }
 
+/*container featuring inside logo-title and logo-subtitle one above the other*/
 .logo-text-group {
     display: flex;
     flex-direction: column;
@@ -120,6 +124,7 @@ activates a light blurred background and guarantees redability*/
 }
 
 /* SEARCH BAR */
+/*flex container for search input and button*/
 .header-search {
     display: flex;
     align-items: center;
@@ -169,12 +174,13 @@ activates a light blurred background and guarantees redability*/
     padding-right: 1.25rem;
 }
 
+/*flexbox and unordered list formatting*/
 .nav-menu ul {
     display: flex; 
     justify-content: flex-end;
     font-family: 'IBMPlexMono', monospace;
     list-style: none; /* Removes default browser bullets */
-    flex-wrap: nowrap;
+    flex-wrap: nowrap; /*prevents links from wrapping when space is reduced until media query mobile/tablet is activated (≤ 1024px) and menu becomes drop-down*/
     gap: 1.875rem; /* REM for consistent space between links */
     align-items: center;
     margin: 0;   
@@ -206,6 +212,7 @@ activates a light blurred background and guarantees redability*/
     color: #6B7D72;
 }
 
+/*workshop animated ticker banner: clips overflow, keeps single line, scrolls to #workshop */
 .ticker-banner {
     display: block;
     background-color: #3C4A43;
@@ -221,16 +228,19 @@ activates a light blurred background and guarantees redability*/
     transition: background-color 0.3s ease;
 }
 
+/* Hover feedback (affordance): underlines repeated banner text */
 .ticker-banner:hover .ticker-track span {
     text-decoration: underline;
     color: #FAF8F5;
 }
 
+/* Inline scrolling strip driven by infinite linear marquee animation */
 .ticker-track { 
     display: inline-block;
     animation: marquee 22s linear infinite;
 }
 
+/* Seamless horizontal loop: -50% matches repeated content width */
 .ticker-track span {
     font-family: 'IBMPlexMono', monospace;
     font-size: 0.75rem;
@@ -238,6 +248,7 @@ activates a light blurred background and guarantees redability*/
     text-transform: uppercase;
 }
 
+/* Loops horizontal scroll to -50% (half width of repeated spans) for seamless wrap */
 @keyframes marquee {  
     0% {
         transform: translateX(0); /*CSS Animation so that the text scrolls from right to left in a loop/*/
@@ -289,18 +300,22 @@ activates a light blurred background and guarantees redability*/
     color: #2C3531;
 }
 
-/* HERO SECTION STYLE */
+/* --- HERO SECTION --- */
+
+/* Full-viewport flex container */
 .hero-section {
-    position: relative;
+    position: relative; /*as parent element needs to be the anchor for the hero video*/
     min-height: 100vh;
     display: flex;
     align-items: center;/* Vertically centers hero copy inside the viewport */
     padding: 0 3.75rem; /* REM for lateral margins of the section*/
-    overflow: hidden;
+    overflow: hidden;/*clips background video overflow*/
 }
 
+/* Background video (z-index: 0) */
 .hero-video {
-    position: absolute;
+    position: absolute; /*anchored to the first positioned parent that is .hero-section 
+    and gets out of default document flow without pushing down hero-content */
     top: 50%;
     left: 50%;
     width: 100%;
@@ -310,7 +325,7 @@ activates a light blurred background and guarantees redability*/
     z-index: 0;
 }
 
-/* Hidden by default; displayed in Christmas mode via body.season-christmas */
+/* Seasonal Christmas video hidden by default; displayed in Christmas mode via body.season-christmas */
 .hero-video-christmas {
     display: none;
     position: absolute;
@@ -352,6 +367,7 @@ right such that it gives writings a white background to be readable,
     z-index: 1;
 }
 
+/* Foreground hero copy and CTAs stacked above media and overlay (z-index: 2) */
 .hero-content {
     position: relative;
     z-index: 2;/* Sits above both video layers and gradient overlay */
@@ -359,6 +375,7 @@ right such that it gives writings a white background to be readable,
     margin-top: 0;
 }
 
+/* Decorative Christmas wreath wrapper; revealed in Christmas mode */
 .wreath-decoration {
     display: none;
     margin-left: 10rem;
@@ -400,6 +417,7 @@ right such that it gives writings a white background to be readable,
     font-weight: 400;
 }
 
+/*Hero intro paragraph*/
 .hero-description {
     font-family: 'IBMPlexMono', monospace;
     font-size: 0.92rem;
@@ -411,7 +429,7 @@ right such that it gives writings a white background to be readable,
 /* Output message resulting from Java function newsletter-submit.
 Hidden by default, shown on the top of the page, over the hero, only in case of clicking "Join" 
 on submission form as seen on the .hero-newsletter-msg.is-visible */
-/* Fixed floating banner triggered by newsletter submission (newsletter-submit.js) */
+/* Floating newsletter confirmation*/
 .hero-newsletter-msg {
     display: none;
     position: fixed;
@@ -434,17 +452,17 @@ on submission form as seen on the .hero-newsletter-msg.is-visible */
     text-align: center;
 }
 
+/* Shows newsletter confirmation when toggled by newsletter-submit.js */
 .hero-newsletter-msg.is-visible {
     display: block;
 }
 
+/* Horizontal row of primary and secondary hero CTA links */
 .hero-buttons {
     display: flex;
     gap: 0.9375rem; /* REM: Usato per la distanza fissa tra i bottoni della hero */
     align-items: center;
 }
-
-/* hero buttons */
 
 /* EM used on buttons so padding and border-radius scale proportionally with font-size */
 .btn-primary {
@@ -481,6 +499,7 @@ on submission form as seen on the .hero-newsletter-msg.is-visible */
     background-color: rgba(60, 74, 67, 0.08);
 }
 
+/*Line separating hero from philosophy section*/
 .section-divider {
     border: none;               
     height: 0.125rem; /* REM: Usato per fissare lo spessore del divisore in modo stabile */                
@@ -489,7 +508,7 @@ on submission form as seen on the .hero-newsletter-msg.is-visible */
     margin: 0 auto;
 }
 
-/* Christmas divider by deafult hidden */
+/* Christmas divider by deafult hidden, shown in Christmas mode */
 .section-divider-christmas {
     display: none;
     text-align: center;
@@ -1925,11 +1944,13 @@ but #confirm-booking prevails over .is hidden because it is an ID which wins ove
         gap: 0.15rem;
     }
 
+    /*site logo gets smaller*/
     .site-logo {
         width: 2.25rem;
         height: 2.25rem;
     }
-
+ 
+    /*logo title gets smaller*/
     .logo-title {
         font-size: 0.75rem;
         line-height: 1.1;
@@ -1964,11 +1985,14 @@ but #confirm-booking prevails over .is hidden because it is an ID which wins ove
         z-index: 1000;
     }
 
-    .menu-toggle:checked ~ .nav-menu,
-    .nav-menu.is-open {
+    /*it opens throughout CSS selector  
+    .menu-toggle:checked ~ .nav-menu*/
+
+    .menu-toggle:checked ~ .nav-menu{
         display: block;
     }
 
+    /*Ul becomes vertical*/
     .nav-menu ul {
         flex-direction: column;
         align-items: stretch;
@@ -1982,7 +2006,8 @@ but #confirm-booking prevails over .is hidden because it is an ID which wins ove
     .nav-menu li:last-child {
         border-bottom: none;
     }
-
+    
+    /*takes up entire row*/
     .nav-menu a {
         display: block;
         padding: 0.85rem 1.25rem;
@@ -1992,12 +2017,13 @@ but #confirm-booking prevails over .is hidden because it is an ID which wins ove
 
     /*MEDIA QUERIES: ALL MAX-WIDTH 760px*/
     @media (max-width: 760px) {
-/*hero section media queries*/
+/*Hero section media queries: : flexible height and tighter mobile side/vertical padding */*/
     .hero-section {
         min-height: auto;
         padding: 3.5rem 1.25rem 3rem 1.25rem;
     }
 
+/*Top-to-bottom quick gradient to keep text readable*/
     .hero-overlay {
         background: linear-gradient(to bottom,
             rgba(250, 248, 245, 0.90) 0%,
@@ -2005,6 +2031,7 @@ but #confirm-booking prevails over .is hidden because it is an ID which wins ove
             rgba(250, 248, 245, 0.55) 100%);
     }
 
+/* Full-width hero text column with min-width: 0 to prevent flex overflow */
     .hero-content {
         width: 100%;
         max-width: 100%;
@@ -2012,30 +2039,35 @@ but #confirm-booking prevails over .is hidden because it is an ID which wins ove
         padding-top: 0;
     }
 
+    /* Compact eyebrow label on small screens */
     .hero-location {
         font-size: 0.65rem;
         letter-spacing: 1.8px;
         margin-bottom: 0.5rem;
     }
 
+    /* Scaled-down hero display title for mobile */
     .hero-title {
         font-size: 2.65rem;
         line-height: 1.08;
         letter-spacing: -0.5px;
     }
 
+    /* Scaled-down italic tagline */
     .hero-tagline {
         font-family: 'PlayfairDisplay', serif;
         font-size: 1.35rem;
         margin: 0.65rem 0 1rem 0;
     }
 
+    /* Compact body copy spacing on mobile */
     .hero-description {
         font-size: 0.82rem;
         line-height: 1.65;
         margin-bottom: 1.5rem;
     }
     
+    /* Adjusted top padding and width for mobile newsletter confirmation */
     .hero-newsletter-msg {
         top: 6rem;
         left: 1rem;
@@ -2044,6 +2076,7 @@ but #confirm-booking prevails over .is hidden because it is an ID which wins ove
         font-size: 0.88rem;
     }
 
+    /*Hero buttons by default in flex-direction row but as screens are smaller they are stacked in a column*/
     .hero-buttons {
         flex-direction: column;
         align-items: stretch;
@@ -2058,6 +2091,7 @@ but #confirm-booking prevails over .is hidden because it is an ID which wins ove
         padding: 0.85em 1.2em;
     }
 
+     /*Desktop margin left reduced in small screens and scaled down wreath decoration*/
     .wreath-decoration {
         margin-left: 0;
         margin-bottom: 0.5rem;

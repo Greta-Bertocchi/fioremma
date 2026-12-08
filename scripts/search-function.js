@@ -1,53 +1,49 @@
 // Runs once the initial HTML document has been completely shown
 document.addEventListener("DOMContentLoaded", () => {
-  // Maps search keywords/stems to target sections or subpages
+  // Keyword map: pairs of search stems/keywords and target sections or stub pages
   const keywordMap = {
-          bouquet: "fioremma-index.html#collections",
-          bouquets: "fioremma-index.html#collections",
-          collection: "fioremma-index.html#collections",
-          plant: "fioremma-index.html#collections",
-          plants: "fioremma-index.html#collections",
-          piant: "fioremma-index.html#collections",
-          rose: "fioremma-index.html#collections",
-          roses: "fioremma-index.html#collections",
-          wreath: "fioremma-index.html#events",
-          workshop: "fioremma-index.html#events",
-          event: "fioremma-index.html#events",
-          service: "services.html",
-          wedding: "services.html",
-          gallery: "gallery.html",
-        };
+    bouquet: "fioremma-index.html#collections",
+    bouquets: "fioremma-index.html#collections",
+    collection: "fioremma-index.html#collections",
+    plant: "fioremma-index.html#collections",
+    plants: "fioremma-index.html#collections",
+    piant: "fioremma-index.html#collections",
+    rose: "fioremma-index.html#collections",
+    roses: "fioremma-index.html#collections",
+    wreath: "fioremma-index.html#workshop",
+    workshop: "fioremma-index.html#workshop",
+    event: "fioremma-index.html#workshop",
+    service: "services-stub.html",
+    wedding: "services-stub.html",
+    gallery: "gallery-stub.html",
+  };
 
-        // Grabs the search input and submit button; exits early if the input is missing
-        const input = document.getElementById("siteSearchInput");
-        const button = document.getElementById("siteSearchBtn");
-        if (!input) return;
+  // Grabs the search input and submit button; exits early if the input is missing
+  const input = document.getElementById("siteSearchInput");
+  const button = document.getElementById("siteSearchBtn");
+  if (!input) return;
 
-  /*
-   * Reads the user's query, finds the first matching keyword in `keywordMap`
-   * (falling back to `#collections`), and either smooth-scrolls in place or navigates.
-   */
-        function runSearch() {
-        // Normalizes input text and aborts if empty
+  function runSearch() {
+    // Normalizes input text (trims leading/trailing spaces and lowercases)
     const query = input.value.trim().toLowerCase();
-    if (!query) return;
+    if (!query) return; // Stops the function if query is empty
 
-    // Finds the first mapped keyword contained inside the user's query
+    // First matching key in query (partial substring match)
     const matchedKey = Object.keys(keywordMap).find((key) =>
       query.includes(key)
     );
 
-    // Resolves destination URL; defaults to the Collections section on unmatched queries
+    // Mapped target or fallback to #collections
     const targetUrl = matchedKey
       ? keywordMap[matchedKey]
       : "fioremma-index.html#collections";
 
-    // Checks whether the user is already on the home page
+    // True when already on homepage
     const isHome =
       window.location.pathname.endsWith("fioremma-index.html") ||
       window.location.pathname === "/";
 
-    // Smooth-scrolls directly to #collections instead of reloading when already on home
+    // Smooth scroll in-page if already on home and target is #collections
     if (targetUrl === "fioremma-index.html#collections" && isHome) {
       const collectionsSection = document.getElementById("collections");
       if (collectionsSection) {
@@ -56,11 +52,11 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     }
 
-    // Navigates to the matched page or anchor
+    // Navigate to target URL/anchor
     window.location.href = targetUrl;
   }
 
-  // Triggers search on Enter key and prevents default form/key behavior
+  // Run search on Enter key
   input.addEventListener("keydown", (e) => {
     if (e.key === "Enter") {
       e.preventDefault();
@@ -68,7 +64,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
-  // Triggers search when clicking the search button
+  // Run search on button click
   if (button) {
     button.addEventListener("click", runSearch);
   }
