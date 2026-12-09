@@ -1478,7 +1478,7 @@ margin: 0 0 0.5rem;
 }
 
 
-.footer-col h4 {
+.footer-col h3 {
 font-size: 0.85rem;
 text-transform: uppercase;
 letter-spacing: 0.12em;
@@ -2017,7 +2017,7 @@ but #confirm-booking prevails over .is hidden because it is an ID which wins ove
 
     /*MEDIA QUERIES: ALL MAX-WIDTH 760px*/
     @media (max-width: 760px) {
-/*Hero section media queries: : flexible height and tighter mobile side/vertical padding */*/
+/*Hero section media queries: : flexible height and tighter mobile side/vertical padding */
     .hero-section {
         min-height: auto;
         padding: 3.5rem 1.25rem 3rem 1.25rem;
