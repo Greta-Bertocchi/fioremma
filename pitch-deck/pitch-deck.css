@@ -40,6 +40,45 @@
 }
 
 /* Headings */
+
+/* Title slide hierarchy */
+.reveal #title-slide {
+  text-align: center !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+}
+
+.reveal #title-slide .title {
+  font-size: 2.35em;
+  line-height: 1.08;
+  margin-bottom: 0.35em;
+  color: var(--fe-primary);
+}
+
+.reveal #title-slide .fe-title-tagline {
+  display: block;
+  font-size: 0.48em;
+  font-weight: 500;
+  font-style: italic;
+  letter-spacing: 0.04em;
+  color: var(--fe-accent);
+  margin-top: 0.25em;
+}
+
+.reveal #title-slide .subtitle {
+  font-size: 1.05em;
+  font-weight: 600;
+  color: var(--fe-primary);
+  margin-top: 0.6em;
+  margin-bottom: 0.9em;
+}
+
+.reveal #title-slide .quarto-title-author-name {
+  font-size: 0.9em;
+  color: var(--fe-muted);
+  letter-spacing: 0.03em;
+}
+
 .reveal h1 {
   color: var(--fe-primary);
   font-weight: 700;
@@ -314,6 +353,22 @@
   color: var(--fe-muted);
   margin-top: 0.15rem;
   text-align: center;
+}
+
+/* UX Fix 2 Code Pair: balanced, legible side-by-side code screenshots */
+.reveal .fe-code-pair {
+  align-items: flex-start !important;
+  gap: 1.4rem !important;
+  margin-top: 0.45rem !important;
+}
+
+.reveal .fe-code-pair img {
+  max-height: 310px !important;
+  max-width: 100% !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain !important;
+  border: 1px solid rgba(60, 74, 67, 0.14);
 }
 
 /* Reveal.js navigation chrome */

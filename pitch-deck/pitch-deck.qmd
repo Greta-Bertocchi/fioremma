@@ -1,5 +1,5 @@
 ---
-title: "FiorEmma — Botanical Artisanry in Bareggio"
+title: "FiorEmma<br><span class='fe-title-tagline'>Botanical Artisanry in Bareggio</span>"
 subtitle: "Web Communication Exam — Project & Technical Presentation"
 author: "Greta Bertocchi"
 format:
@@ -8,6 +8,7 @@ format:
     css: pitch-deck.css
     slide-number: true
     transition: fade
+    transition-speed: fast
     width: 1280
     height: 720
     margin: 0.06
@@ -22,7 +23,7 @@ A modular, seasonal website for **FiorEmma**, an independent floral boutique fou
 :::
 
 ::: {.column width="52%"}
-![FiorEmma shop](pitch%20deck/shop.jpeg){width="100%"}
+![FiorEmma shop](images/shop.jpeg){width="100%"}
 :::
 ::::
 
@@ -38,7 +39,7 @@ A modular, seasonal website for **FiorEmma**, an independent floral boutique fou
 :::
 
 ::: {.column width="40%"}
-![FiorEmma instagram](pitch%20deck/fioremma-instagram.jpeg){width="78%"}
+![FiorEmma Instagram](images/fioremma-instagram.jpeg){width="78%"}
 :::
 ::::
 
@@ -53,11 +54,11 @@ A modular, seasonal website for **FiorEmma**, an independent floral boutique fou
 
 :::: {.columns}
 ::: {.column width="50%"}
-![](pitch%20deck/color-palette.png){fig-alt="FiorEmma Color Palette"}
+![](images/color-palette.png){fig-alt="FiorEmma Color Palette"}
 :::
 
 ::: {.column width="50%"}
-![](pitch%20deck/typography.png){fig-alt="FiorEmma Typography"}
+![](images/typography.png){fig-alt="FiorEmma Typography"}
 :::
 ::::
 
@@ -73,7 +74,7 @@ A modular, seasonal website for **FiorEmma**, an independent floral boutique fou
 :::
 
 ::: {.column width="44%"}
-![](pitch%20deck/fioremma-moodboard.png){fig-alt="FiorEmma Moodboard"}
+![](images/fioremma-moodboard.png){fig-alt="FiorEmma Moodboard"}
 :::
 ::::
 
@@ -96,9 +97,9 @@ Modular structure:
 
 ## Header, Hero & Navigation
 
-- **Header:** Single-row Flexbox on desktop; 3-column CSS Grid & drawer at `≤ 1024px`; `sticky` + `.scrolled` via JS
-- **Hero:** Full-viewport video on desktop; `min-height: auto` + gradient overlay for mobile legibility
-- **Sections & Stubs:** Bootstrap 5 carousels (`#collectionsCarousel`, `#reviewsCarousel`), hover card swaps, and consistent stub pages
+- **Header:** Single-row Flexbox on desktop; 3-column CSS Grid & drawer at `≤ 1024px`; `sticky` + `.scrolled` on scroll via JS
+- **Hero:** Full-viewport video on desktop; `min-height: auto` + gradient overlay for mobile readability
+- **Sections & Stubs:** Bootstrap 5 carousels (`#collectionsCarousel`, `#reviewsCarousel`), hover image swaps, and consistent stub pages
 
 ---
 
@@ -110,11 +111,11 @@ Modular structure:
 - **≤ 760px:** Stacked sections and mobile spacing
 - **≤ 576px:** Compact contact layout
 
-![Desktop layout view](pitch%20deck/desktop-view.png)
+![Desktop layout view](images/desktop-view.png)
 :::
 
 ::: {.column .fe-mobile-top-right width="30%"}
-![Mobile layout view](pitch%20deck/mobile-view.png)
+![Mobile layout view](images/mobile-view.png)
 :::
 ::::
 
@@ -122,7 +123,7 @@ Modular structure:
 
 ## Responsive Breakpoints: Tablet (`≤ 1024px`)
 
-![Media query `≤ 1024px`: 3-column header grid and collapsible navigation drawer](screen%20code/media-query-screen.png){.fe-bp-single}
+![Media query `≤ 1024px`: 3-column header grid and collapsible navigation drawer](images/media-query-screen.png){.fe-bp-single}
 
 ---
 
@@ -130,11 +131,11 @@ Modular structure:
 
 :::: {.columns .fe-bp-mobile-pair}
 ::: {.column width="50%"}
-![Media query `≤ 760px`: stacked layout and adjusted spacing](screen%20code/media-query-screen-760.png)
+![Media query `≤ 760px`: stacked layout and adjusted spacing](images/media-query-screen-760.png)
 :::
 
 ::: {.column width="50%"}
-![Media query `≤ 576px`: compact contact and footer layout](screen%20code/media-query-screen-576.png)
+![Media query `≤ 576px`: compact contact and footer layout](images/media-query-screen-576.png)
 :::
 ::::
 
@@ -148,11 +149,11 @@ Modular structure:
 
 :::: {.columns}
 ::: {.column width="50%"}
-![](screen%20code/header-scrolled-screen.png){fig-alt="Header scrolled JavaScript code"}
+![](images/header-scrolled-screen.png){fig-alt="Header scrolled JavaScript code"}
 :::
 
 ::: {.column width="50%"}
-![](screen%20code/booking-submit-screen.png){fig-alt="Booking form validation and confirmation code"}
+![](images/booking-submit-screen.png){fig-alt="Booking form validation and confirmation code"}
 :::
 ::::
 
@@ -168,7 +169,7 @@ Modular structure:
 :::
 
 ::: {.column width="50%"}
-![](screen%20code/scrolling-code.png){fig-alt="Scroll behaviour"}
+![](images/scrolling-code.png){fig-alt="Scroll behaviour"}
 :::
 ::::
 
@@ -179,13 +180,13 @@ Modular structure:
 - **Problem:** Controls overlapped floral photos with low contrast
 - **Solution:** Moved arrows outside frame (`.fioremma-carousel`) with dark high-contrast styling
 
-:::: {.columns}
-::: {.column width="48%"}
-![](screen%20code/before-code-arrows.png){fig-alt="Gallery carousel before styling the external controls"}
+:::: {.columns .fe-code-pair}
+::: {.column width="50%"}
+![](images/before-code-arrows.png){fig-alt="Gallery carousel before styling the external controls"}
 :::
 
-::: {.column width="48%"}
-![](screen%20code/after-code-arrows.png){fig-alt="Gallery carousel after moving arrows outside and updating contrast" width="55%"}
+::: {.column width="50%"}
+![](images/after-code-arrows.png){fig-alt="Gallery carousel after moving arrows outside and updating contrast" width="55%"}
 :::
 ::::
 
@@ -195,11 +196,11 @@ Modular structure:
 
 :::: {.columns .fe-visual-results}
 ::: {.column .fe-bouquet-small width="50%"}
-![](screen%20code/before-arrows.png){fig-alt="Before transformation" width="100%"}
+![](images/before-arrows.png){fig-alt="Before transformation" width="100%"}
 :::
 
 ::: {.column .fe-after-shot width="50%"}
-![](screen%20code/after-arrows.png){fig-alt="After transformation" width="100%"}
+![](images/after-arrows.png){fig-alt="After transformation" width="100%"}
 :::
 ::::
 
@@ -211,7 +212,7 @@ Modular structure:
 - **Direct Contact:** WhatsApp API and newsletter for bookings and updates.
 - **Local Ties:** Bareggio initiatives (*Nuove Energie*, *Gelateria della Lety*).
 
-![Whatsapp API](images/social/whatsapp.png){fig-alt="WhatsApp API" width="15%"}
+![WhatsApp API](images/whatsapp.png){fig-alt="WhatsApp API" width="15%"}
 
 ---
 
@@ -223,11 +224,12 @@ Modular structure:
 
 ---
 
-## Lessons Learned
+## Lessons Learnt
 
-- What feels obvious to the developer can confuse real users
-- CSS specificity and mobile breakpoints demand continuous section-by-section testing
-- Working interactivity is essential to demonstrate real product quality
+- **Users don't think like the developer:** intuitive to build doesn't always mean intuitive to navigate
+- **Test early and incrementally:** section-by-section checks catch layout, specificity, and breakpoint bugs early
+- **Clarity keeps users:** simple navigation, readable type, and strong hierarchy keep visitors engaged and coming back
+- **Structure before styling:** clean HTML semantics and tidy folder paths make maintenance and debugging easier
 
 ---
 

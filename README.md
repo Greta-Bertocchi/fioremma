@@ -10,7 +10,7 @@
 A modular, seasonal website for **FiorEmma**, an independent floral boutique founded in 2025 by **Emma** and **Raffaella** in Bareggio (Milan).
 
 <p align="center">
-  <img src="pitch%20deck/shop.jpeg" alt="FiorEmma shop" width="55%" />
+  <img src="pitch-deck/images/shop.jpeg" alt="FiorEmma shop" width="55%" />
 </p>
 
 ---
@@ -22,7 +22,7 @@ A modular, seasonal website for **FiorEmma**, an independent floral boutique fou
 - **Goal:** Build an interactive web hub matching the boutique's calm identity.
 
 <p align="center">
-  <img src="pitch%20deck/fioremma-instagram.jpeg" alt="FiorEmma Instagram profile" width="32%" />
+  <img src="pitch-deck/images/fioremma-instagram.jpeg" alt="FiorEmma Instagram profile" width="32%" />
 </p>
 
 ---
@@ -36,7 +36,7 @@ A modular, seasonal website for **FiorEmma**, an independent floral boutique fou
 
 | Color Palette | Typography |
 | :---: | :---: |
-| <img src="pitch%20deck/color-palette.png" alt="FiorEmma Color Palette" width="100%" /> | <img src="pitch%20deck/typography.png" alt="FiorEmma Typography" width="100%" /> |
+| <img src="pitch-deck/images/color-palette.png" alt="FiorEmma Color Palette" width="100%" /> | <img src="pitch-deck/images/typography.png" alt="FiorEmma Typography" width="100%" /> |
 
 ---
 
@@ -47,7 +47,7 @@ A modular, seasonal website for **FiorEmma**, an independent floral boutique fou
 - **Values:** Craft over mass production; clear, accessible interaction.
 
 <p align="center">
-  <img src="pitch%20deck/fioremma-moodboard.png" alt="FiorEmma Moodboard" width="55%" />
+  <img src="pitch-deck/images/fioremma-moodboard.png" alt="FiorEmma Moodboard" width="55%" />
 </p>
 
 ---
@@ -67,9 +67,9 @@ Modular structure:
 
 ## Header, Hero & Navigation
 
-- **Header:** Single-row Flexbox on desktop; 3-column CSS Grid & drawer at `≤ 1024px`; `sticky` + `.scrolled` via JS
+- **Header:** Single-row Flexbox on desktop; 3-column CSS Grid & drawer at `≤ 1024px`; `sticky` + `.scrolled` on scroll via JS
 - **Hero:** Full-viewport video on desktop; `min-height: auto` + gradient overlay for mobile legibility
-- **Sections & Stubs:** Bootstrap 5 carousels (`#collectionsCarousel`, `#reviewsCarousel`), hover card swaps, and consistent stub pages
+- **Sections & Stubs:** Bootstrap 5 carousels (`#collectionsCarousel`, `#reviewsCarousel`), hover image swaps, and consistent stub pages
 
 ---
 
@@ -81,14 +81,14 @@ Modular structure:
 
 | Desktop Layout (`> 1024px`) | Mobile Layout (`≤ 760px`) |
 | :---: | :---: |
-| <img src="pitch%20deck/desktop-view.png" alt="Desktop layout view" width="100%" /> | <img src="pitch%20deck/mobile-view.png" alt="Mobile layout view" width="62%" /> |
+| <img src="pitch-deck/images/desktop-view.png" alt="Desktop layout view" width="100%" /> | <img src="pitch-deck/images/mobile-view.png" alt="Mobile layout view" width="62%" /> |
 
 ---
 
 ## Responsive Breakpoints: Tablet (`≤ 1024px`)
 
 <p align="center">
-  <img src="screen%20code/media-query-screen.png" alt="Media query 1024px" width="75%" /><br />
+  <img src="pitch-deck/images/media-query-screen.png" alt="Media query 1024px" width="75%" /><br />
   <em>Media query <code>≤ 1024px</code>: 3-column header grid and collapsible navigation drawer</em>
 </p>
 
@@ -98,7 +98,7 @@ Modular structure:
 
 | Breakpoint `≤ 760px` | Breakpoint `≤ 576px` |
 | :---: | :---: |
-| <img src="screen%20code/media-query-screen-760.png" alt="Media query 760px" width="100%" /> | <img src="screen%20code/media-query-screen-576.png" alt="Media query 576px" width="100%" /> |
+| <img src="pitch-deck/images/media-query-screen-760.png" alt="Media query 760px" width="100%" /> | <img src="pitch-deck/images/media-query-screen-576.png" alt="Media query 576px" width="100%" /> |
 | *Stacked layout and adjusted spacing* | *Compact contact and footer layout* |
 
 ---
@@ -111,7 +111,7 @@ Modular structure:
 
 | Scroll-Triggered Header (`.scrolled`) | Booking Validation & Confirmation |
 | :---: | :---: |
-| <img src="screen%20code/header-scrolled-screen.png" alt="Header scrolled JavaScript code" width="100%" /> | <img src="screen%20code/booking-submit-screen.png" alt="Booking form validation and confirmation code" width="100%" /> |
+| <img src="pitch-deck/images/header-scrolled-screen.png" alt="Header scrolled JavaScript code" width="100%" /> | <img src="pitch-deck/images/booking-submit-screen.png" alt="Booking form validation and confirmation code" width="100%" /> |
 
 ---
 
@@ -122,7 +122,7 @@ Modular structure:
 - **Fix:** Smooth automatic scroll to top (`prefers-reduced-motion` aware).
 
 <p align="center">
-  <img src="screen%20code/scrolling-code.png" alt="Scroll behaviour" width="65%" />
+  <img src="pitch-deck/images/scrolling-code.png" alt="Scroll behaviour" width="65%" />
 </p>
 
 ---
@@ -134,7 +134,7 @@ Modular structure:
 
 | Before (CSS Controls) | After (External High-Contrast Controls) |
 | :---: | :---: |
-| <img src="screen%20code/before-code-arrows.png" alt="Gallery carousel before styling the external controls" width="100%" /> | <img src="screen%20code/after-code-arrows.png" alt="Gallery carousel after moving arrows outside and updating contrast" width="100%" /> |
+| <img src="pitch-deck/images/before-code-arrows.png" alt="Gallery carousel before styling the external controls" width="100%" /> | <img src="pitch-deck/images/after-code-arrows.png" alt="Gallery carousel after moving arrows outside and updating contrast" width="100%" /> |
 
 ---
 
@@ -142,7 +142,7 @@ Modular structure:
 
 | Before Transformation | After Transformation |
 | :---: | :---: |
-| <img src="screen%20code/before-arrows.png" alt="Before transformation" width="80%" /> | <img src="screen%20code/after-arrows.png" alt="After transformation" width="100%" /> |
+| <img src="pitch-deck/images/before-arrows.png" alt="Before transformation" width="80%" /> | <img src="pitch-deck/images/after-arrows.png" alt="After transformation" width="100%" /> |
 
 ---
 
@@ -166,11 +166,12 @@ Modular structure:
 
 ---
 
-## Lessons Learned
+## Lessons Learnt
 
-- What feels obvious to the developer can confuse real users
-- CSS specificity and mobile breakpoints demand continuous section-by-section testing
-- Working interactivity is essential to demonstrate real product quality
+- **Users don't think like the developer:** intuitive to build doesn't always mean intuitive to navigate
+- **Test early and incrementally:** section-by-section checks catch layout, specificity, and breakpoint bugs early
+- **Clarity keeps users:** simple navigation, readable type, and strong hierarchy keep visitors engaged and coming back
+- **Structure before styling:** clean HTML semantics and tidy folder paths make maintenance and debugging easier
 
 ---
 
