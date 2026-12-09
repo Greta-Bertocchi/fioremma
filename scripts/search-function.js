@@ -2,17 +2,17 @@
 document.addEventListener("DOMContentLoaded", () => {
   // Keyword map: pairs of search stems/keywords and target sections or stub pages
   const keywordMap = {
-    bouquet: "fioremma-index.html#collections",
-    bouquets: "fioremma-index.html#collections",
-    collection: "fioremma-index.html#collections",
-    plant: "fioremma-index.html#collections",
-    plants: "fioremma-index.html#collections",
-    piant: "fioremma-index.html#collections",
-    rose: "fioremma-index.html#collections",
-    roses: "fioremma-index.html#collections",
-    wreath: "fioremma-index.html#workshop",
-    workshop: "fioremma-index.html#workshop",
-    event: "fioremma-index.html#workshop",
+    bouquet: "index.html#collections",
+    bouquets: "index.html#collections",
+    collection: "index.html#collections",
+    plant: "index.html#collections",
+    plants: "index.html#collections",
+    piant: "index.html#collections",
+    rose: "index.html#collections",
+    roses: "index.html#collections",
+    wreath: "index.html#workshop",
+    workshop: "index.html#workshop",
+    event: "index.html#workshop",
     service: "services-stub.html",
     wedding: "services-stub.html",
     gallery: "gallery-stub.html",
@@ -36,15 +36,15 @@ document.addEventListener("DOMContentLoaded", () => {
     // Mapped target or fallback to #collections
     const targetUrl = matchedKey
       ? keywordMap[matchedKey]
-      : "fioremma-index.html#collections";
+      : "index.html#collections";
 
     // True when already on homepage
     const isHome =
-      window.location.pathname.endsWith("fioremma-index.html") ||
+      window.location.pathname.endsWith("index.html") ||
       window.location.pathname === "/";
 
     // Smooth scroll in-page if already on home and target is #collections
-    if (targetUrl === "fioremma-index.html#collections" && isHome) {
+    if (targetUrl === "index.html#collections" && isHome) {
       const collectionsSection = document.getElementById("collections");
       if (collectionsSection) {
         collectionsSection.scrollIntoView({ behavior: "smooth" });

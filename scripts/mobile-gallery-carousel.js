@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const carouselInner = carousel.querySelector(".carousel-inner");
   if (!carouselInner) return;
 
-  // Salviamo le card nell'ordine originale del tuo HTML
+  // Save my cards into my HTML original order
   const allCards = Array.from(carouselInner.querySelectorAll(".collection-card"));
   let currentMode = null;
 
@@ -31,7 +31,7 @@ document.addEventListener("DOMContentLoaded", function () {
       const container = document.createElement("div");
       container.className = "collections-container";
 
-      // Mantiene la classe usata nella seconda slide su desktop
+      //Keeps the second class as used in the desktop version
       if (!isMobile && i >= 4) {
         container.classList.add("collections-container--four");
       }

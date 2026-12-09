@@ -28,6 +28,12 @@ body.season-christmas .hamburger span {
     background-color: #3C4A3C;
 }
 
+body.season-christmas .website-header.scrolled .hamburger span,
+body.season-christmas .stub-page .website-header .hamburger span {
+    background-color: #ffffff;
+}
+
+
 /* High-contrast white header elements over crimson scrolled or stub header */
 body.season-christmas .website-header.scrolled .nav-menu a,
 body.season-christmas .stub-page .website-header .nav-menu a {

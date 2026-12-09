@@ -56,7 +56,7 @@ A modular, seasonal website for **FiorEmma**, an independent floral boutique fou
 
 Modular structure:
 
-`fioremma-index.html` anchors and stub views (`services-stub.html`, `gallery-stub.html`, `booking-stub.html`).
+`index.html` anchors and stub views (`services-stub.html`, `gallery-stub.html`, `booking-stub.html`).
 
 - **Shared Foundation:** Header, footer, scripts, WhatsApp API, palette, Flexbox shell, `#thank-you-banner`
 - **1. Atmosphere (`Hero` + `Philosophy`):** Full-viewport desktop video + gradient overlay
