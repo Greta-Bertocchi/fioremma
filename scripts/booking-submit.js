@@ -1,22 +1,27 @@
 // Run the booking logic only after the HTML document is fully loaded
 document.addEventListener('DOMContentLoaded', () => {
-    // Get references to the booking form and the confirmation message container
     const bookingForm = document.getElementById('booking-form');
     const confirmBooking = document.getElementById('confirm-booking');
 
+    // Hide confirmation box until a booking is submitted
+    if (confirmBooking) {
+        confirmBooking.style.display = 'none';
+    }
+
     // Handle form submission
-    bookingForm.addEventListener('submit', (event) => {
-        // Prevent default browser submission and page reload
+    bookingForm?.addEventListener('submit', (event) => {
         event.preventDefault();
 
-        // Read and clean user input values safely
+        // Read and clean input values
         const name = document.getElementById('name')?.value.trim() || '';
         const email = document.getElementById('email')?.value.trim() || '';
         const day = document.getElementById('day')?.value || '';
 
-        // Hide the form and display the personalized confirmation message
-        bookingForm.classList.add('is-hidden');
-        confirmBooking.textContent = `Thank you, ${name}! Your booking for ${day} has been received. A confirmation email will be sent to ${email}.`;
-        confirmBooking.classList.remove('is-hidden');
+        // Hide form and show confirmation message
+        bookingForm.style.display = 'none';
+        if (confirmBooking) {
+            confirmBooking.textContent = `Thank you, ${name}! Your booking for ${day} has been received. A confirmation email will be sent to ${email}.`;
+            confirmBooking.style.display = 'block';
+        }
     });
 });

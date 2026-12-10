@@ -88,7 +88,7 @@ Modular structure:
 `index.html` anchors and stub views (`services-stub.html`, `gallery-stub.html`, `booking-stub.html`).
 :::
 
-- **Shared Foundation:** Header, footer, scripts, WhatsApp API, palette, Flexbox shell, `#thank-you-banner`
+- **Shared Foundation:** Header, footer, scripts, WhatsApp API, palette, Flexbox & CSS Grid layout, newsletter confirmation
 - **1. Atmosphere (`Hero` + `Philosophy`):** Full-viewport desktop video + gradient overlay
 - **2. Craft (`Workshop` + `Collections`):** Hover image-swap cards + desktop carousel / mobile `scroll-snap`
 - **3. Action (`Reviews` + `Contacts` + `Stubs`):** Social proof, contacts, and dedicated sub-views
@@ -108,7 +108,7 @@ Modular structure:
 :::: {.columns .fe-resp-layout}
 ::: {.column .fe-resp-left width="62%"}
 - **≤ 1024px:** 3-column header grid and collapsible menu
-- **≤ 760px:** Stacked sections and mobile spacing
+- **≤ 768px:** Stacked sections and mobile spacing
 - **≤ 576px:** Compact contact layout
 
 ![Desktop layout view](images/desktop-view.png)
@@ -127,11 +127,11 @@ Modular structure:
 
 ---
 
-## Responsive Breakpoints: Mobile (`≤ 760px` & `≤ 576px`)
+## Responsive Breakpoints: Mobile (`≤ 768px` & `≤ 576px`)
 
 :::: {.columns .fe-bp-mobile-pair}
 ::: {.column width="50%"}
-![Media query `≤ 760px`: stacked layout and adjusted spacing](images/media-query-screen-760.png)
+![Media query `≤ 768px`: stacked layout and adjusted spacing](images/media-query-screen-768.png)
 :::
 
 ::: {.column width="50%"}

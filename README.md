@@ -58,7 +58,7 @@ Modular structure:
 
 `index.html` anchors and stub views (`services-stub.html`, `gallery-stub.html`, `booking-stub.html`).
 
-- **Shared Foundation:** Header, footer, scripts, WhatsApp API, palette, Flexbox shell, `#thank-you-banner`
+- **Shared Foundation:** Header, footer, scripts, WhatsApp API, palette, Flexbox & CSS Grid layout, newsletter confirmation
 - **1. Atmosphere (`Hero` + `Philosophy`):** Full-viewport desktop video + gradient overlay
 - **2. Craft (`Workshop` + `Collections`):** Hover image-swap cards + desktop carousel / mobile `scroll-snap`
 - **3. Action (`Reviews` + `Contacts` + `Stubs`):** Social proof, contacts, and dedicated sub-views
@@ -76,10 +76,10 @@ Modular structure:
 ## Design & Responsiveness
 
 - **≤ 1024px:** 3-column header grid and collapsible menu
-- **≤ 760px:** Stacked sections and mobile spacing
+- **≤ 768px:** Stacked sections and mobile spacing
 - **≤ 576px:** Compact contact layout
 
-| Desktop Layout (`> 1024px`) | Mobile Layout (`≤ 760px`) |
+| Desktop Layout (`> 1024px`) | Mobile Layout (`≤ 768px`) |
 | :---: | :---: |
 | <img src="pitch-deck/images/desktop-view.png" alt="Desktop layout view" width="100%" /> | <img src="pitch-deck/images/mobile-view.png" alt="Mobile layout view" width="62%" /> |
 
@@ -94,11 +94,11 @@ Modular structure:
 
 ---
 
-## Responsive Breakpoints: Mobile (`≤ 760px` & `≤ 576px`)
+## Responsive Breakpoints: Mobile (`≤ 768px` & `≤ 576px`)
 
-| Breakpoint `≤ 760px` | Breakpoint `≤ 576px` |
+| Breakpoint `≤ 768px` | Breakpoint `≤ 576px` |
 | :---: | :---: |
-| <img src="pitch-deck/images/media-query-screen-760.png" alt="Media query 760px" width="100%" /> | <img src="pitch-deck/images/media-query-screen-576.png" alt="Media query 576px" width="100%" /> |
+| <img src="pitch-deck/images/media-query-screen-768.png" alt="Media query 768px" width="100%" /> | <img src="pitch-deck/images/media-query-screen-576.png" alt="Media query 576px" width="100%" /> |
 | *Stacked layout and adjusted spacing* | *Compact contact and footer layout* |
 
 ---

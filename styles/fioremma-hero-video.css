@@ -259,7 +259,6 @@ activates a light blurred background and guarantees redability*/
 }
 
 /* Hidden CSS checkbox */
-
 .menu-toggle {
     position: absolute;
     opacity: 0;
@@ -409,7 +408,7 @@ right such that it gives writings a white background to be readable,
 }
 
 .hero-tagline {
-    font-family: 'Playfair Display', serif;
+    font-family: 'PlayfairDisplay', serif;
     font-size: 2.2rem;
     color: #555555;
     margin: 0.9375rem 0 1.25rem 0; /* REM: Usato per margini verticali di layout globali */
@@ -460,7 +459,7 @@ on submission form as seen on the .hero-newsletter-msg.is-visible */
 /* Horizontal row of primary and secondary hero CTA links */
 .hero-buttons {
     display: flex;
-    gap: 0.9375rem; /* REM: Usato per la distanza fissa tra i bottoni della hero */
+    gap: 0.9375rem;
     align-items: center;
 }
 
@@ -475,7 +474,7 @@ on submission form as seen on the .hero-newsletter-msg.is-visible */
     letter-spacing: 1.5px;
     border-radius: 2em; 
     transition: all 0.3s ease;
-    box-shadow: 0 0.25rem 0.9375rem rgba(60, 74, 67, 0.15); /* REM: Usato per stabilità geometrica dell'ombra */
+    box-shadow: 0 0.25rem 0.9375rem rgba(60, 74, 67, 0.15);
 }
 
 .btn-primary:hover {
@@ -523,25 +522,26 @@ on submission form as seen on the .hero-newsletter-msg.is-visible */
 }
 
 /* --- PHILOSOPHY SECTION --- */
+/* Section wrapper*/
 .philosophy-section {
     position: relative;
-    z-index: 1;
     margin-top: 1rem;
     padding: 3.25rem 0;
-    background-color: rgba(50, 110, 64, 0.3); /* verde salvia tenue */
+    background-color: rgba(50, 110, 64, 0.3);
 }
 
-
+/* Two-column equal-width grid container centered within a max-width container */
 .philosophy-container {
-    max-width: 78.125rem; /* REM: Usato per il limite strutturale del contenitore */
-    margin: 3rem auto 0; /* centra orizzontalmente e mantiene il margine in alto */
-    padding: 0 2.5rem; /* REM: Usato per i margini laterali fissi */
+    max-width: 78.125rem;
+    margin: 3rem auto 0;
+    padding: 0 2.5rem;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 4.375rem; /* REM: Usato per la griglia, garantisce una distanza fissa tra le colonne */
+    gap: 4.375rem;
     align-items: center;
 }
 
+/* Vertical flex stack for media cards in the left column */
 .philosophy-media-column {
     display: flex;
     flex-direction: column;
@@ -557,29 +557,30 @@ on submission form as seen on the .hero-newsletter-msg.is-visible */
     box-shadow: 0 0.625rem 1.875rem rgba(44, 53, 49, 0.06);
 }
 
+/* Team photo fills card width with fixed height and cropped aspect ratio */
 .philosophy-card--team .philosophy-img {
     width: 100%;
     height: 18.5rem;
-    object-fit: cover; /* mantains proportions and fills the box, cropping if necessary */
+    object-fit: cover;
 }
 
 .philosophy-card--mascot {
-    width: auto; /*adaptive to different screens*/
+    width: auto; /* Scales naturally across viewports */
     max-width: 17.5rem;
 }
 
 .philosophy-card--mascot .philosophy-img {
-    width: auto; /*il browser mantiene le proporzioni originali dell'immagine mentre scala la larghezza*/
-    max-width: 100%; /*Expansion is capped to the original dimensions
-shrinkage not so*/
+    width: auto; /* Preserves aspect ratio while scaling width */
+    max-width: 100%; /* Caps expansion at natural image width */
     height: auto;
     max-height: 23rem;
-    align-self: center;
-    object-fit: contain; /*mantains proportions without cropping */
+    align-self: center; /* Centers image along the cross axis of the flex column */
+    object-fit: contain; /* Keeps full image uncropped */
 }
 
+/* Block image formatting and smooth hover zoom */
 .philosophy-img {
-    display: block; /*removes undesired space under image*/
+    display: block;
     border-radius: 0.25rem;
     transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
 }
@@ -588,6 +589,7 @@ shrinkage not so*/
     transform: scale(1.02);
 }
 
+/* Card caption typography */
 .philosophy-card figcaption {
     padding: 0.6rem 0.35rem 0.2rem;
     font-family: 'PlayfairDisplay', serif;
@@ -597,28 +599,31 @@ shrinkage not so*/
     line-height: 1.4;
 }
 
+/* Right editorial column inner left spacing */
 .philosophy-content {
-    padding-left: 1.25rem; /* REM: Usato per il padding strutturale interno */
+    padding-left: 1.25rem;
 }
 
+/* Uppercase label */
 .philosophy-content .section-subtitle {
     font-family: 'IBMPlexMono', monospace;
     font-size: 0.72rem;
-    letter-spacing: 3px; 
+    letter-spacing: 3px;
     color: #eff4ef;
     text-transform: uppercase;
-    margin-bottom: 0.75rem; /* REM: Usato per spaziatura fissa */
+    margin-bottom: 0.75rem;
     display: block;
     font-weight: 500;
 }
 
+/* Main section heading */
 .section-title {
     font-family: 'CormorantGaramond', serif;
     font-size: 3.2rem;
     color: #3c4a43;
     line-height: 1.2;
     font-weight: 400;
-    margin-bottom: 1.25rem; /* REM: Usato per spaziatura fissa sotto il titolo */
+    margin-bottom: 1.25rem;
 }
 
 .section-title span {
@@ -627,37 +632,41 @@ shrinkage not so*/
     color: #3C4A43;
 }
 
+/* Body copy*/
 .philosophy-text,
 .philosophy-text-lead {
     font-family: 'SpecialElite', serif;
     font-size: 1.05rem;
     color: #2C3531;
     line-height: 1.8;
-    margin-bottom: 1.25rem; /* REM: Usato per margini di blocco stabili */
+    margin-bottom: 1.25rem;
     font-weight: 400;
 }
 
+/* Floated drop cap on the opening letter of the lead paragraph */
 .philosophy-text-lead::first-letter {
-    font-size: 3.8rem;            
-    font-weight: bold;            
-    float: left;                    
-    line-height: 0.8;             
-    margin-right: 0.75rem; /* REM: Usato per spaziatura fissa del capolettera */           
-    margin-top: 0.25rem; /* REM: Usato per allineamento verticale stabile */              
-    color: #C85A32;             
+    font-size: 3.8rem;
+    font-weight: bold;
+    float: left;
+    line-height: 0.8;
+    margin-right: 0.75rem;
+    margin-top: 0.25rem;
+    color: #C85A32;
     font-family: Georgia, serif;
 }
 
+/* SEO Optimization and screen reader accessibility with semantic tag "strong" */
 .philosophy-text strong {
     color: #1a211e;
     font-weight: 600;
 }
 
+/* Floating pullquote aligned to the right inside the philosophy column */
 .pullquote {
     float: right;
     width: 45%;
-    margin: 0.3125rem 0 0.9375rem 1.375rem; /* REM: Usato per margini fissi e prevedibili del box citazione */
-    padding: 0.75rem 0 0.75rem 1.125rem; /* REM: Usato per il padding interno strutturale fisso */
+    margin: 0.3125rem 0 0.9375rem 1.375rem;
+    padding: 0.75rem 0 0.75rem 1.125rem;
     border-left: 2px solid #3C4A43;
     font-family: 'PlayfairDisplay', serif;
     font-size: 1.15rem;
@@ -666,17 +675,28 @@ shrinkage not so*/
     line-height: 1.4;
 }
 
+/* Decorative opening quotation mark floated to the left of the pullquote */
+.pullquote::before {
+    content: "\0201c";
+    float: left;
+    padding: .1em .2em .2em 0;
+    font-size: 3em;
+    line-height: .3em;
+}
+
+/* Quote attribution line */
 .pullquote small {
     display: block;
     font-family: 'IBMPlexMono', monospace;
     font-size: 0.7rem;
     font-style: normal;
     color: #7A8B79;
-    margin-top: 0.5rem; /* REM: Usato per spaziatura fissa */
+    margin-top: 0.5rem;
     text-transform: uppercase;
     letter-spacing: 1px;
 }
 
+/* Clearfix pseudo-element to contain floated elements inside .philosophy-content */
 .philosophy-content::after {
     content: "";
     display: table;
@@ -684,11 +704,13 @@ shrinkage not so*/
 }
 
 /* --- WORKSHOP SECTION --- */
+/* Outer section wrapper with fixed vertical rem spacing */
 .workshop-section {
-    padding: 6.25rem 0; /* REM: Usato per il padding verticale globale della sezione */
+    padding: 6.25rem 0;
     background-color: #faf8f5;
 }
 
+/* Centered workshop eyebrow label */
 .workshop-content .section-subtitle {
     text-align: center;
     display: block;
@@ -697,6 +719,7 @@ shrinkage not so*/
     font-family: 'CormorantGaramond', monospace;
 }
 
+/* Centered workshop heading */
 .workshop-section .section-title {
     font-family: 'SpecialElite';
     text-transform: none;
@@ -704,38 +727,39 @@ shrinkage not so*/
     margin: 2rem auto;
     display: block;
     line-height: 1.15;
-
 }
 
-
+/* Two-column equal-width CSS Grid card container */
 .workshop-container {
-    max-width: 78.125rem; /* REM: Usato per bloccare la larghezza massima del box workshop */
+    max-width: 78.125rem;
     margin: 0 auto;
-    padding: 3.125rem; /* REM: Usato per il padding interno strutturale del box */
+    padding: 3.125rem;
     display: grid;
     background-color: #ffffff;
     grid-template-columns: 1fr 1fr;
-    gap: 4.375rem; /* REM: Usato per la spaziatura fissa tra le colonne della griglia */
-    border-radius: 0.75rem; /* REM: Usato per la geometria dei bordi arrotondati */
+    gap: 4.375rem;
+    border-radius: 0.75rem;
     border: 1px solid rgba(60, 74, 67, 0.08);
-    box-shadow: 0 0.625rem 1.875rem rgba(60, 74, 67, 0.06); /* REM: Ombra strutturale fissa */
+    box-shadow: 0 0.625rem 1.875rem rgba(60, 74, 67, 0.06);
     overflow: hidden;
     align-items: center;
 }
 
+/* Wrapper for stacked hover images */
 .workshop-image-wrapper {
     width: 100%;
-    height: 32.5rem; /* REM: Usato per l'altezza fissa dell'immagine workshop */
-    border-radius: 0.375rem; /* REM: Usato per bordi arrotondati stabili */
+    height: 32.5rem;
+    border-radius: 0.375rem;
     overflow: hidden;
     box-shadow: 0 0.625rem 1.875rem rgba(44, 53, 49, 0.06);
-    position: relative; /*to overlap images*/
+    position: relative;
 }
 
+/* Layered primary and secondary workshop photos */
 .workshop-img,
 .secondary-image {
     position: absolute;
-    inset: 0; /* Equivale a top: 0; right: 0; bottom: 0; left: 0; */
+    inset: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -752,6 +776,7 @@ shrinkage not so*/
     z-index: 2;
 }
 
+/* Swap image and zoom slightly on hover */
 .workshop-image-wrapper:hover .secondary-image {
     opacity: 1;
     transform: scale(1.05);
@@ -760,15 +785,18 @@ shrinkage not so*/
 .workshop-image-wrapper:hover .workshop-img {
     transform: scale(1.05);
 }
+
+/* Centered snowflake icon */
 #snowflake-icon {
-    width: 1.875rem; /* REM: Usato per dimensioni fisse dell'icona SVG */
-    height: 1.875rem; /* REM: Stesso motivo del width */
+    width: 1.875rem;
+    height: 1.875rem;
     margin-left: auto;
     margin-right: auto;
     display: block;
-    margin-bottom: 1.25rem; /* REM: Spaziatura fissa sotto l'icona */
+    margin-bottom: 1.25rem;
 }
 
+/* Vertical flex column for workshop text */
 .workshop-content {
     display: flex;
     flex-direction: column;
@@ -780,22 +808,23 @@ shrinkage not so*/
     font-size: 0.95rem;
     line-height: 1.7;
     color: #555555;
-    margin-bottom: 1.875rem; /* REM: Spaziatura fissa sotto il testo */
+    margin-bottom: 1.875rem;
 }
 
+/* Vertical flex list of workshop details */
 .workshop-details {
     display: flex;
     flex-direction: column;
-    gap: 0.875rem; /* REM: Spaziatura fissa tra i dettagli */
-    margin-bottom: 2.1875rem; /* REM: Margine inferiore strutturale */
+    gap: 0.875rem;
+    margin-bottom: 2.1875rem;
     border-top: 1px solid #f0ece1;
-    padding-top: 1.25rem; /* REM: Padding superiore strutturale */
+    padding-top: 1.25rem;
 }
 
 .detail-item {
     display: flex;
     flex-direction: column;
-    gap: 0.125rem; /* REM: Micro-spaziatura fissa */
+    gap: 0.125rem;
 }
 
 .detail-label {
@@ -817,37 +846,40 @@ shrinkage not so*/
     font-weight: normal;
 }
 
-/* BOTTONE WORKSHOP */
+/* Workshop and review CTA button */
 .btn-third {
     display: inline-block;
     background-color: #8FA297;
     color: #FFFFFF;
-    margin-top: 1.875rem; /* REM: Spaziatura fissa superiore */
+    margin-top: 1.875rem;
     align-self: center;
     text-decoration: none;
     font-family: 'Cormorant Garamond', serif;
     font-size: 0.7rem;
     font-weight: bold;
     letter-spacing: 1.5px;
-    border-radius: 3em; /* EM: Usato per rendere il bordo arrotondato proporzionale al testo del bottone */
-    padding: 1.2em 2.4em; /* EM: Usato per garantire che il padding cresca o diminuisca in armonia con la grandezza del testo */
-    box-shadow: 0 0.25rem 0.75rem rgba(143, 162, 151, 0.3); /* REM: Ombra fissa e stabile */
+    border-radius: 3em;
+    padding: 1.2em 2.4em;
+    box-shadow: 0 0.25rem 0.75rem rgba(143, 162, 151, 0.3);
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
 }
 
 .btn-third:hover {
-    background-color: rgba(189, 158, 34, 0.8);
+    background-color: #B68A1E;
+    color: #FFFFFF;
 }
 
-/* COLLECTIONS */
+/*--- COLLECTIONS ---*/
 .collections-section {
     background-color: #FAF8F5;
-    padding: 2rem 0; /* REM: Padding verticale strutturale della sezione */
+    padding: 2rem 0;
 }
 
+/* Flex header with title group and CTA button */
 .collections-header {
-    max-width: 78.125rem; /* REM: Larghezza massima fissa del blocco header collezioni */
-    margin: 0 auto 2.5rem auto; /* REM: Margini di layout fissi */
-    padding: 0 2.5rem; /* REM: Padding laterale fisso */
+    max-width: 78.125rem;
+    margin: 0 auto 2.5rem auto;
+    padding: 0 2.5rem;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -876,20 +908,22 @@ shrinkage not so*/
     margin: 0;
 }
 
+/* 4-column desktop grid */
 .collections-container {
-    max-width: 78.125rem; /* REM: Larghezza massima fissa della griglia collezioni */
+    max-width: 78.125rem;
     margin: 0 auto;
-    padding: 0 2.5rem 1.875rem 2.5rem; /* REM: Padding strutturale fisso della griglia */
+    padding: 0 2.5rem 1.875rem 2.5rem;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 1.875rem; /* REM: Distanza fissa e stabile tra le card della griglia */
+    gap: 1.875rem;
 }
 
-/* Mobile track is hidden on desktop (> 760px) so the 2-slide Bootstrap carousel is shown */
+/* Hidden on desktop; shown on mobile as a scroll-snap track */
 .collections-mobile-track {
     display: none;
 }
 
+/* Vertical flex card */
 .collection-card {
     background-color: #FFFFFF;
     border-radius: 8px;
@@ -900,15 +934,17 @@ shrinkage not so*/
     flex-direction: column;
 }
 
+/* Card photo wrapper */
 .collections-photo {
     width: 100%;
-    height: 21.875rem; /* REM: Altezza fissa e stabile dei box immagine delle card */
+    height: 21.875rem;
     overflow: hidden;
     background: #f5f5f5;
     position: relative;
-    border-radius: 0.375rem; /* REM: Arrotondamento geometrico stabile */
+    border-radius: 0.375rem;
 }
 
+/* Hover image swap inside collection cards */
 .custom-card-image img {
     position: absolute;
     top: 0;
@@ -978,7 +1014,7 @@ shrinkage not so*/
         color: #FFFFFF;
 }
 
-/* Bootstrap buttons over the two external cards */
+/* Carousel Bootstrap buttons over the two external cards */
 #collectionsCarousel .carousel-control-prev,
 #collectionsCarousel .carousel-control-next {
     position: absolute;
@@ -1018,7 +1054,7 @@ shrinkage not so*/
     transform: scale(1.06);
 }
 
-/* Bootstrap manages .carousel-item.active e delle transizioni */
+/* Keep carousel slides visible during Bootstrap transitions */
 #collectionsCarousel .carousel-item.active,
 #collectionsCarousel .carousel-item-next,
 #collectionsCarousel .carousel-item-prev,
@@ -1029,7 +1065,6 @@ shrinkage not so*/
 }
 
 /*Svg floruish divider from freesvg.org*/
-
 .flourish-divider {
     width: 100%;
     max-width: 34rem;
@@ -1050,7 +1085,7 @@ shrinkage not so*/
     opacity: 0.78;
 }
 
- /*REVIEWS*/
+ /*---REVIEWS---*/
 
 .reviews-section {
     padding: 3rem 1.25rem; /* REM: 100px verticali, padding laterale sicuro */
@@ -1072,7 +1107,6 @@ shrinkage not so*/
     text-align: center;
 
 }
-
 
 .review-header-box {
     margin-bottom: 1rem;   /* REM: 40px */
@@ -1144,7 +1178,6 @@ shrinkage not so*/
     box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.04);
 }
 
-
 .section-subtitle {
     font-size: 0.76rem;
     letter-spacing: 2px;
@@ -1194,7 +1227,7 @@ shrinkage not so*/
     margin-bottom: 0.55rem;
 }
 
-/* FRECCE BEN VISIBILI AI LATI */
+/* Reviews carousel arrows */
 #reviewsCarousel .carousel-control-prev,
 #reviewsCarousel .carousel-control-next {
     width: 40px;
@@ -1235,7 +1268,7 @@ shrinkage not so*/
     transform: scale(1.06);
 }
 
-/* bootstrap indicators */
+/* Reviews carousel dots */
 #reviewsCarousel .review-indicators {
     position: static;
     margin: 0.9rem 0 0 0;
@@ -1267,7 +1300,7 @@ shrinkage not so*/
 }
 
 
-/* CONTACTS AND OPENING HOURS */
+/*--- CONTACTS AND OPENING HOURS --- */
 .contact-section {
     position: relative;
     width: 100vw;
@@ -1283,17 +1316,16 @@ shrinkage not so*/
     clear: both;
 }
 
+/* Background shop photo */
 .contact-bg {
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
-    max-width: none;
     object-fit: cover;
     object-position: center;
     opacity: 0.34;
-    pointer-events: none;
     z-index: 1;
 }
 
@@ -1325,6 +1357,7 @@ shrinkage not so*/
     text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
 }
 
+/* Side-by-side address and hours blocks */
 .contact-info {
     margin-top: 2rem;
     display: flex;
@@ -1362,6 +1395,7 @@ shrinkage not so*/
     text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
 }
 
+/* Embedded map box */
 .contact-map-frame {
     width: 100%;
     max-width: 22rem;
@@ -1371,7 +1405,7 @@ shrinkage not so*/
     border-radius: 0.25rem;
     overflow: hidden;
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
-    background-color: rgba(20, 27, 23, 0.45)
+    background-color: rgba(20, 27, 23, 0.45);
 }
 
 .contact-map-frame iframe {
@@ -1410,7 +1444,6 @@ shrinkage not so*/
 }
 
 .hours-time {
-    margin: 0;
     font-weight: 400;
     text-align: right;
 }
@@ -1435,7 +1468,7 @@ shrinkage not so*/
     box-shadow: 0 0.25rem 0.625rem rgba(0,0,0,0.2); /* REM: Ombra fissa e stabile */
 }
 
-/* CONTACT DIVIDER */
+/* --- DIVIDER BEFORE FOOTER --- */
 .contact-divider {
     width: 100%;
     max-width: 20rem;
@@ -1447,139 +1480,108 @@ shrinkage not so*/
     clear: both;
 }
 
-/* FOOTER */
+/* --- FOOTER ---*/
 
 .site-footer {
-
-background-color: #96BEA0; /* o il verde salvia esatto che stai usando ora */
-color: #FAF8F5;
-padding: 3.5rem 2rem 1.5rem;
-
+    background-color: #96BEA0;
+    color: #FAF8F5;
+    padding: 3.5rem 2rem 1.5rem;
 }
 
-
+/* Auto-fitting CSS Grid with minimum 15rem column width */
 .footer-grid {
-max-width: 72rem;
-display: grid;
-margin: 0 auto;
-grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
-gap: 2.5rem;
-border-bottom: 1px solid rgba(250, 248, 245, 0.3);
-
+    max-width: 72rem;
+    display: grid;
+    margin: 0 auto;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 2.5rem;
+    border-bottom: 1px solid rgba(250, 248, 245, 0.3);
 }
-
 
 .footer-brand {
-
-font-family: 'Cormorant Garamond', Georgia, serif;
-font-size: 1.75rem;
-margin: 0 0 0.5rem;
-
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.75rem;
+    margin: 0 0 0.5rem;
 }
-
 
 .footer-col h3 {
-font-size: 0.85rem;
-text-transform: uppercase;
-letter-spacing: 0.12em;
-margin: 0 0 1rem;
-
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    margin: 0 0 1rem;
 }
-
 
 .footer-hours {
-
-margin-top: 0.85rem;
-font-size: 0.875rem;
-line-height: 1.5;
-
+    margin-top: 0.85rem;
+    font-size: 0.875rem;
+    line-height: 1.5;
 }
-
 
 .footer-hours p {
-margin: 0.15rem 0;
-
+    margin: 0.15rem 0;
 }
-
 
 .footer-phone {
-
-margin-top: 0.75rem;
-font-size: 0.9rem;
-
+    margin-top: 0.75rem;
+    font-size: 0.9rem;
 }
-
 
 .footer-phone a {
-
-color: #ffffff;
-text-decoration: none;
-border-bottom: 1px solid rgba(255, 255, 255, 0.4);
-
+    color: #ffffff;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.4);
 }
-
 
 .footer-phone a:hover {
-border-bottom-color: #ffffff;
-
+    border-bottom-color: #ffffff;
 }
 
-
+/* Vertical link list */
 .footer-links {
-list-style: none;
-padding: 0;
-margin: 0;
-display: flex;
-flex-direction: column;
-gap: 0.5rem;
-
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
 }
-
 
 .footer-links a {
-color: #FAF8F5;
-text-decoration: none;
-opacity: 0.9;
-
+    color: #FAF8F5;
+    text-decoration: none;
+    opacity: 0.9;
 }
-
 
 .footer-links a:hover {
-opacity: 1;
-text-decoration: underline;
-
+    opacity: 1;
+    text-decoration: underline;
 }
 
-
+/* Newsletter input + button row */
 .newsletter-form {
-display: flex;
-gap: 0.5rem;
-margin-top: 0.75rem;
-
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
 }
-
 
 .newsletter-form input {
-flex: 1;
-padding: 0.6rem 0.85rem;
-border: 1px solid rgba(250, 248, 245, 0.5);
-border-radius: 0.25rem;
-background-color: rgba(250, 248, 245, 0.92);
-color: #2C332E;
-
+    flex: 1;
+    padding: 0.6rem 0.85rem;
+    border: 1px solid rgba(250, 248, 245, 0.5);
+    border-radius: 0.25rem;
+    background-color: rgba(250, 248, 245, 0.92);
+    color: #2C332E;
 }
 
-
 .newsletter-form button {
-padding: 0.6rem 1.1rem;
-border: none;
-border-radius: 0.25rem;
-background-color: #3E5245;
-color: #FAF8F5;
-text-transform: uppercase;
-letter-spacing: 0.08em;
-cursor: pointer;
-
+    padding: 0.6rem 1.1rem;
+    border: none;
+    border-radius: 0.25rem;
+    background-color: #3E5245;
+    color: #FAF8F5;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    cursor: pointer;
 }
 
 .newsletter-msg {
@@ -1589,64 +1591,73 @@ cursor: pointer;
     margin-right: auto;
 }
 
+/* Bottom bar with space on right for fixed WhatsApp icon */
 .footer-bottom {
-max-width: 72rem;
-margin: 1.5rem auto 0;
-display: flex;
-flex-wrap: wrap;
-justify-content: space-between;
-align-items: center;
-gap: 0.75rem;
-font-size: 0.875rem;
-padding-right: 4rem; /* lascia spazio al pulsante WhatsApp fisso a destra */
-
+    max-width: 72rem;
+    margin: 1.5rem auto 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.875rem;
+    padding-right: 4rem;
 }
-
 
 .social-media-button {
-margin: 0.9375rem 0; /* REM: Spaziatura fissa */
-display: flex;
-justify-content: flex-start;
+    margin: 0.9375rem 0;
+    display: flex;
+    justify-content: flex-start;
+    color: #ffffff;
 }
-
 
 .social-media-button a {
-color: #ffffff;
-text-decoration: none;
-font-size: 0.9rem;
-font-weight: bold;
-padding: 0.6em 1.2em; /* EM: Usato per legare il padding del pulsante social alla dimensione del suo testo */
-border: 1px solid rgba(255, 255, 255, 0.2);
-border-radius: 0.25rem;
-display: flex;
-align-items: center;
-gap: 0.5rem;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+    padding: 0.6em 1.2em;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 0.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
 }
 
+/* Turn a dark SVG icon into pure white */
+.social-icon {
+    filter: brightness(0) invert(1);
+    display: block;
+}
+
+/* Christmas theme toggle button */
 .christmas-toggle-btn {
-    background-color: rgba(250, 248, 245, 0.16);
-    color: rgba(138, 0, 0, 0.96);
-    border: 1px solid rgba(250, 248, 245, 0.55);
+    background-color: #FAF8F5;
+    color: #8B1E1E;
+    border: 1px solid rgba(139, 30, 30, 0.35);
     border-radius: 1.25rem;
-    padding: 0.35rem 0.85rem;
+    padding: 0.35rem 0.9rem;
     font-family: 'IBMPlexMono', monospace;
     font-size: 0.72rem;
+    font-weight: 600;
     letter-spacing: 0.08em;
     cursor: pointer;
 }
 
 .christmas-toggle-btn:hover {
-    background-color: rgba(250, 248, 245, 0.28);
+    background-color: #8B1E1E;
+    color: #FAF8F5;
+    border-color: #8B1E1E;
 }
 
-/*STUB PAGES*/
-
+/* ---STUB PAGES--- */
 .stub-page .website-header {
     background-color: rgba(250, 248, 245, 0.96);
     backdrop-filter: blur(8px);
     border-bottom: 1px solid rgba(60, 74, 67, 0.08);
 }
 
+/* Full-height flex column keeping footer at bottom */
 .stub-page {
     min-height: 100vh;
     display: flex;
@@ -1672,13 +1683,13 @@ gap: 0.5rem;
     background-repeat: no-repeat;
 }
 
+/* Center stub headings and copy */
 .stub-main .section-subtitle,
 .stub-main h1,
 .stub-main p {
-    text-align: center !important;
-    float: none !important;
-    margin-left: auto !important;
-    margin-right: auto !important;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .stub-main h1 {
@@ -1740,7 +1751,7 @@ gap: 0.5rem;
 }
 
 /*To make strongly visible arrows for UX experience:
-Created a bigger container and add bigger padding, centered with respect to image:*/
+Created a bigger container and add bigger padding, centered with respect to image*/
 .fioremma-carousel {
     max-width: 30rem;
     padding-left: 3.25rem;
@@ -1818,16 +1829,10 @@ Decided to color the icon itself as seen under*/
     width: 5.5rem;
     max-width: 100%;
     height: auto;
-    margin-top: 0
+    margin-top: 0;
 }
 
-/*Created so that the booking form is hidden when we submit our booking
-but #confirm-booking prevails over .is hidden because it is an ID which wins over class
-*/
-.is-hidden {
-    display: none !important; /*this class prevails on ID*/
-}
-
+/* Booking confirmation box */
 #confirm-booking {
     width: 100%;
     max-width: 26rem;
@@ -1844,6 +1849,7 @@ but #confirm-booking prevails over .is hidden because it is an ID which wins ove
     text-align: center;
 }
 
+/* Vertical flex booking form */
 #booking-form {
     display: flex;
     flex-direction: column;
@@ -1902,10 +1908,9 @@ but #confirm-booking prevails over .is hidden because it is an ID which wins ove
     margin-top: 0.5rem;
 }
 
-
 /*MEDIA QUERIES*/
 
-/* HEADER RESPONSIVE BREAKPOINT (<= 1024px): switches from Flex row to 3-column Grid */
+/* HEADER RESPONSIVE BREAKPOINT (<= 1024px) for tablet/mobile: switches from Flex row to 3-column Grid and dropdown menu*/
 
 @media (max-width: 1024px) {
 .container-header {
@@ -1922,7 +1927,7 @@ but #confirm-booking prevails over .is hidden because it is an ID which wins ove
         display: none;
     }
 
-    /* 1. Hamburger to the left*/
+    /*Hamburger to the left*/
     .hamburger {
         display: flex;
         grid-column: 1;
@@ -1932,7 +1937,7 @@ but #confirm-booking prevails over .is hidden because it is an ID which wins ove
         line-height: 0;
     }
 
-    /* 2. Logo in the center with FiorEMmma written under */
+    /*Logo in the center with FiorEMmma written under */
     .logo-wrapper {
         grid-column: 2;
         justify-self: center;
@@ -1960,7 +1965,7 @@ but #confirm-booking prevails over .is hidden because it is an ID which wins ove
         display: none; /* Hidden to keep mobile header compact */
     }
 
-    /* 3. No search bar, only magnifying glass */
+    /*No search bar, only magnifying glass */
     .mobile-search-btn {
         display: inline-flex;
         align-items: center;
@@ -1969,7 +1974,7 @@ but #confirm-booking prevails over .is hidden because it is an ID which wins ove
         justify-self: end;
     }
 
-    /* Full-width dropdown menu opened via CSS checkbox or JS .is-open class */
+    /* Dropdown nav toggled by checkbox */
     .nav-menu {
         display: none;
         grid-column: 1 / -1;
@@ -2015,15 +2020,27 @@ but #confirm-booking prevails over .is hidden because it is an ID which wins ove
     }
 }
 
-    /*MEDIA QUERIES: ALL MAX-WIDTH 760px*/
-    @media (max-width: 760px) {
+/* Mobile breakpoint (<= 768px) */
+@media (max-width: 768px) {
+/* 
+    ===========================
+    MOBILE LAYOUT MEDIA QUERIES
+    ===========================
+    All styles in this block apply to screens 768px wide or less.
+    They adjust layout, typography, spacing, and visibility for optimal mobile usability.
+*/
+
 /*Hero section media queries: : flexible height and tighter mobile side/vertical padding */
     .hero-section {
         min-height: auto;
         padding: 3.5rem 1.25rem 3rem 1.25rem;
     }
 
-/*Top-to-bottom quick gradient to keep text readable*/
+/* 
+   On mobile, the hero overlay gradient direction changes from 'to right' (desktop) to 'to bottom' 
+   to better preserve text readability as the layout stacks vertically and the video background 
+   becomes more prominent behind the hero copy.
+*/
     .hero-overlay {
         background: linear-gradient(to bottom,
             rgba(250, 248, 245, 0.90) 0%,
@@ -2031,7 +2048,7 @@ but #confirm-booking prevails over .is hidden because it is an ID which wins ove
             rgba(250, 248, 245, 0.55) 100%);
     }
 
-/* Full-width hero text column with min-width: 0 to prevent flex overflow */
+    /* Full-width hero text column with min-width: 0 to prevent flex overflow */
     .hero-content {
         width: 100%;
         max-width: 100%;
@@ -2039,7 +2056,7 @@ but #confirm-booking prevails over .is hidden because it is an ID which wins ove
         padding-top: 0;
     }
 
-    /* Compact eyebrow label on small screens */
+    /* Compact label on small screens */
     .hero-location {
         font-size: 0.65rem;
         letter-spacing: 1.8px;
@@ -2076,7 +2093,7 @@ but #confirm-booking prevails over .is hidden because it is an ID which wins ove
         font-size: 0.88rem;
     }
 
-    /*Hero buttons by default in flex-direction row but as screens are smaller they are stacked in a column*/
+    /* Stack hero buttons vertically */
     .hero-buttons {
         flex-direction: column;
         align-items: stretch;
@@ -2101,8 +2118,7 @@ but #confirm-booking prevails over .is hidden because it is an ID which wins ove
         width: 5.5rem;
     }
 
-/*philosophy section queries*/
-
+   /* Philosophy mobile layout: 1 column and cards side by side */
    .philosophy-section {
         padding: 3.5rem 0;
     }
@@ -2267,25 +2283,18 @@ but #confirm-booking prevails over .is hidden because it is an ID which wins ove
         font-size: 0.85rem;
     }
 
-    .collections-container,
-    .collections-container--four {
-        grid-template-columns: 1fr;
-        gap: 1.25rem;
-        padding: 0 2.5rem 1.25rem 2.5rem;
-    }
-
     .collections-photo {
         height: 15.5rem;
     }
 
-    .collection-card h3 {
+    .collection-card h2 {
         font-size: 1.25rem;
     }
 
     .collection-card .mood {
         font-size: 0.75rem;
     }
-/* Mobile (<= 760px): swaps the 2-slide Bootstrap carousel for a single-card horizontal scroll-snap track */
+/* Mobile (<= 768px): swaps the 2-slide Bootstrap carousel for a single-card horizontal scroll-snap track */
 .collections-desktop-carousel {
     display: none; /* Hides the 4-card-per-slide carousel on narrow screens */
 }
