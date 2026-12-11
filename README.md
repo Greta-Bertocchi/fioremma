@@ -183,7 +183,8 @@ Modular structure:
 - **Scroll container & Scroll-snap-type:** [Scroll](https://developer.mozilla.org/en-US/docs/Glossary/Scroll_container)
 - **JS Events & Search:** [W3Schools](https://www.w3schools.com/js/js_htmldom_eventlistener.asp) & [Google AI Mode](https://share.google/aimode/5jYLkuquTtnRfAzMK)
 - **Menu & Forms:** [Mobile menu](https://share.google/aimode/6zKIq2wUQw2QJ0xSn) & [Form handlers](https://share.google/aimode/NX8EIqR56l5oPMr1G)
-- **Stack & Media:** Bootstrap 5, Google Fonts, [SVG Repo](https://www.svgrepo.com/), [Quarto](https://quarto.org/docs/reference/formats/html.html), photos by **Daniela Reina**
+- **Stack:** Bootstrap 5, Google Fonts, [SVG Repo](https://www.svgrepo.com/), [Quarto](https://quarto.org/docs/reference/formats/html.html)
+- **Media:** videos from [Pexels](https://www.pexels.com/it-it/), photos by **Daniela Reina**
 
 *All external patterns were reviewed, tested, and adapted to FiorEmma.*
 
