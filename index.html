@@ -280,8 +280,8 @@
                             <img src="images/carousel/kokedama.jpeg" alt="Hanging Kokedama" class="primary-image">
                             <img src="images/carousel/kokedama-2.jpeg" alt="Kokedamas" class="secondary-image">
 
-                            <img src="images/carousel/centerpiece.jpeg" alt="Centerpiece" class="primary-image">
-                            <img src="images/carousel/xmas-wreath.jpeg" alt="Festive Wreath" class="secondary-image">
+                            <img src="images/carousel/centerpiece.jpeg" alt="Centerpiece" class="primary-image xmas-only">
+                            <img src="images/carousel/xmas-wreath.jpeg" alt="Festive Wreath" class="secondary-image xmas-only">
                         </div>
 
                         <p class="tag">
@@ -394,12 +394,29 @@
 
         <div class="collection-card">
             <div class="collections-photo custom-card-image">
-                <img src="images/carousel/kokedama.jpeg" alt="Hanging Kokedama" class="primary-image">
-                <img src="images/carousel/kokedama-2.jpeg" alt="Kokedamas" class="secondary-image">
+                <!-- By default show Kokedama card-->
+                <img src="images/carousel/kokedama.jpeg" alt="Hanging Kokedama" class="primary-image kokedama-only">
+                <img src="images/carousel/kokedama-2.jpeg" alt="Kokedamas" class="secondary-image kokedama-only">
+
+                <!-- in Christmas mode show Wreath & Centerpiece card -->
+                <img src="images/carousel/centerpiece.jpeg" alt="Centerpiece" class="primary-image xmas-only">
+                <img src="images/carousel/xmas-wreath.jpeg" alt="Festive Wreath" class="secondary-image xmas-only">
             </div>
-            <p class="tag">Kokedama</p>
-            <h2>The Japanese art of hanging gardens</h2>
-            <p class="mood">Fascinating, green spheres as guardians of your favourite plants</p>
+
+            <p class="tag">
+                <span class="kokedama-only">Kokedama</span>
+                <span class="xmas-only">Festive mood</span>
+            </p>
+
+            <h2>
+                <span class="kokedama-only">The Japanese art of hanging gardens</span>
+                <span class="xmas-only">A joyful welcome to the holiday season</span>
+            </h2>
+
+            <p class="mood">
+                <span class="kokedama-only">Fascinating, green spheres as guardians of your favourite plants</span>
+                <span class="xmas-only">Lush, handmade wreaths and table accents designed to elevate your festive decor</span>
+            </p>
         </div>
 
         <div class="collection-card">
