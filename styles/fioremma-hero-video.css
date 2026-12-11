@@ -1911,7 +1911,12 @@ Decided to color the icon itself as seen under*/
     margin-top: 0.5rem;
 }
 
-/*MEDIA QUERIES*/
+/* ===========================
+    MOBILE LAYOUT MEDIA QUERIES
+    ===========================
+    All styles in this block apply to screens 768px wide or less.
+    They adjust layout, typography, spacing, and visibility for optimal mobile usability.
+*/
 
 /* HEADER RESPONSIVE BREAKPOINT (<= 1024px) for tablet/mobile: switches from Flex row to 3-column Grid and dropdown menu*/
 
@@ -2025,25 +2030,19 @@ Decided to color the icon itself as seen under*/
 
 /* Mobile breakpoint (<= 768px) */
 @media (max-width: 768px) {
-/* 
-    ===========================
-    MOBILE LAYOUT MEDIA QUERIES
-    ===========================
-    All styles in this block apply to screens 768px wide or less.
-    They adjust layout, typography, spacing, and visibility for optimal mobile usability.
-*/
-
-/*Hero section media queries: : flexible height and tighter mobile side/vertical padding */
+    /* Hero section media queries: full viewport height on mobile */
     .hero-section {
-        min-height: auto;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
         padding: 3.5rem 1.25rem 3rem 1.25rem;
     }
 
-/* 
-   On mobile, the hero overlay gradient direction changes from 'to right' (desktop) to 'to bottom' 
-   to better preserve text readability as the layout stacks vertically and the video background 
-   becomes more prominent behind the hero copy.
-*/
+    /*
+       On mobile, the hero overlay gradient direction changes from 'to right' (desktop) to 'to bottom'
+       to better preserve text readability as the layout stacks vertically and the video background
+       becomes more prominent behind the hero copy.
+    */
     .hero-overlay {
         background: linear-gradient(to bottom,
             rgba(250, 248, 245, 0.90) 0%,
@@ -2053,7 +2052,6 @@ Decided to color the icon itself as seen under*/
 
     /* Full-width hero text column with min-width: 0 to prevent flex overflow */
     .hero-content {
-        width: 100%;
         max-width: 100%;
         min-width: 0;
         padding-top: 0;
@@ -2086,7 +2084,7 @@ Decided to color the icon itself as seen under*/
         line-height: 1.65;
         margin-bottom: 1.5rem;
     }
-    
+
     /* Adjusted top padding and width for mobile newsletter confirmation */
     .hero-newsletter-msg {
         top: 6rem;
