@@ -6,25 +6,19 @@
 
 @font-face {
     font-family: 'PlayfairDisplay';
-    src: url('../fonts/PlayfairDisplay-Italic-VariableFont_wght.ttf') format('truetype'); 
+    src: url('../fonts/Playfair_Display/PlayfairDisplay-Italic-VariableFont_wght.ttf') format('truetype'); 
     font-style: italic;
 }
 
 @font-face {
     font-family: 'IBMPlexMono';
-    src: url('../fonts/IBMPlexMono-Regular.ttf') format('truetype'); 
+    src: url('../fonts/IBM_Plex_Mono/IBMPlexMono-Regular.ttf') format('truetype'); 
     font-style: normal;
 }
 
 @font-face {
     font-family: 'CormorantGaramond';
-    src: url('../fonts/CormorantGaramond-Regular.ttf') format('truetype'); 
-    font-style: normal;
-}
-
-@font-face {
-    font-family: 'Kenao';
-    src: url('../fonts/Kenao-Regular.ttf') format('truetype'); 
+    src: url('../fonts/Cormorant_Garamond/static/CormorantGaramond-Regular.ttf') format('truetype'); 
     font-style: normal;
 }
 
@@ -550,6 +544,7 @@ on submission form as seen on the .hero-newsletter-msg.is-visible */
 }
 
 .philosophy-card {
+    width: auto;
     margin: 0;
     background-color: #FAF8F5;
     padding: 0.5rem;
@@ -565,7 +560,6 @@ on submission form as seen on the .hero-newsletter-msg.is-visible */
 }
 
 .philosophy-card--mascot {
-    width: auto; /* Scales naturally across viewports */
     max-width: 17.5rem;
 }
 
@@ -716,7 +710,7 @@ on submission form as seen on the .hero-newsletter-msg.is-visible */
     display: block;
     margin-left: auto;
     margin-right: auto;
-    font-family: 'CormorantGaramond', monospace;
+    font-family: serif; /*fallback font coherent with Cormorant Garamond*/
 }
 
 /* Centered workshop heading */
@@ -776,7 +770,9 @@ on submission form as seen on the .hero-newsletter-msg.is-visible */
     z-index: 2;
 }
 
-/* Swap image and zoom slightly on hover */
+/* Swap image and zoom slightly on hover:
+secondary image lays over primary image but initially has opacity 0. 
+Hovering over it, opacity transitions to value 1, gradually revealing the second one */
 .workshop-image-wrapper:hover .secondary-image {
     opacity: 1;
     transform: scale(1.05);
@@ -848,7 +844,7 @@ on submission form as seen on the .hero-newsletter-msg.is-visible */
 
 /* Workshop and review CTA button */
 .btn-third {
-    display: inline-block;
+    display: inline-block; /*allows link to stay sized to label and allows it to work even in other website parts not only in flex*/
     background-color: #8FA297;
     color: #FFFFFF;
     margin-top: 1.875rem;
@@ -1481,7 +1477,6 @@ on submission form as seen on the .hero-newsletter-msg.is-visible */
 }
 
 /* --- FOOTER ---*/
-
 .site-footer {
     background-color: #96BEA0;
     color: #FAF8F5;
@@ -1536,7 +1531,7 @@ on submission form as seen on the .hero-newsletter-msg.is-visible */
     border-bottom-color: #ffffff;
 }
 
-/* Vertical link list */
+/* Flex column container to contain useful links*/
 .footer-links {
     list-style: none;
     padding: 0;
@@ -1557,7 +1552,7 @@ on submission form as seen on the .hero-newsletter-msg.is-visible */
     text-decoration: underline;
 }
 
-/* Newsletter input + button row */
+/* Newsletter input and button row */
 .newsletter-form {
     display: flex;
     gap: 0.5rem;
@@ -1624,14 +1619,8 @@ on submission form as seen on the .hero-newsletter-msg.is-visible */
     gap: 0.5rem;
 }
 
-/* Turn a dark SVG icon into pure white */
-.social-icon {
-    filter: brightness(0) invert(1);
-    display: block;
-}
-
 /* Christmas theme toggle button */
-.christmas-toggle-btn {
+.christmas-btn {
     background-color: #FAF8F5;
     color: #8B1E1E;
     border: 1px solid rgba(139, 30, 30, 0.35);
@@ -1644,7 +1633,7 @@ on submission form as seen on the .hero-newsletter-msg.is-visible */
     cursor: pointer;
 }
 
-.christmas-toggle-btn:hover {
+.christmas-btn:hover {
     background-color: #8B1E1E;
     color: #FAF8F5;
     border-color: #8B1E1E;
@@ -1665,6 +1654,7 @@ on submission form as seen on the .hero-newsletter-msg.is-visible */
     background-color: #FAF8F5;
 }
 
+/*Flex container for all pages*/
 .stub-main {
     flex: 1 0 auto;
     width: 100%;
@@ -1819,34 +1809,47 @@ Decided to color the icon itself as seen under*/
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
-    justify-content: flex-start; /* evita che il contenuto resti centrato a metà altezza */
-    padding-top: 2.5rem;         /* riduci o aumenta questo valore per regolare la distanza dall'header */
+    justify-content: flex-start; /*so that content does not appear on half height*/
+    padding-top: 2.5rem;         
 }
-
 
 .stub-main .wreath-symbol {
     display: block;
     width: 5.5rem;
     max-width: 100%;
     height: auto;
-    margin-top: 0;
+    margin: 0 auto 0.75rem auto;
+}
+
+.booking-subtitle {
+    display: block;
+    font-size: 1.35rem;
+    margin-top: 0.4rem;
 }
 
 /* Booking confirmation box */
 #confirm-booking {
     width: 100%;
-    max-width: 26rem;
-    margin: 1.25rem auto;
-    padding: 1.5rem 1.4rem;
+    max-width: 32rem;
+    margin: 1.5rem auto;
+    padding: 2rem 1.75rem;
     background-color: rgba(250, 248, 245, 0.96);
     border: 1px solid rgba(44, 53, 49, 0.22);
-    border-radius: 0.375rem;
+    border-radius: 0.5rem;
     box-shadow: 0 0.75rem 1.75rem rgba(44, 53, 49, 0.12);
-    font-family: 'IBMPlexMono', monospace;
-    font-size: 0.85rem;
-    line-height: 1.7;
-    color: #2C3531;
     text-align: center;
+}
+
+#confirm-booking .wreath-symbol {
+    margin: 0 auto 0.75rem auto;
+}
+
+#confirm-booking h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.2rem;
+    font-weight: 400;
+    color: #2C3531;
+    margin-bottom: 0.75rem;
 }
 
 /* Vertical flex booking form */
@@ -2238,24 +2241,6 @@ Decided to color the icon itself as seen under*/
         padding: 1em 2em;
     }
 
-    #booking-form {
-        max-width: 100%;
-        padding: 1.25rem 1.1rem;
-        gap: 0.9rem;
-    }
-
-    .form-row input,
-    .form-row select {
-        padding: 0.65rem 0.75rem;
-        font-size: 0.9rem; /* evita lo zoom automatico fastidioso su alcuni smartphone */
-    }
-
-    #confirm-booking {
-        max-width: 100%;
-        font-size: 0.85rem;
-        padding: 1rem 1.1rem;
-    }
-
 /*collections section queries*/
     .collections-section {
         padding: 1.5rem 0 2rem 0;
@@ -2444,6 +2429,7 @@ Decided to color the icon itself as seen under*/
     gap: 0.35rem;
     font-size: 0.8rem;
   }
+
   /* Stub pages*/
   .stub-main {
     padding: 2.5rem 1.25rem 4.25rem 1.25rem;
@@ -2491,6 +2477,49 @@ Decided to color the icon itself as seen under*/
     gap: 1.25rem;
   }
 
+    /*adapting padding of workshop booking page*/
+  .booking-page .stub-main {
+        padding-top: 1.75rem;
+        padding-bottom: 4.25rem;
+    }
+
+    /*reducing wreath keeping it centered*/
+    .booking-page .wreath-symbol {
+        width: 4.25rem;
+        margin: 0 auto 0.5rem auto;
+    }
+
+    /*smaller subtitle*/
+    .booking-page .booking-subtitle {
+        font-size: 1.05rem;
+        margin-top: 0.35rem;
+        line-height: 1.35;
+    }
+
+    /*resizing confirmation box*/
+    .booking-page #confirm-booking {
+        max-width: 100%;
+        margin: 1rem auto;
+        padding: 1.35rem 1.1rem;
+    }
+
+    .booking-page #confirm-booking h2 {
+        font-size: 1.65rem;
+    }
+
+    /*resizing form and using 1rem (16px) over inputs to prevent automatic zooms on mobile */
+    .booking-page #booking-form {
+        max-width: 100%;
+        padding: 1.25rem 1.1rem;
+        gap: 0.9rem;
+    }
+
+    .booking-page .form-row input,
+    .booking-page .form-row select {
+        padding: 0.65rem 0.75rem;
+        font-size: 1rem;
+    }
+}
   .fioremma-carousel {
         max-width: 100%;
         padding-left: 2.65rem;
@@ -2506,7 +2535,6 @@ Decided to color the icon itself as seen under*/
         width: 2.25rem;
         height: 2.25rem;
     }
-}
 
 
 /* MAX WIDTH: 576 PX - CONTACT SECTION MEDIA QUERIES */

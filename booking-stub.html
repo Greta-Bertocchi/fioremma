@@ -72,14 +72,18 @@
     <div id="thank-you-banner" class="hero-newsletter-msg" role="status" aria-live="polite"> <!--banner has fixed position so does not alterate flex stub main layout-->
         <span id="thank-you-text"></span>
     </div>
+
+   <div id="booking-intro">
     <img src="images/wreath-symbol.png" alt="Wreath Symbol" class="wreath-symbol">
     <span class="section-subtitle">FIOREMMA</span>
-    <h1>Book Your Spot - Fill in your details and choose a day</h1>
+    <h1>Book Your Spot
+        <span class="booking-subtitle">Fill in your details and choose a day</span>
+    </h1>
     <p>
         This Christmas dive into the magic atmosphere of an afternoon of creativity and floral design. Join our Winter Wreath Workshop and learn how to craft your own beautiful wreaths for the festive season. Book your spot now and make this holiday season extra special!
     </p>
     <a href="index.html#workshop" class="btn-primary">Back to workshop</a>
-
+  </div>
 
     <form id="booking-form">
         <div class="form-row">
@@ -103,7 +107,12 @@
         <button type="submit" class="btn-primary">Book Now</button>
     </form>
 
-    <p id="confirm-booking" class="is-hidden"></p>
+    <div id="confirm-booking" class="is-hidden">
+        <img src="images/wreath-symbol.png" alt="Wreath Symbol" class="wreath-symbol">
+        <h2>Booking Confirmed!</h2>
+        <p id="confirm-booking-text"></p>
+        <a href="index.html#workshop" class="btn-primary">Back to workshop</a>
+    </div>
 </main>
 
 <hr class="contact-divider">
@@ -164,7 +173,7 @@
   <div class="footer-bottom">
     <p>&copy; 2026 FiorEmma. All rights reserved.</p>
     <p class="footer-credits">Photography by <strong>Daniela Reina</strong> · Web design by Greta Bertocchi</p>
-    <button type="button" id="christmasToggleBtn" class="christmas-toggle-btn" aria-pressed="false">
+    <button type="button" id="christmasBtn" class="christmas-btn" aria-pressed="false">
       Christmas Mode
     </button>
   </div>

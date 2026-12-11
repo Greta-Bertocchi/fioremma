@@ -1,7 +1,7 @@
 const COOKIE_NAME = "fioremma_christmas";
 const THEME_CLASS = "season-christmas";
 
-// Save cookie for 30 days (or clear it if disabled)
+//Tells the browser user preference for Christmas mode and stores it for 30 days (or clear ot if diabled)
 function setCookie(enabled) {
   const days = enabled ? 30 : 0;
   const maxAge = days * 24 * 60 * 60;
@@ -24,7 +24,7 @@ function getCookie() {
 function applyChristmasMode(enabled) {
   document.body.classList.toggle(THEME_CLASS, enabled);
 
-  const btn = document.getElementById("christmasToggleBtn");
+  const btn = document.getElementById("christmasBtn");
   if (btn) {
     btn.setAttribute("aria-pressed", String(enabled));
     btn.textContent = enabled ? "Christmas Mode: ON" : "Christmas Mode: OFF";
@@ -36,7 +36,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const isSavedOn = getCookie();
   applyChristmasMode(isSavedOn);
 
-  const btn = document.getElementById("christmasToggleBtn");
+  const btn = document.getElementById("christmasBtn");
   if (btn) {
     btn.addEventListener("click", () => {
       const nextState = !document.body.classList.contains(THEME_CLASS);

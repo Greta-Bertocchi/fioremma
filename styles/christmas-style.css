@@ -209,13 +209,13 @@ body.season-christmas .social-media-button a {
 }
 
 /* Christmas toggle button inside footer */
-body.season-christmas .christmas-toggle-btn {
+body.season-christmas .christmas-btn {
     background-color: #b30000;
     color: #ffdca6;
     border-color: #b4893e;
 }
 
-body.season-christmas .christmas-toggle-btn:hover {
+body.season-christmas .christmas-btn:hover {
     background-color: #6e0000;
     color: #ffffff;
 }
