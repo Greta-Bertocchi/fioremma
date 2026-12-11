@@ -2032,10 +2032,10 @@ Decided to color the icon itself as seen under*/
 @media (max-width: 768px) {
     /* Hero section media queries: full viewport height on mobile */
     .hero-section {
-        min-height: 100svh;
+        min-height: calc(100svh - 7.5rem);
         display: flex;
         align-items: center;
-        padding: 3.5rem 1.25rem 3rem 1.25rem;
+        padding: 2rem 1.25rem;
     }
 
     /*
