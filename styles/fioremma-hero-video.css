@@ -994,6 +994,21 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     line-height: 1.5;
 }
 
+/* By default show Kokedama card and hide the CWreaths & centerpieces christmas card */
+.collection-card .xmas-only {
+    display: none;
+}
+
+.collection-card .collections-photo img.kokedama-only {
+    display: block;
+}
+
+.collection-card .tag .kokedama-only,
+.collection-card h2 .kokedama-only,
+.collection-card .mood .kokedama-only {
+    display: inline;
+}
+
 .discover-all-btn {
     display: inline-block;
     padding: 0.8em 1.8em; 
@@ -1087,9 +1102,9 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
  /*---REVIEWS---*/
 
 .reviews-section {
-    padding: 3rem 1.25rem; /* REM: 100px verticali, padding laterale sicuro */
-    max-width: 58rem;     /* REM: 1100px di larghezza massima */
-    margin: 2.25rem auto;    /* REM: 'auto' a destra e sinistracentra perfettamente la sezione */
+    padding: 3rem 1.25rem;
+    max-width: 58rem;
+    margin: 2.25rem auto;
     background-color: #ffffff79;
     background-image:
         linear-gradient(rgba(250, 248, 245, 0.55), rgba(250, 248, 245, 0.25)),
@@ -1097,25 +1112,22 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    border-radius: 2rem;   /* REM: 40px */
+    border-radius: 2rem;   /* REM: 32px */
     border: 1px solid rgba(85, 124, 85, 0.3);
     box-shadow: 0 0.625rem 1.875rem rgba(44, 53, 49, 0.05);
     display: flex;
     flex-direction: column;
-    align-items: center;     /* Centra tutti gli elementi interni al box */
+    align-items: center; /*centers all elements in the box*/
     text-align: center;
-
 }
 
 .review-header-box {
-    margin-bottom: 1rem;   /* REM: 40px */
-    align-content: center;
+    margin-bottom: 1rem; /* 16px */
     text-align: center;
-    font-weight: 400;
 }
 
 .review-top-text {
-    font-family: 'CormorantGaramond', monospace;
+    font-family: 'CormorantGaramond', serif;
     font-size: 1rem;
     line-height: 1.55;
     color: #3C4A43;
@@ -1167,16 +1179,6 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     border-radius: 20px;
 }
 
-.reviews-container {
-    width: 100%;
-    max-width: 48rem;     /* REM: 900px */
-    margin: 0 auto;
-    padding: 1.5rem 1.75rem;         /* REM: 40px */
-    background-color: #FFFFFF;
-    border-radius: 0.75rem;  /* REM: 12px */
-    box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.04);
-}
-
 .section-subtitle {
     font-size: 0.76rem;
     letter-spacing: 2px;
@@ -1190,18 +1192,11 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
 
 .review-card {
     margin: 0.85rem 0;
-    text-align: left;        /* Mantiene il testo della recensione allineato bene */
+    text-align: left;
     padding: 1rem 1.15rem;
     border-left: 3px solid #8FA297;
     background-color: #FAF8F5;
     border-radius: 0 0.375rem 0.375rem 0;
-}
-
-.buttons-container {
-    display: flex;
-    justify-content: center;
-    gap: 0.85rem;
-    margin: 0.9rem 0;
 }
 
 .reviews-divider {
@@ -1300,6 +1295,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
 
 
 /*--- CONTACTS AND OPENING HOURS --- */
+/* Full-width dark-backed wrapper clipping background media and floated elements */
 .contact-section {
     position: relative;
     width: 100vw;
@@ -1315,7 +1311,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     clear: both;
 }
 
-/* Background shop photo */
+/* Background shop photo at low opacity so foreground text remains legible */
 .contact-bg {
     position: absolute;
     top: 0;
@@ -1328,6 +1324,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     z-index: 1;
 }
 
+/* Foreground content stacked above background photo and overlay */
 .contact-content {
     position: relative;
     z-index: 2;
@@ -1345,6 +1342,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     border: 1.5px solid #ffffff;
 }
 
+/* Fluid heading size scaling with viewport width between 1.55rem and 2.3rem */
 .contact-title {
     margin: 0;
     font-family: 'Cormorant Garamond', Georgia, serif;
@@ -1356,7 +1354,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
 }
 
-/* Side-by-side address and hours blocks */
+/* Side-by-side address/map and opening hours on desktop (switches to column at <= 768px) */
 .contact-info {
     margin-top: 2rem;
     display: flex;
@@ -1394,7 +1392,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
 }
 
-/* Embedded map box */
+/* Embedded map box (hidden on mobile <= 768px to avoid scroll-trapping and shorten scroll) */
 .contact-map-frame {
     width: 100%;
     max-width: 22rem;
@@ -1429,6 +1427,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
 }
 
+/* Aligns day on the left and time slot on the right within each row */
 .hours-row {
     display: flex;
     justify-content: space-between;
@@ -1448,23 +1447,24 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
 }
 
 /* WHATSAPP API ICON */
+/* Floating quick-contact button pinned to bottom-right above page layers */
 .whatsapp-icon {
     position: fixed;
-    right: 1.25rem; /* REM: Posizionamento fisso rispetto al bordo destro dello schermo */
-    bottom: 1.25rem; /* REM: Posizionamento fisso rispetto al bordo inferiore dello schermo */
-    width: 3.75rem; /* REM: Dimensione fissa dell'icona fluttuante */
-    height: 3.75rem; /* REM: Stesso motivo del width */
+    right: 1.25rem;
+    bottom: 1.25rem;
+    width: 3.75rem;
+    height: 3.75rem;
     z-index: 9999;
 }
 
 .whatsapp-icon img {
-    width: 3.75rem; /* REM: Larghezza fissa dell'immagine interna */
-    height: 3.75rem; /* REM: Altezza fissa dell'immagine interna */
+    width: 3.75rem;
+    height: 3.75rem;
     border: 0;
     border-radius: 50%;
     background-color: #25d366;
     display: block;
-    box-shadow: 0 0.25rem 0.625rem rgba(0,0,0,0.2); /* REM: Ombra fissa e stabile */
+    box-shadow: 0 0.25rem 0.625rem rgba(0,0,0,0.2);
 }
 
 /* --- DIVIDER BEFORE FOOTER --- */
@@ -2320,6 +2320,10 @@ Decided to color the icon itself as seen under*/
 }
 
 /*reviews section queries*/
+
+/*As calc() keeps the spacing proportional and consistent across devices
+I use max-width: calc(100% - 1.5rem) so the container scales fluidly with the screen while always keeping 1.5rem total side margin—0.75rem per side—
+so the card does not touch screen edges.*/
     .reviews-section {
         max-width: calc(100% - 1.5rem);
         margin: 1rem auto 1.5rem auto;
@@ -2377,13 +2381,13 @@ Decided to color the icon itself as seen under*/
 
 /*contact section queries*/
     .contact-info {
-        flex-direction: column;
+        flex-direction: column; /* Stacks address and opening hours vertically on mobile */
         align-items: center;
         gap: 1.5rem;
     }
 
     .contact-map-frame {
-        display: none;
+        display: none; /* Hides embedded map on mobile to avoid scroll-trapping and shorten vertical scroll */
     }
 
 
@@ -2558,7 +2562,7 @@ Decided to color the icon itself as seen under*/
     }
 
     .hours-list {
-        min-width: 100%;
+        min-width: 100%; /* Overrides desktop 19.5rem min-width to prevent horizontal overflow on very narrow screens */
         font-size: 0.84rem;
     }
 
@@ -2570,4 +2574,5 @@ Decided to color the icon itself as seen under*/
         font-size: 0.92rem;
     }
 }
+
 

@@ -162,6 +162,22 @@ body.season-christmas .pullquote {
     color: #8a0000;
 }
 
+/* Hide kokedama card and show centerpieces and festive wreaths card */
+body.season-christmas .collection-card .kokedama-only {
+    display: none;
+}
+
+body.season-christmas .collection-card .collections-photo img.xmas-only {
+    display: block;
+}
+
+/* Inline spans let tag, h2, and mood keep their standard card styling */
+body.season-christmas .collection-card .tag .xmas-only,
+body.season-christmas .collection-card h2 .xmas-only,
+body.season-christmas .collection-card .mood .xmas-only {
+    display: inline;
+}
+
 body.season-christmas .pullquote {
     border-left-color: #b4893e;
 }
