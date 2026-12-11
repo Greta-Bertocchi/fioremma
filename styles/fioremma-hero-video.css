@@ -956,6 +956,8 @@ Hovering over it, opacity transitions to value 1, gradually revealing the second
     z-index: 1;
 }
 
+/*secondary image sits stacked on the primary one thanks to the z-index,
+but through hovering opacity becomes 1 so it becomes visible over the primary*/
 .custom-card-image .secondary-image {
     opacity: 0;
     z-index: 2;
@@ -971,8 +973,8 @@ Hovering over it, opacity transitions to value 1, gradually revealing the second
     letter-spacing: 1.5px;
     color: #C85A32;
     text-transform: uppercase;
-    margin-top: 0.9375rem; /* REM: Spaziatura fissa */
-    margin-bottom: 0.5rem; /* REM: Spaziatura fissa */
+    margin-top: 0.9375rem;
+    margin-bottom: 0.5rem;
     font-weight: bold;
 }
 
@@ -980,7 +982,7 @@ Hovering over it, opacity transitions to value 1, gradually revealing the second
     font-family: 'CormorantGaramond', serif;
     font-size: 1.4rem;
     color: #2C3531;
-    margin-bottom: 0.75rem; /* REM: Spaziatura fissa sotto il titolo */
+    margin-bottom: 0.75rem;
     font-weight: 500;
     line-height: 1.2;
 }
@@ -994,14 +996,14 @@ Hovering over it, opacity transitions to value 1, gradually revealing the second
 
 .discover-all-btn {
     display: inline-block;
-    padding: 0.8em 1.8em; /* EM: Usato per rendere il padding del bottone proporzionale al testo */
+    padding: 0.8em 1.8em; 
     background-color: #6c9b6ebe; 
     color: #fff;
     text-decoration: none;
     font-weight: bold;
     text-transform: uppercase;
     font-size: 0.85rem;
-    border-radius: 0.25rem; /* REM: Arrotondamento fisso e stabile del bottone */
+    border-radius: 0.25rem;
     transition: background-color 0.3s ease;
 }
 
@@ -1033,6 +1035,7 @@ Hovering over it, opacity transitions to value 1, gradually revealing the second
     right: 68px;
 }
 
+/* Circular dark-green badges for contrast on light background */
 #collectionsCarousel .carousel-control-prev-icon,
 #collectionsCarousel .carousel-control-next-icon {
     background-color: rgba(60, 74, 67, 0.72);
@@ -1909,7 +1912,7 @@ Decided to color the icon itself as seen under*/
 #booking-form .booking-submit {
     align-self: center;
     margin-top: 0.5rem;
-}
+    }
 
 /* ===========================
     MOBILE LAYOUT MEDIA QUERIES
@@ -2031,8 +2034,12 @@ Decided to color the icon itself as seen under*/
 /* Mobile breakpoint (<= 768px) */
 @media (max-width: 768px) {
     /* Hero section media queries: full viewport height on mobile */
+
+/* Mobile hero fits initial viewport so Philosophy is revealed only on scroll */
     .hero-section {
-        min-height: calc(100svh - 7.5rem);
+        min-height: calc(100svh - 7.5rem); /*could not use only vh, but preferred svh: in smartphones in our layout we see sticky header,
+        ticker banner and also the browser bars.
+        Through Calc I calculated approximately the entire height subtracting the sum of header and banner(7.5 rem = 120 px ca.) so as to show only hero section as visual entry once opened the page*/
         display: flex;
         align-items: center;
         padding: 2rem 1.25rem;
@@ -2243,7 +2250,7 @@ Decided to color the icon itself as seen under*/
     .collections-section {
         padding: 1.5rem 0 2rem 0;
     }
-
+    /* Stack header items and center-align on narrow screens */
     .collections-header {
         flex-direction: column;
         align-items: center;
@@ -2256,7 +2263,8 @@ Decided to color the icon itself as seen under*/
     .collections-heading-group {
         align-items: center;
     }
-
+    
+    /* Scale down title for mobile screens*/
     .collections-title {
         font-size: 1.85rem;
         line-height: 1.15;
@@ -2265,7 +2273,8 @@ Decided to color the icon itself as seen under*/
     .collections-subtitle {
         font-size: 0.85rem;
     }
-
+    
+    /* Compact card photo height on mobile */
     .collections-photo {
         height: 15.5rem;
     }
@@ -2277,31 +2286,32 @@ Decided to color the icon itself as seen under*/
     .collection-card .mood {
         font-size: 0.75rem;
     }
-/* Mobile (<= 768px): swaps the 2-slide Bootstrap carousel for a single-card horizontal scroll-snap track */
-.collections-desktop-carousel {
-    display: none; /* Hides the 4-card-per-slide carousel on narrow screens */
-}
 
-.collections-mobile-track {
+     /*Swaps the 2-slide Bootstrap carousel for a single-card horizontal scroll-snap track */
+    .collections-desktop-carousel {
+    display: none; /* Hides the 4-card-per-slide carousel on narrow screens */
+    }
+
+    .collections-mobile-track {
     display: flex; /* Turns the 8 cards into a single horizontal row instead of a vertical grid */
     flex-direction: row;
-    overflow-x: auto; /* Allows horizontal touch swipe / scrolling across all 8 cards */
+    overflow-x: auto; /* Allows horizontal scrolling across all 8 cards */
     scroll-snap-type: x mandatory; /* Snaps scroll position cleanly onto a card after swiping */
     scroll-behavior: smooth;
     gap: 1rem;
     padding: 0 1.25rem 1.25rem 1.25rem;
     scrollbar-width: none; /* Hides native scrollbar in Firefox */
-}
+    }
 
-.collections-mobile-track::-webkit-scrollbar {
-    display: none; /* Hides native scrollbar in Chrome, Edge, and Safari */
-}
+    .collections-mobile-track::-webkit-scrollbar {
+    display: none; /* Hides native scrollbar */
+    }
 
-.collections-mobile-track .collection-card {
-    flex: 0 0 100%; /* Each card occupies 100% of the track width so only one card is centered at a time */
-    width: 100%;
+    /* Partial-width card per snap stop for horizontal scroll affordance */
+    .collections-mobile-track .collection-card {
+    flex: 0 0 88%; /*Visible card leaves room for the next card edge, signaling horizontal swipe for high affordance */
     scroll-snap-align: center; /* Aligns each snapped card to the center of the viewport */
-}
+    }
 
 
 /*flourish divider queries*/
@@ -2517,7 +2527,7 @@ Decided to color the icon itself as seen under*/
         padding: 0.65rem 0.75rem;
         font-size: 1rem;
     }
-}
+
   .fioremma-carousel {
         max-width: 100%;
         padding-left: 2.65rem;
@@ -2533,6 +2543,7 @@ Decided to color the icon itself as seen under*/
         width: 2.25rem;
         height: 2.25rem;
     }
+}
 
 
 /* MAX WIDTH: 576 PX - CONTACT SECTION MEDIA QUERIES */

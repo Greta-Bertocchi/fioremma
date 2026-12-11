@@ -129,7 +129,7 @@ Modular structure:
 
 ## UX Fix 2: Gallery Carousel Arrows
 
-- **Problem:** Controls overlapped floral photos with low contrast
+- **Problem:** in (`.gallery-stub`) controls overlapped floral photos with low contrast
 - **Solution:** Moved arrows outside frame (`.fioremma-carousel`) with dark high-contrast styling
 
 | Before (CSS Controls) | After (External High-Contrast Controls) |
@@ -180,6 +180,7 @@ Modular structure:
 - **Lectures:** Course examples adapted to FiorEmma
 - **UI & Footer:** [Vasofashion](https://vasofashion.it/) (carousels & footer layout)
 - **CSS Marquee:** [JavaScript in Plain English](https://javascript.plainenglish.io/how-to-do-a-marquee-animation-in-html-and-css-200221fb6d0e)
+- **Scroll container & Scroll-snap-type:** [Scroll](https://developer.mozilla.org/en-US/docs/Glossary/Scroll_container)
 - **JS Events & Search:** [W3Schools](https://www.w3schools.com/js/js_htmldom_eventlistener.asp) & [Google AI Mode](https://share.google/aimode/5jYLkuquTtnRfAzMK)
 - **Menu & Forms:** [Mobile menu](https://share.google/aimode/6zKIq2wUQw2QJ0xSn) & [Form handlers](https://share.google/aimode/NX8EIqR56l5oPMr1G)
 - **Stack & Media:** Bootstrap 5, Google Fonts, [SVG Repo](https://www.svgrepo.com/), [Quarto](https://quarto.org/docs/reference/formats/html.html), photos by **Daniela Reina**
