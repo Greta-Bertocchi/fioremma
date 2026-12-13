@@ -184,6 +184,16 @@
   box-sizing: border-box;
 }
 
+.reveal #website-architecture-user-flow ul {
+  font-size: 0.88em;
+  line-height: 1.32;
+}
+
+.reveal .text-center {
+  text-align: center;
+  color:#66706A;
+}
+
 /* Images: never cropped, always scaled to fit cleanly inside 720p slide */
 .reveal figure {
   margin: 0.3rem auto;

@@ -93,6 +93,9 @@ Modular structure:
 - **2. Craft (`Workshop` + `Collections`):** Hover image-swap cards + desktop carousel / mobile `scroll-snap`
 - **3. Action (`Reviews` + `Contacts` + `Stubs`):** Social proof, contacts, and dedicated sub-views
 
+::: {.text-center}
+**High affordance for an elevated user experience**
+:::
 ---
 
 ## Header, Hero & Navigation
