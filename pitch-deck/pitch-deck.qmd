@@ -109,16 +109,16 @@ Modular structure:
 ## Design & Responsiveness {.smaller}
 
 :::: {.columns .fe-resp-layout}
-::: {.column .fe-resp-left width="62%"}
+::: {.column .fe-resp-left width="60%"}
 - **≤ 1024px:** 3-column header grid and collapsible menu
 - **≤ 768px:** Stacked sections and mobile spacing
 - **≤ 576px:** Compact contact layout
 
-![Desktop layout view](images/desktop-view.png)
+![Desktop layout view](images/desktop.png)
 :::
 
-::: {.column .fe-mobile-top-right width="30%"}
-![Mobile layout view](images/mobile-view.png)
+::: {.column .fe-mobile-top-right width="36%"}
+![Mobile layout view](images/smartphone.png)
 :::
 ::::
 

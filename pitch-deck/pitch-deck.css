@@ -253,8 +253,8 @@
 
 .reveal .fe-resp-left img {
   display: block;
-  margin: 0.7rem auto 0 auto; /* centers desktop-view inside the left column */
-  max-height: 295px;
+  margin: 0.65rem auto 0 auto;
+  max-height: 300px;
   width: auto;
   object-fit: contain;
 }
@@ -263,14 +263,14 @@
   display: flex;
   justify-content: center;
   align-items: flex-start;
-  margin-top: -0.6rem; /* raises mobile-view alongside the bullet list */
+  margin-top: -0.35rem;
 }
 
 .reveal .fe-mobile-top-right img {
   width: auto !important;
   height: auto !important;
   max-width: 100% !important;
-  max-height: 475px !important; /* fits completely from top to bottom */
+  max-height: 455px !important;
   object-fit: contain !important;
 }
 

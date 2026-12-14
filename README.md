@@ -84,7 +84,7 @@ Modular structure:
 
 | Desktop Layout (`> 1024px`) | Mobile Layout (`≤ 768px`) |
 | :---: | :---: |
-| <img src="pitch-deck/images/desktop-view.png" alt="Desktop layout view" width="100%" /> | <img src="pitch-deck/images/mobile-view.png" alt="Mobile layout view" width="62%" /> |
+| <img src="pitch-deck/images/desktop.png" alt="Desktop layout view" width="100%" /> | <img src="pitch-deck/images/smartphone.png" alt="Mobile layout view" width="42%" /> |
 
 ---
 
