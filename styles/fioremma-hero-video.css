@@ -2097,7 +2097,7 @@ Decided to color the icon itself as seen under*/
 
 /* Mobile hero fits initial viewport so Philosophy is revealed only on scroll */
     .hero-section {
-        min-height: calc(100svh - 7.5rem); /* Subtracts ~7.5rem (~120px) for header + ticker so hero frames the initial view */
+        min-height: calc(100svh - 7.5rem); /* Subtract 7.5rem (~120px at 16px root) to clear top header/spacing on mobile */
         display: flex;
         align-items: center;
         padding: 2rem 1.25rem;
