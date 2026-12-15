@@ -146,11 +146,19 @@ Greta Bertocchi
 </div>
 
 </section>
+<section id="a-project-in-bloom" class="slide level2">
+<h2>A Project in Bloom</h2>
+<ul>
+<li><strong>Live Website (GitHub Pages):</strong> <a href="https://greta-bertocchi.github.io/fioremma/">gretabertocchi.github.io/fioremma</a></li>
+<li><strong>Source Code (GitHub Repository):</strong> <a href="https://github.com/Greta-Bertocchi/fioremma.git">github.com/gretabertocchi/fioremma</a></li>
+<li><strong>Local Preview:</strong> Clone the repository and open <code>index.html</code> in any modern browser</li>
+</ul>
+</section>
 <section id="project-overview" class="slide level2">
 <h2>Project Overview</h2>
 <div class="columns fe-overview-layout">
 <div class="column" style="width:48%;">
-<p>A modular, seasonal website for <strong>FiorEmma</strong>, an independent floral boutique founded in 2025 by <strong>Emma</strong> and <strong>Raffaella</strong> in Bareggio (Milan).</p>
+<p>A modular, seasonal website for <strong>FiorEmma</strong>, an independent floral boutique founded in 2025 by <strong>Emma</strong> and <strong>Raffaella</strong> in Bareggio (Milan), designed to translate its artisanal identity into a clear digital experience.</p>
 </div><div class="column" style="width:52%;">
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -165,9 +173,9 @@ Greta Bertocchi
 <div class="columns fe-ig-layout">
 <div class="column" style="width:60%;">
 <ul>
-<li><strong>Context:</strong> Active Instagram community around seasonal blooms and shop life.</li>
-<li><strong>Limit:</strong> Social grids lack structured info on <strong>workshops, bouquets, and bookings</strong>.</li>
-<li><strong>Goal:</strong> Build an interactive web hub matching the boutique’s calm identity.</li>
+<li><strong>Context:</strong> Active Instagram community around seasonal blooms and daily shop life</li>
+<li><strong>Limit:</strong> Social grids lack structured info on <strong>workshops, collections, and bookings</strong></li>
+<li><strong>Goal:</strong> Create a dedicated digital hub that preserves the boutique’s calm atmosphere while guiding visitors to action</li>
 </ul>
 </div><div class="column" style="width:40%;">
 <div class="quarto-figure quarto-figure-center">
@@ -184,7 +192,7 @@ Greta Bertocchi
 <li><strong>Base:</strong> Warm ivory (<code>#FAF8F5</code>) and deep botanical green (<code>#3C4A43</code>)</li>
 <li><strong>Supporting:</strong> Sage green (<code>#96BEA0</code>) and soft floral tones (<code>#D9A2A9</code>)</li>
 <li><strong>Accent:</strong> Terracotta (<code>#C85A32</code>) for highlights, tags, and pullquotes</li>
-<li><strong>Fonts:</strong> <strong>Playfair Display</strong>, <strong>Cormorant Garamond</strong>, <strong>Special Elite</strong>, and <strong>IBM Plex Mono</strong></li>
+<li><strong>Fonts:</strong> Editorial serifs (<strong>Playfair Display</strong>, <strong>Cormorant Garamond</strong>), <strong>Special Elite</strong>, and <strong>IBM Plex Mono</strong></li>
 </ul>
 <div class="columns">
 <div class="column" style="width:50%;">
@@ -198,9 +206,9 @@ Greta Bertocchi
 <div class="columns">
 <div class="column" style="width:56%;">
 <ul>
-<li><strong>Mission:</strong> Turn flower arrangements into lasting everyday memories with artisanal care.</li>
-<li><strong>Vision:</strong> Become a recognizable botanical hub near Milan while keeping local warmth.</li>
-<li><strong>Values:</strong> Craft over mass production; clear, accessible interaction.</li>
+<li><strong>Mission:</strong> Turn flower arrangements into lasting everyday memories with artisanal care</li>
+<li><strong>Vision:</strong> Grow as a recognizable botanical studio near Milan while keeping local warmth</li>
+<li><strong>Values:</strong> Craft over mass production; clear, welcoming and accessible interaction</li>
 </ul>
 </div><div class="column" style="width:44%;">
 <p><img data-src="images/fioremma-moodboard.png" alt="FiorEmma Moodboard"></p>
@@ -210,13 +218,13 @@ Greta Bertocchi
 <h2>Website Architecture &amp; User Flow</h2>
 <div class="fe-sub-note">
 <p>Modular structure:</p>
-<p><code>index.html</code> anchors and stub views (<code>services-stub.html</code>, <code>gallery-stub.html</code>, <code>booking-stub.html</code>).</p>
+<p><code>index.html</code> section anchors with stub pages (<code>services-stub.html</code>, <code>gallery-stub.html</code>, <code>booking-stub.html</code>).</p>
 </div>
 <ul>
-<li><strong>Shared Foundation:</strong> Header, footer, scripts, WhatsApp API, palette, Flexbox &amp; CSS Grid layout, newsletter confirmation</li>
+<li><strong>Shared Foundation:</strong> Header, footer, scripts, WhatsApp API, palette, Flexbox &amp; Grid layout, newsletter confirmation</li>
 <li><strong>1. Atmosphere (<code>Hero</code> + <code>Philosophy</code>):</strong> Full-viewport desktop video + gradient overlay</li>
-<li><strong>2. Craft (<code>Workshop</code> + <code>Collections</code>):</strong> Hover image-swap cards + desktop carousel / mobile <code>scroll-snap</code></li>
-<li><strong>3. Action (<code>Reviews</code> + <code>Contacts</code> + <code>Stubs</code>):</strong> Social proof, contacts, and dedicated sub-views</li>
+<li><strong>2. Craft (<code>Workshop</code> + <code>Collections</code>):</strong> Hover image-swap cards, desktop carousel and mobile <code>scroll-snap</code></li>
+<li><strong>3. Action (<code>Reviews</code> + <code>Contacts</code> + <code>Stubs</code>):</strong> Social proof, local opening hours/map, and focused stub-pages</li>
 </ul>
 <div class="text-center">
 <p><strong>High affordance for an elevated user experience</strong></p>
@@ -225,8 +233,8 @@ Greta Bertocchi
 <section id="header-hero-navigation" class="slide level2">
 <h2>Header, Hero &amp; Navigation</h2>
 <ul>
-<li><strong>Header:</strong> Single-row Flexbox on desktop; 3-column CSS Grid &amp; drawer at <code>≤ 1024px</code>; <code>sticky</code> + <code>.scrolled</code> on scroll via JS</li>
-<li><strong>Hero:</strong> Full-viewport video on desktop; <code>min-height: auto</code> + gradient overlay for mobile readability</li>
+<li><strong>Header:</strong> Single-row Flexbox on desktop; 3-column CSS Grid and collapsible menu at <code>≤ 1024px</code>; <code>sticky</code> + <code>.scrolled</code> state on scroll</li>
+<li><strong>Hero:</strong> Full-viewport video on desktop; <code>calc(100svh - 7.5rem)</code> framing and directional gradient overlay on mobile for readability</li>
 <li><strong>Sections &amp; Stubs:</strong> Bootstrap 5 carousels (<code>#collectionsCarousel</code>, <code>#reviewsCarousel</code>), hover image swaps, and consistent stub pages</li>
 </ul>
 </section>
@@ -235,9 +243,9 @@ Greta Bertocchi
 <div class="columns fe-resp-layout">
 <div class="column fe-resp-left" style="width:60%;">
 <ul>
-<li><strong>≤ 1024px:</strong> 3-column header grid and collapsible menu</li>
-<li><strong>≤ 768px:</strong> Stacked sections and mobile spacing</li>
-<li><strong>≤ 576px:</strong> Compact contact layout</li>
+<li><strong>≤ 1024px:</strong> 3-column header grid and collapsible navigation drawer</li>
+<li><strong>≤ 768px:</strong> Stacked sections, mobile <code>scroll-snap</code> track, and adapted spacing</li>
+<li><strong>≤ 576px:</strong> Compact contact layout and opening-hours list</li>
 </ul>
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -280,7 +288,7 @@ Greta Bertocchi
 <section id="javascript-for-user-interactivity" class="slide level2 fe-js-slide">
 <h2>JavaScript for User Interactivity</h2>
 <ul>
-<li><strong>Forms:</strong> Validation, <code>preventDefault()</code>, and timed alerts for newsletter &amp; booking</li>
+<li><strong>Forms:</strong> Client-side validation, <code>preventDefault()</code>, and feedback banners for newsletter &amp; workshop booking</li>
 <li><strong>Seasonal Theme:</strong> <code>body.season-christmas</code> toggle persisted for 30 days via cookie</li>
 <li><strong>Dynamic UI:</strong> Scroll-triggered <code>.scrolled</code> header and instant site search</li>
 </ul>
@@ -296,9 +304,9 @@ Greta Bertocchi
 <div class="columns">
 <div class="column" style="width:50%;">
 <ul>
-<li><strong>Testing:</strong> Observed tasks with family and friends across devices.</li>
-<li><strong>Problem:</strong> Switching theme from the footer left the updated hero out of view.</li>
-<li><strong>Fix:</strong> Smooth automatic scroll to top (<code>prefers-reduced-motion</code> aware).</li>
+<li><strong>Testing:</strong> Observed real tasks with family and friends across desktop and mobile</li>
+<li><strong>Problem:</strong> Activating Christmas mode from the footer left the updated hero out of view</li>
+<li><strong>Fix:</strong> Smooth automatic scroll to top (<code>prefers-reduced-motion</code> aware) so the seasonal change is immediately visible</li>
 </ul>
 </div><div class="column" style="width:50%;">
 <p><img data-src="images/scrolling-code.png" alt="Scroll behaviour"></p>
@@ -308,7 +316,7 @@ Greta Bertocchi
 <h2>UX Fix 2: Gallery Carousel Arrows</h2>
 <ul>
 <li><strong>Problem:</strong> in (<code>.gallery-stub</code>) controls overlapped floral photos with low contrast</li>
-<li><strong>Solution:</strong> Moved arrows outside frame (<code>.fioremma-carousel</code>) with dark high-contrast styling</li>
+<li><strong>Solution:</strong> Moved arrows outside the frame (<code>.fioremma-carousel</code>) with high-contrast dark badges</li>
 </ul>
 <div class="columns fe-code-pair">
 <div class="column" style="width:50%;">
@@ -329,35 +337,35 @@ Greta Bertocchi
 <section id="omnichannel-ecosystem" class="slide level2">
 <h2>Omnichannel Ecosystem</h2>
 <ul>
-<li><strong>Instagram:</strong> Reels, posts, and stories tracked via Meta Business Suite.</li>
-<li><strong>Direct Contact:</strong> WhatsApp API and newsletter for bookings and updates.</li>
-<li><strong>Local Ties:</strong> Bareggio initiatives (<em>Nuove Energie</em>, <em>Gelateria della Lety</em>).</li>
+<li><strong>Instagram:</strong> Reels, posts, and stories analyzed via Meta Business Suite to connect social content with the site</li>
+<li><strong>Direct Contact:</strong> WhatsApp API and seasonal newsletter for quick inquiries and workshop updates</li>
+<li><strong>Local Ties:</strong> Collaborations and local context in Bareggio (<em>Nuove Energie</em>, <em>Gelateria della Lety</em>)</li>
 </ul>
 
 <img data-src="images/whatsapp.png" style="width:15.0%" alt="WhatsApp API" class="r-stretch quarto-figure-center"><p class="caption">WhatsApp API</p></section>
 <section id="future-improvements" class="slide level2">
 <h2>Future Improvements</h2>
 <ul>
-<li><strong>Full Catalogue &amp; Multi-Page:</strong> Complete <em>Services</em>, <em>Gallery</em>, and live floral catalogue</li>
+<li><strong>Full Catalogue &amp; Multi-Page:</strong> Expand <em>Services</em>, <em>Gallery</em>, and live seasonal floral catalogue</li>
 <li><strong>Dynamic Booking:</strong> Real-time workshop availability and full validation</li>
-<li><strong>Seasons &amp; Languages:</strong> Extend <code>body.season-christmas</code> with CSS custom properties for more seasons and IT/EN support</li>
+<li><strong>Seasons &amp; Languages:</strong> Extend <code>body.season-christmas</code> with CSS custom properties for multiple seasons and IT/EN support</li>
 </ul>
 </section>
 <section id="lessons-learnt" class="slide level2">
 <h2>Lessons Learnt</h2>
 <ul>
-<li><strong>Users don’t think like the developer:</strong> intuitive to build doesn’t always mean intuitive to navigate</li>
-<li><strong>Test early and incrementally:</strong> section-by-section checks catch layout, specificity, and breakpoint bugs early</li>
-<li><strong>Clarity keeps users:</strong> simple navigation, readable type, and strong hierarchy keep visitors engaged and coming back</li>
-<li><strong>Structure before styling:</strong> clean HTML semantics and tidy folder paths make maintenance and debugging easier</li>
+<li><strong>Users don’t think like the developer:</strong> what feels obvious while building still needs clear signifiers in navigation</li>
+<li><strong>Test early and incrementally:</strong> checking section by section catches layout, specificity, and breakpoint issues early</li>
+<li><strong>Clarity sustains engagement:</strong> readable typography, clear hierarchy, and simple paths keep visitors oriented</li>
+<li><strong>Structure before styling:</strong> semantic HTML and clean file paths make debugging and maintenance much smoother</li>
 </ul>
 </section>
 <section id="reference-sources-adapted-patterns" class="slide level2 smaller">
 <h2>Reference Sources &amp; Adapted Patterns</h2>
 <ul>
-<li><strong>Lectures:</strong> Course examples adapted to FiorEmma</li>
+<li><strong>Lectures:</strong> Course examples adapted to FiorEmma project</li>
 <li><strong>UI &amp; Footer:</strong> <a href="https://vasofashion.it/">Vasofashion</a> (carousels &amp; footer layout)</li>
-<li><strong>Scroll container &amp; Scroll-snap-type:</strong> <a href="https://developer.mozilla.org/en-US/docs/Glossary/Scroll_container">Scroll</a></li>
+<li><strong>Scroll container &amp; Scroll-snap-type:</strong> <a href="https://developer.mozilla.org/en-US/docs/Glossary/Scroll_container">MDN Scroll Container</a></li>
 <li><strong>CSS Marquee:</strong> <a href="https://javascript.plainenglish.io/how-to-do-a-marquee-animation-in-html-and-css-200221fb6d0e">JavaScript in Plain English</a></li>
 <li><strong>JS Events &amp; Search:</strong> <a href="https://www.w3schools.com/js/js_htmldom_eventlistener.asp">W3Schools</a> &amp; <a href="https://share.google/aimode/5jYLkuquTtnRfAzMK">Google AI Mode</a></li>
 <li><strong>Stack:</strong> <a href="https://getbootstrap.com/docs/4.1/getting-started/introduction/">Bootstrap</a>, <a href="https://quarto.org/docs/reference/formats/html.html">Quarto</a></li>
@@ -368,8 +376,8 @@ Greta Bertocchi
 <section id="ai-fair-use-active-learning" class="slide level2">
 <h2>AI Fair Use &amp; Active Learning</h2>
 <ul>
-<li><strong>AI Role:</strong> Error debugging, reasoning support, and Markdown proofreading</li>
-<li><strong>Hands-on Testing:</strong> Multiple solutions tested directly to pick the best fit</li>
+<li><strong>AI Role:</strong> Debugging support, reasoning check, and copy/Markdown proofreading</li>
+<li><strong>Hands-on Testing:</strong> Multiple solutions tested directly in code and browser to select the best fit</li>
 <li><strong>Authorship:</strong> Design choices, adaptations, and final code owned and verified by me</li>
 </ul>
 </section>

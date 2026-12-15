@@ -194,6 +194,22 @@
   color:#66706A;
 }
 
+.reveal #website-architecture-user-flow .fe-sub-note p {
+  margin-top: 0.2em;
+  margin-bottom: 0.2em;
+}
+
+.reveal #website-architecture-user-flow ul li {
+  margin: 0.18em 0;
+  line-height: 1.26;
+}
+
+.reveal #website-architecture-user-flow .text-center {
+  margin-top: 0.55em;
+  margin-bottom: 0;
+  font-size: 0.84em;
+}
+
 /* Images: never cropped, always scaled to fit cleanly inside 720p slide */
 .reveal figure {
   margin: 0.3rem auto;
@@ -283,7 +299,7 @@
   margin-top: 0.4rem !important;
 }
 
-/* Responsive Breakpoints Slide 2: 760px & 576px side-by-side with captions */
+/* Responsive Breakpoints Slide 2: 768px & 576px side-by-side with captions */
 .reveal .fe-bp-mobile-pair {
   align-items: center !important;
   gap: 1.5rem !important;
@@ -400,7 +416,7 @@
   color: var(--fe-primary);
 }
 
-@media (max-width: 760px) {
+@media (max-width: 768px) {
   .reveal p,
   .reveal li {
     font-size: 0.88em;

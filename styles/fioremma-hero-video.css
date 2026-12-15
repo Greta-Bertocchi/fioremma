@@ -54,11 +54,11 @@ body {
 }
 
 /*class added via JS header-scrolled-function when scrollY > 50 for high contrast:
-activates a light blurred background and guarantees redability*/
+activates a light blurred background and guarantees readability*/
 .website-header.scrolled {
     background-color: rgba(250, 248, 245, 0.95);
     backdrop-filter: blur(10px);
-    padding: 0.5rem 0; /* REM used as vertical padding vertical of the header is a structural choice indipendently from other texts */
+    padding: 0.5rem 0; /* REM used as vertical padding vertical of the header is a structural choice independently from other texts */
     box-shadow: 0 0.25rem 1.25rem rgba(44, 53, 49, 0.05); /* REM as box shadow needs to be fixed*/
 }
 
@@ -77,13 +77,13 @@ activates a light blurred background and guarantees redability*/
 /*LOGO*/
 
 .logo-wrapper {
-    flex-shrink: 0; /* without this logo tends to shrink on narrower screens*/
+    flex-shrink: 0; /* without this, the logo tends to shrink on narrower screens*/
 }
 
 .logo-wrapper a {
     display: flex;
     align-items: center;
-    gap: 0.75rem; /* REM: Usato per mantenere una distanza fissa e coerente tra gli elementi del logo */
+    gap: 0.75rem; /* Fixed rem gap to keep consistent spacing between logo elements */
     text-decoration: none;
 }
 
@@ -162,7 +162,7 @@ activates a light blurred background and guarantees redability*/
     align-items: center;
 }
 
-/* NAVIGATION MENU*/
+/* NAVIGATION MENU */
 .nav-menu {
     margin-left: auto; /* Pushes navigation links to the far right inside Flexbox */
     padding-right: 1.25rem;
@@ -245,17 +245,17 @@ activates a light blurred background and guarantees redability*/
 /* Loops horizontal scroll to -50% (half width of repeated spans) for seamless wrap */
 @keyframes marquee {  
     0% {
-        transform: translateX(0); /*CSS Animation so that the text scrolls from right to left in a loop/*/
+        transform: translateX(0);/* Initial horizontal position before sliding left */
     }
     100% {
-        transform: translateX(-50%);
+        transform: translateX(-50%); /* Shifts left by half the track width for a seamless loop */
     }
 }
 
 /* Hidden CSS checkbox */
 .menu-toggle {
     position: absolute;
-    opacity: 0;
+    opacity: 0; /*not visible */
     pointer-events: none;
 }
 
@@ -283,7 +283,7 @@ activates a light blurred background and guarantees redability*/
     border-radius: 2px;
 }
 
-/* hidden search button on desktop */
+/* Hidden search button on desktop */
 .mobile-search-btn {
     display: none;
     background: transparent;
@@ -377,7 +377,7 @@ right such that it gives writings a white background to be readable,
 }
 
 .wreath-decoration img {
-    width: 7.5rem; /* Meglio impostare la larghezza in CSS anziché width="20%" in HTML */
+    width: 7.5rem;
     height: auto;
     display: none;
 }
@@ -387,7 +387,7 @@ right such that it gives writings a white background to be readable,
     font-size: 0.72rem;
     letter-spacing: 2.5px;
     color: #6B7D72;
-    margin-bottom: 0.75rem; /* REM: Usato per distanziamenti stabili */
+    margin-bottom: 0.75rem;
     display: block;
     text-transform: uppercase;
 }
@@ -405,7 +405,7 @@ right such that it gives writings a white background to be readable,
     font-family: 'PlayfairDisplay', serif;
     font-size: 2.2rem;
     color: #555555;
-    margin: 0.9375rem 0 1.25rem 0; /* REM: Usato per margini verticali di layout globali */
+    margin: 0.9375rem 0 1.25rem 0; /* Fixed rem vertical margins for global layout*/
     font-style: italic;
     font-weight: 400;
 }
@@ -416,7 +416,7 @@ right such that it gives writings a white background to be readable,
     font-size: 0.92rem;
     color: #333333;
     line-height: 1.7;
-    margin-bottom: 2.1875rem; /* REM: Usato per spaziatura fissa di layout */
+    margin-bottom: 2.1875rem;
 }
 
 /* Output message resulting from Java function newsletter-submit.
@@ -461,7 +461,7 @@ on submission form as seen on the .hero-newsletter-msg.is-visible */
 .btn-primary {
     background-color: #3C4A43;
     color: #FFFFFF;
-    padding: 0.8em 1.6em; /* EM as padding is proportioned to button  */
+    padding: 0.8em 1.6em; /*if text scales across devices so does accordingly padding*/
     text-decoration: none;
     font-family: 'IBMPlexMono', monospace;
     font-size: 0.7rem;
@@ -479,12 +479,12 @@ on submission form as seen on the .hero-newsletter-msg.is-visible */
     background-color: transparent;
     color: #3C4A43;
     border: 1px solid #8FA297;
-    padding: 0.8em 1.6em; /* EM: Usato per proporzionalità diretta con il testo interno del bottone */
+    padding: 0.8em 1.6em;
     text-decoration: none;
     font-family: 'IBMPlexMono', monospace;
     font-size: 0.7rem;
     letter-spacing: 1.5px;
-    border-radius: 2em; /* EM: Usato per coerenza proporzionale con il padding */
+    border-radius: 2em;
     transition: all 0.3s ease;
 }
 
@@ -495,13 +495,13 @@ on submission form as seen on the .hero-newsletter-msg.is-visible */
 /*Line separating hero from philosophy section*/
 .section-divider {
     border: none;               
-    height: 0.125rem; /* REM: Usato per fissare lo spessore del divisore in modo stabile */                
+    height: 0.125rem; /*divisor thickness*/
     background-color: #FFFFFF;  
-    max-width: 75rem; /* REM: Usato per limitare la larghezza massima del divisore */
+    max-width: 75rem;
     margin: 0 auto;
 }
 
-/* Christmas divider by deafult hidden, shown in Christmas mode */
+/* Christmas divider by default hidden, shown in Christmas mode */
 .section-divider-christmas {
     display: none;
     text-align: center;
@@ -510,7 +510,7 @@ on submission form as seen on the .hero-newsletter-msg.is-visible */
 
 .section-divider-christmas__img {
     display: inline-block;
-    max-width: 18rem; /* Regolabile in base alla larghezza desiderata */
+    max-width: 18rem;
     width: 100%;
     height: auto;
 }
@@ -807,7 +807,7 @@ Hovering over it, opacity transitions to value 1, gradually revealing the second
     margin-bottom: 1.875rem;
 }
 
-/* Vertical flex list of workshop details */
+/* Vertical flex column for workshop details */
 .workshop-details {
     display: flex;
     flex-direction: column;
@@ -994,7 +994,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     line-height: 1.5;
 }
 
-/* By default show Kokedama card and hide the CWreaths & centerpieces christmas card */
+/* By default show Kokedama card and hide the Festive wreaths & centerpieces christmas card */
 .collection-card .xmas-only {
     display: none;
 }
@@ -1078,7 +1078,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     display: block;
 }
 
-/*Svg floruish divider from freesvg.org*/
+/*Svg flourish divider from freesvg.org*/
 .flourish-divider {
     width: 100%;
     max-width: 34rem;
@@ -1190,6 +1190,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     display: block;
 } 
 
+/* Individual review card */
 .review-card {
     margin: 0.85rem 0;
     text-align: left;
@@ -1206,6 +1207,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     margin: 0.65rem auto 0 auto;
 }
 
+/* Centered carousel wrapper with lateral padding for navigation arrows */
 .reviews-carousel {
     width: 100%;
     max-width: 45rem;
@@ -1214,6 +1216,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     position: relative;
 }
 
+/* Star rating row above each review quote */
 .review-stars {
     font-size: 0.88rem;
     letter-spacing: 3px;
@@ -1229,6 +1232,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     color: #3C4A43;
 }
 
+/* Keeps active and transitioning Bootstrap slides visible */
 #reviewsCarousel .carousel-item.active,
 #reviewsCarousel .carousel-item-next,
 #reviewsCarousel .carousel-item-prev,
@@ -1237,6 +1241,9 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     display: block;
 }
 
+/* Positions previous and next arrows 4px inside the left and right edges, creating more space
+between them and borders of the carousel, so they fit in the padding of .reviews-carousel
+and do not overlay the reviews text */
 #reviewsCarousel .carousel-control-prev {
     left: 4px;
 }
@@ -1245,6 +1252,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     right: 4px;
 }
 
+/* Circular dark-green arrow badges */
 #reviewsCarousel .carousel-control-prev-icon,
 #reviewsCarousel .carousel-control-next-icon {
     background-color: #3C4A43;
@@ -1256,6 +1264,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     transition: background-color 0.25s ease, transform 0.25s ease;
 }
 
+/* Hover state for carousel arrow badges */
 #reviewsCarousel .carousel-control-prev:hover .carousel-control-prev-icon,
 #reviewsCarousel .carousel-control-next:hover .carousel-control-next-icon {
     background-color: #7A8B79;
@@ -1269,6 +1278,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     gap: 8px;
 }
 
+/* Unselected circular indicator dots */
 #reviewsCarousel .review-indicators [data-bs-target] {
     width: 9px;
     height: 9px;
@@ -1280,12 +1290,14 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     transition: all 0.25s ease;
 }
 
+/* Hover state for indicator dots */
 #reviewsCarousel .review-indicators [data-bs-target]:hover {
     opacity: 0.85;
     background-color: #7A8B79;
     border-color: #7A8B79;
 }
 
+/* Active slide indicator dot */
 #reviewsCarousel .review-indicators .active {
     background-color: #3C4A43;
     border-color: #3C4A43;
@@ -1365,6 +1377,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     color: #ffffff;
 }
 
+/* Centered vertical stack for each contact subsection */
 .contact-block {
     display: flex;
     flex-direction: column;
@@ -1372,6 +1385,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     gap: 0.45rem;
 }
 
+/* Uppercase label for address and hours blocks */
 .contact-label {
     font-family: 'IBM Plex Mono', monospace;
     font-size: 0.74rem;
@@ -1381,6 +1395,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
 }
 
+/* Address and contact copy with text shadow for legibility over photo */
 .contact-text {
     margin: 0;
     font-family: 'IBM Plex Mono', monospace;
@@ -1405,6 +1420,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     background-color: rgba(20, 27, 23, 0.45);
 }
 
+/* Desaturates embedded map slightly to blend with botanical palette */
 .contact-map-frame iframe {
     width: 100%;
     height: 100%;
@@ -1413,6 +1429,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     filter: saturate(0.82) contrast(1.02);
 }
 
+/* Bordered opening-hours table list */
 .hours-list {
     list-style: none;
     margin: 0.25rem 0 0 0;
@@ -1436,11 +1453,13 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     padding: 0.12rem 0;
 }
 
+/* Left-aligned day label inside each hours row */
 .hours-day {
     font-weight: 400;
     text-align: left;
 }
 
+/* Right-aligned time slot inside each hours row */
 .hours-time {
     font-weight: 400;
     text-align: right;
@@ -1457,6 +1476,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     z-index: 9999;
 }
 
+/* Circular WhatsApp badge icon */
 .whatsapp-icon img {
     width: 3.75rem;
     height: 3.75rem;
@@ -1480,6 +1500,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
 }
 
 /* --- FOOTER ---*/
+/* Sage-green footer container */
 .site-footer {
     background-color: #96BEA0;
     color: #FAF8F5;
@@ -1496,40 +1517,48 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     border-bottom: 1px solid rgba(250, 248, 245, 0.3);
 }
 
+/* Brand title inside the first footer column */
 .footer-brand {
     font-family: 'Cormorant Garamond', Georgia, serif;
     font-size: 1.75rem;
     margin: 0 0 0.5rem;
 }
 
-.footer-col h3 {
+/* Uppercase column headings in the footer */
+.footer-col h3, 
+.footer-col h4 {
     font-size: 0.85rem;
     text-transform: uppercase;
     letter-spacing: 0.12em;
     margin: 0 0 1rem;
 }
 
+/* Compact opening-hours block in the footer */
 .footer-hours {
     margin-top: 0.85rem;
     font-size: 0.875rem;
     line-height: 1.5;
 }
 
+/* Tight vertical spacing for footer schedule lines */
 .footer-hours p {
     margin: 0.15rem 0;
 }
 
+/* Phone link block in the footer */
 .footer-phone {
     margin-top: 0.75rem;
     font-size: 0.9rem;
 }
 
+/* Underlined phone link in footer */
 .footer-phone a {
     color: #ffffff;
     text-decoration: none;
     border-bottom: 1px solid rgba(255, 255, 255, 0.4);
 }
 
+/* Full-contrast underline on phone link hover */
 .footer-phone a:hover {
     border-bottom-color: #ffffff;
 }
@@ -1544,12 +1573,14 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     gap: 0.5rem;
 }
 
+/* Navigation links inside footer columns */
 .footer-links a {
     color: #FAF8F5;
     text-decoration: none;
     opacity: 0.9;
 }
 
+/* Hover feedback on footer links */
 .footer-links a:hover {
     opacity: 1;
     text-decoration: underline;
@@ -1562,6 +1593,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     margin-top: 0.75rem;
 }
 
+/* Light-toned email input inside newsletter form */
 .newsletter-form input {
     flex: 1;
     padding: 0.6rem 0.85rem;
@@ -1571,6 +1603,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     color: #2C332E;
 }
 
+/* Newsletter submit button */
 .newsletter-form button {
     padding: 0.6rem 1.1rem;
     border: none;
@@ -1582,6 +1615,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     cursor: pointer;
 }
 
+/* Live status message below newsletter form */
 .newsletter-msg {
     font-size: 0.75rem;
     color: #FAF8F5;
@@ -1602,6 +1636,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     padding-right: 4rem;
 }
 
+/* Social link wrapper in the footer */
 .social-media-button {
     margin: 0.9375rem 0;
     display: flex;
@@ -1609,6 +1644,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     color: #ffffff;
 }
 
+/* Outlined social media pill/button link */
 .social-media-button a {
     color: #ffffff;
     text-decoration: none;
@@ -1636,6 +1672,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     cursor: pointer;
 }
 
+/* Hover state for Christmas mode toggle button */
 .christmas-btn:hover {
     background-color: #8B1E1E;
     color: #FAF8F5;
@@ -1643,6 +1680,8 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
 }
 
 /* ---STUB PAGES--- */
+
+/* Light translucent header bar on stub pages */
 .stub-page .website-header {
     background-color: rgba(250, 248, 245, 0.96);
     backdrop-filter: blur(8px);
@@ -1657,7 +1696,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     background-color: #FAF8F5;
 }
 
-/*Flex container for all pages*/
+/*Flex container for all pages: center main column*/
 .stub-main {
     flex: 1 0 auto;
     width: 100%;
@@ -1685,6 +1724,8 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     margin-right: auto;
 }
 
+
+/* Main display heading on stub pages */
 .stub-main h1 {
     font-family: 'Cormorant Garamond', serif;
     font-size: 3rem;
@@ -1694,6 +1735,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     margin-bottom: 0.5rem;
 }
 
+/* Measure-constrained intro paragraph on stub pages */
 .stub-main p {
     font-family: 'IBMPlexMono', monospace;
     font-size: 0.9rem;
@@ -1703,19 +1745,21 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     margin-bottom: 1.25rem;
 }
 
+/* Hover state for primary CTA buttons on stub pages */
 .stub-main .btn-primary:hover {
     background-color: #2C3531;
     cursor: pointer;
 }
 
-.stub-main .btn-primary,
-.stub-main a {
-    float: none !important;
-    align-self: center !important;
-    margin-left: auto !important;
-    margin-right: auto !important;
+/* Centers primary CTA buttons inside the flex stub column */
+.stub-main .btn-primary {
+    float: none;
+    align-self: center;
+    margin-left: auto;
+    margin-right: auto;
 }
 
+/* Pushes footer to the bottom of the flex stub layout */
 .stub-page .site-footer {
     margin-top: auto;
     width: 100%;
@@ -1736,6 +1780,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
     background-repeat: no-repeat;
 }
 
+/* Eyebrow label styling on stub pages */
 .stub-main .section-subtitle {
     font-size: 0.75rem;
     letter-spacing: 0.12em;
@@ -1744,7 +1789,7 @@ but through hovering opacity becomes 1 so it becomes visible over the primary*/
 }
 
 /*To make strongly visible arrows for UX experience:
-Created a bigger container and add bigger padding, centered with respect to image*/
+Created a bigger container and added bigger padding, centered with respect to image*/
 .fioremma-carousel {
     max-width: 30rem;
     padding-left: 3.25rem;
@@ -1752,6 +1797,7 @@ Created a bigger container and add bigger padding, centered with respect to imag
     position: relative;
 }
 
+/* Constrains inner slide width inside the padded carousel wrapper */
 .fioremma-carousel .carousel-inner {
     max-width: 24rem;
     margin: 0 auto;
@@ -1761,6 +1807,8 @@ Created a bigger container and add bigger padding, centered with respect to imag
 I wanted them to be dark so to be visible to users.
 Tried to change here with attribute "color" into green but did not work.
 Decided to color the icon itself as seen under*/
+
+/* Vertically centers previous and next buttons on the gallery carousel */
 .fioremma-carousel .carousel-control-prev,
 .fioremma-carousel .carousel-control-next {
     top: 50%;
@@ -1770,14 +1818,17 @@ Decided to color the icon itself as seen under*/
     opacity: 1;
 }
 
+/* Left arrow offset inside the gallery carousel */
 .fioremma-carousel .carousel-control-prev {
     left: 0;
 }
 
+/* Right arrow offset inside the gallery carousel */
 .fioremma-carousel .carousel-control-next {
     right: 0;
 }
 
+/* Dark-green circular arrow badges for contrast over light backdrop */
 .fioremma-carousel .carousel-control-prev-icon,
 .fioremma-carousel .carousel-control-next-icon {
     background-color: #3C4A43;
@@ -1788,11 +1839,13 @@ Decided to color the icon itself as seen under*/
     box-shadow: 0 4px 12px rgba(44, 53, 49, 0.2);
 }
 
+/* Darker hover badge state for gallery carousel arrows */
 .fioremma-carousel .carousel-control-prev:hover .carousel-control-prev-icon,
 .fioremma-carousel .carousel-control-next:hover .carousel-control-next-icon {
     background-color: #2C3531;
 }
 
+/* Portrait 4:5 framed gallery slides */
 .fioremma-carousel .carousel-item img {
     width: 100%;
     aspect-ratio: 4 / 5;
@@ -1816,6 +1869,7 @@ Decided to color the icon itself as seen under*/
     padding-top: 2.5rem;         
 }
 
+/* Centered decorative wreath emblem on booking page */
 .stub-main .wreath-symbol {
     display: block;
     width: 5.5rem;
@@ -1843,10 +1897,12 @@ Decided to color the icon itself as seen under*/
     text-align: center;
 }
 
+/* Centers wreath icon inside the confirmation box */
 #confirm-booking .wreath-symbol {
     margin: 0 auto 0.75rem auto;
 }
 
+/* Heading inside the booking confirmation box */
 #confirm-booking h2 {
     font-family: 'Cormorant Garamond', serif;
     font-size: 2.2rem;
@@ -1871,12 +1927,14 @@ Decided to color the icon itself as seen under*/
     text-align: left;
 }
 
+/* Vertical field wrapper for label and control */
 .form-row {
     display: flex;
     flex-direction: column;
     gap: 0.4rem;
 }
 
+/* Uppercase mono field labels */
 .form-row label {
     font-family: 'IBMPlexMono', monospace;
     font-size: 0.75rem;
@@ -1885,6 +1943,7 @@ Decided to color the icon itself as seen under*/
     color: #2C3531;
 }
 
+/* Text inputs and select controls inside the booking form */
 .form-row input,
 .form-row select {
     width: 100%;
@@ -1909,36 +1968,35 @@ Decided to color the icon itself as seen under*/
     box-shadow: 0 0 0 0.18rem rgba(44, 53, 49, 0.12);
 }
 
+/* Centers submit button inside the vertical booking form */
 #booking-form .booking-submit {
     align-self: center;
     margin-top: 0.5rem;
-    }
+}
 
-/* ===========================
+/*
     MOBILE LAYOUT MEDIA QUERIES
-    ===========================
-    All styles in this block apply to screens 768px wide or less.
-    They adjust layout, typography, spacing, and visibility for optimal mobile usability.
+    They adjust layout, typography, spacing, and visibility for optimal tablet/mobile usability.
 */
 
-/* HEADER RESPONSIVE BREAKPOINT (<= 1024px) for tablet/mobile: switches from Flex row to 3-column Grid and dropdown menu*/
-
+/*Responsive breakpoint (<= 1024px) for tablet: the header switches from Flex row to 3-column Grid and dropdown menu*/
 @media (max-width: 1024px) {
-.container-header {
+    /* 3-column mobile header bar (hamburger | logo | search) */
+    .container-header {
         display: grid;
-        grid-template-columns: 1fr auto 1fr; /* Left hamburger | Centered logo | Right search */
+        grid-template-columns: 1fr auto 1fr;
         align-items: center;
         gap: 0.5rem;
         padding: 0.5rem 1rem;
         position: relative; /* Anchor for the full-width dropdown menu */
     }
 
-    /*Do not display search bar on mobile*/
+    /* Hides desktop search input on tablet and mobile */
     .header-search {
         display: none;
     }
 
-    /*Hamburger to the left*/
+    /* Left-aligned hamburger toggle button */
     .hamburger {
         display: flex;
         grid-column: 1;
@@ -1948,35 +2006,37 @@ Decided to color the icon itself as seen under*/
         line-height: 0;
     }
 
-    /*Logo in the center with FiorEMmma written under */
+    /* Centered brand logo block */
     .logo-wrapper {
         grid-column: 2;
         justify-self: center;
     }
 
+    /* Stacks logo icon above title on compact screens */
     .logo-wrapper a {
-        flex-direction: column; /* Stacks logo mark above compact title */
+        flex-direction: column;
         align-items: center;
         gap: 0.15rem;
     }
 
-    /*site logo gets smaller*/
+    /* Compact logo mark size on mobile */
     .site-logo {
         width: 2.25rem;
         height: 2.25rem;
     }
- 
-    /*logo title gets smaller*/
+
+    /* Compact brand title size on mobile */
     .logo-title {
         font-size: 0.75rem;
         line-height: 1.1;
     }
 
+    /* Hides tagline on small screens to save vertical space */
     .logo-subtitle {
-        display: none; /* Hidden to keep mobile header compact */
+        display: none;
     }
 
-    /*No search bar, only magnifying glass */
+    /* Right-aligned mobile search icon button */
     .mobile-search-btn {
         display: inline-flex;
         align-items: center;
@@ -1985,7 +2045,7 @@ Decided to color the icon itself as seen under*/
         justify-self: end;
     }
 
-    /* Dropdown nav toggled by checkbox */
+    /* Full-width dropdown menu container */
     .nav-menu {
         display: none;
         grid-column: 1 / -1;
@@ -2001,29 +2061,29 @@ Decided to color the icon itself as seen under*/
         z-index: 1000;
     }
 
-    /*it opens throughout CSS selector  
-    .menu-toggle:checked ~ .nav-menu*/
-
-    .menu-toggle:checked ~ .nav-menu{
+    /* Reveals dropdown menu when checkbox toggle is checked */
+    .menu-toggle:checked ~ .nav-menu {
         display: block;
     }
 
-    /*Ul becomes vertical*/
+    /* Vertical link list inside mobile dropdown */
     .nav-menu ul {
         flex-direction: column;
         align-items: stretch;
         gap: 0;
     }
 
+    /* Row divider between mobile nav items */
     .nav-menu li {
         border-bottom: 1px solid rgba(44, 53, 49, 0.08);
     }
 
+    /* Removes border on the last mobile nav item */
     .nav-menu li:last-child {
         border-bottom: none;
     }
-    
-    /*takes up entire row*/
+
+    /* Full-width touch target for mobile navigation links */
     .nav-menu a {
         display: block;
         padding: 0.85rem 1.25rem;
@@ -2033,23 +2093,17 @@ Decided to color the icon itself as seen under*/
 
 /* Mobile breakpoint (<= 768px) */
 @media (max-width: 768px) {
-    /* Hero section media queries: full viewport height on mobile */
+    /* Hero section on mobile: frames initial viewport below header and ticker */
 
 /* Mobile hero fits initial viewport so Philosophy is revealed only on scroll */
     .hero-section {
-        min-height: calc(100svh - 7.5rem); /*could not use only vh, but preferred svh: in smartphones in our layout we see sticky header,
-        ticker banner and also the browser bars.
-        Through Calc I calculated approximately the entire height subtracting the sum of header and banner(7.5 rem = 120 px ca.) so as to show only hero section as visual entry once opened the page*/
+        min-height: calc(100svh - 7.5rem); /* Subtracts ~7.5rem (~120px) for header + ticker so hero frames the initial view */
         display: flex;
         align-items: center;
         padding: 2rem 1.25rem;
     }
 
-    /*
-       On mobile, the hero overlay gradient direction changes from 'to right' (desktop) to 'to bottom'
-       to better preserve text readability as the layout stacks vertically and the video background
-       becomes more prominent behind the hero copy.
-    */
+    /* Top-to-bottom hero gradient on mobile preserves legibility as layout stacks over video */
     .hero-overlay {
         background: linear-gradient(to bottom,
             rgba(250, 248, 245, 0.90) 0%,
@@ -2064,7 +2118,7 @@ Decided to color the icon itself as seen under*/
         padding-top: 0;
     }
 
-    /* Compact label on small screens */
+    /* Compact location label on small screens */
     .hero-location {
         font-size: 0.65rem;
         letter-spacing: 1.8px;
@@ -2101,14 +2155,15 @@ Decided to color the icon itself as seen under*/
         font-size: 0.88rem;
     }
 
-    /* Stack hero buttons vertically */
+    /* Stacking hero buttons vertically */
     .hero-buttons {
         flex-direction: column;
         align-items: stretch;
         gap: 0.75rem;
         max-width: 18rem;
     }
-
+    
+    /* Centered mobile hero buttons */
     .hero-buttons .btn-primary,
     .hero-buttons .btn-secondary {
         text-align: center;
@@ -2116,12 +2171,13 @@ Decided to color the icon itself as seen under*/
         padding: 0.85em 1.2em;
     }
 
-     /*Desktop margin left reduced in small screens and scaled down wreath decoration*/
+     /* Left-aligned and scaled-down Christmas wreath on mobile */
     .wreath-decoration {
         margin-left: 0;
         margin-bottom: 0.5rem;
     }
 
+    /* Scaled wreath image width on small screens */
     .wreath-decoration img {
         width: 5.5rem;
     }
@@ -2145,6 +2201,7 @@ Decided to color the icon itself as seen under*/
         width: 100%;
     }
 
+    /* Equal-width flex cards inside the mobile media row */
     .philosophy-card,
     .philosophy-card--team,
     .philosophy-card--mascot {
@@ -2155,6 +2212,7 @@ Decided to color the icon itself as seen under*/
         padding: 0.35rem;
     }
 
+    /* Uniform cropped height for team and mascot photos on mobile */
     .philosophy-card--team .philosophy-img,
     .philosophy-card--mascot .philosophy-img {
         width: 100%;
@@ -2163,38 +2221,45 @@ Decided to color the icon itself as seen under*/
         object-fit: cover;
     }
 
+    /* Hides captions and floated pullquote on mobile for cleaner pacing */
     .philosophy-card figcaption,
     .pullquote {
         display: none;
     }
 
+    /* Resets left editorial offset on single-column mobile layout */
     .philosophy-content {
         padding-left: 0;
         min-width: 0;
     }
 
+    /* Scaled section heading on mobile */
     .section-title {
         font-size: 2rem;
         line-height: 1.15;
     }
 
+    /* Scaled philosophy paragraphs on mobile */
     .philosophy-text,
     .philosophy-text-lead {
         font-size: 0.85rem;
         line-height: 1.65;
     }
 
+    /* Scaled drop cap on mobile lead paragraph */
     .philosophy-text-lead::first-letter {
         font-size: 2.6rem;
         line-height: 0.9;
         margin-right: 0.5rem;
     }
 
-  /*workshop section queries*/
+/* Workshop section queries */
+    /* Workshop section outer padding on mobile */
     .workshop-section {
         padding: 3.5rem 1rem;
     }
 
+    /* Single-column workshop card layout on mobile */
     .workshop-container {
         grid-template-columns: 1fr;
         gap: 1.75rem;
@@ -2202,54 +2267,65 @@ Decided to color the icon itself as seen under*/
         border-radius: 0.625rem;
     }
 
+    /* Compact workshop photo height on mobile */
     .workshop-image-wrapper {
         height: 16rem;
     }
 
+    /* Prevents flex/grid text overflow in workshop column */
     .workshop-content {
         min-width: 0;
     }
 
+    /* Scaled workshop title on mobile */
     .workshop-section .section-title {
         font-size: 1.85rem;
         line-height: 1.15;
     }
 
+    /* Compact snowflake emblem in workshop card */
     #snowflake-icon {
         width: 1.5rem;
         height: 1.5rem;
         margin-bottom: 1rem;
     }
 
+    /* Compact workshop description on mobile */
     .workshop-intro {
         font-size: 0.85rem;
         line-height: 1.65;
         margin-bottom: 1.35rem;
     }
 
+    /* Tighter vertical spacing for workshop metadata rows */
     .workshop-details {
         gap: 0.75rem;
         margin-bottom: 1.25rem;
         padding-top: 1rem;
     }
 
+    /* Scaled workshop detail values on mobile */
     .detail-value {
         font-size: 0.88rem;
     }
 
+    /* Scaled secondary note inside workshop detail values */
     .detail-value small {
         font-size: 0.75rem;
     }
 
+    /* Compact spacing and padding for mobile third CTA button */
     .btn-third {
         margin-top: 1rem;
         padding: 1em 2em;
     }
 
-/*collections section queries*/
+/* Collections section queries */
+    /* Collections section vertical padding on mobile */
     .collections-section {
         padding: 1.5rem 0 2rem 0;
     }
+
     /* Stack header items and center-align on narrow screens */
     .collections-header {
         flex-direction: column;
@@ -2260,29 +2336,33 @@ Decided to color the icon itself as seen under*/
         gap: 0.85rem;
     }
 
+    /* Centers heading and subtitle stack on mobile */
     .collections-heading-group {
         align-items: center;
     }
-    
-    /* Scale down title for mobile screens*/
+
+    /* Scaled collections heading on mobile */
     .collections-title {
         font-size: 1.85rem;
         line-height: 1.15;
     }
 
+    /* Scaled collections subtitle on mobile */
     .collections-subtitle {
         font-size: 0.85rem;
     }
-    
-    /* Compact card photo height on mobile */
+
+    /* Compact collection card image height on mobile */
     .collections-photo {
         height: 15.5rem;
     }
 
+    /* Scaled collection card heading on mobile */
     .collection-card h2 {
         font-size: 1.25rem;
     }
 
+    /* Scaled collection card mood copy on mobile */
     .collection-card .mood {
         font-size: 0.75rem;
     }
@@ -2292,6 +2372,7 @@ Decided to color the icon itself as seen under*/
     display: none; /* Hides the 4-card-per-slide carousel on narrow screens */
     }
 
+    /* Horizontal scroll-snap gallery track for all 8 cards on mobile */
     .collections-mobile-track {
     display: flex; /* Turns the 8 cards into a single horizontal row instead of a vertical grid */
     flex-direction: row;
@@ -2303,27 +2384,24 @@ Decided to color the icon itself as seen under*/
     scrollbar-width: none; /* Hides native scrollbar in Firefox */
     }
 
+    /* Hides webkit scrollbar on mobile scroll-snap track */
     .collections-mobile-track::-webkit-scrollbar {
-    display: none; /* Hides native scrollbar */
+        display: none;
     }
 
-    /* Partial-width card per snap stop for horizontal scroll affordance */
+    /* Partial-width card per snap stop to signal horizontal swipe affordance */
     .collections-mobile-track .collection-card {
-    flex: 0 0 88%; /*Visible card leaves room for the next card edge, signaling horizontal swipe for high affordance */
+    flex: 0 0 88%; /*Visible card leaves room for the next card edge*/
     scroll-snap-align: center; /* Aligns each snapped card to the center of the viewport */
     }
 
-
-/*flourish divider queries*/
+    /* Hides decorative SVG flourish divider on mobile */
     .flourish-divider {
-    display: none;
-}
+        display: none;
+    }
 
-/*reviews section queries*/
-
-/*As calc() keeps the spacing proportional and consistent across devices
-I use max-width: calc(100% - 1.5rem) so the container scales fluidly with the screen while always keeping 1.5rem total side margin—0.75rem per side—
-so the card does not touch screen edges.*/
+/* Reviews section queries */
+    /* Fluid side margins and compact card styling for mobile reviews box */
     .reviews-section {
         max-width: calc(100% - 1.5rem);
         margin: 1rem auto 1.5rem auto;
@@ -2331,67 +2409,78 @@ so the card does not touch screen edges.*/
         border-radius: 1.25rem;
     }
 
+    /* Tighter spacing above mobile reviews heading */
     .review-header-box {
         margin-bottom: 0.75rem;
     }
 
+    /* Scaled top review prompt on mobile */
     .review-top-text {
         font-size: 0.88rem;
         line-height: 1.45;
         margin-bottom: 0.65rem;
     }
 
+    /* Scaled testimonials heading on mobile */
     .reviews-heading-center .section-title {
         font-size: 1.65rem;
         line-height: 1.15;
     }
 
+    /* Compact top margin for mobile reviews divider */
     .reviews-divider {
         margin-top: 0.45rem;
     }
 
+    /* Compact side padding for mobile review carousel arrows */
     .reviews-carousel {
         padding: 0 2.15rem;
     }
 
+    /* Compact mobile review card spacing and padding */
     .review-card {
         margin: 0.5rem 0;
         padding: 0.8rem 0.85rem;
     }
 
+    /* Scaled review stars on mobile */
     .review-stars {
         font-size: 0.78rem;
         margin-bottom: 0.35rem;
     }
 
+    /* Scaled review quote copy on mobile */
     .review-text {
         font-size: 0.88rem;
         line-height: 1.5;
         margin-bottom: 0.7rem;
     }
 
+    /* Scaled reviewer name on mobile */
     .review-author {
         font-size: 0.68rem;
     }
 
+    /* Scaled review category pill on mobile */
     .review-tag {
         font-size: 0.58rem;
         padding: 0.15rem 0.5rem;
     }
 
-/*contact section queries*/
+/* Contact section queries */
+    /* Stacks address and opening hours vertically on mobile */
     .contact-info {
-        flex-direction: column; /* Stacks address and opening hours vertically on mobile */
+        flex-direction: column;
         align-items: center;
         gap: 1.5rem;
     }
 
+    /* Hides embedded map on mobile to avoid scroll-trapping */
     .contact-map-frame {
-        display: none; /* Hides embedded map on mobile to avoid scroll-trapping and shorten vertical scroll */
+        display: none;
     }
 
-
-/*whatsapp icon query*/
+    /* Safe-area-aware floating WhatsApp button on mobile */
     .whatsapp-icon {
         right: 1rem;
         bottom: calc(1rem + env(safe-area-inset-bottom));
@@ -2400,148 +2489,161 @@ so the card does not touch screen edges.*/
         z-index: 900;
     }
 
+    /* Scaled WhatsApp badge icon on mobile */
     .whatsapp-icon img {
         width: 2.85rem;
         height: 2.85rem;
     }
 
-/*footer queries*/
-  .site-footer {
-    padding: 2rem 1.25rem 4.25rem 1.25rem;
-  }
+/* Footer queries */
+    /* Mobile footer padding with bottom clearance for WhatsApp button */
+    .site-footer {
+        padding: 2rem 1.25rem 4.25rem 1.25rem;
+    }
 
-  .footer-grid {
-    grid-template-columns: 1fr;
-    gap: 1.25rem;
-  }
+    /* Single-column footer grid on mobile */
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
 
-  .footer-tagline,
-  .footer-hours {
-    display: none;
-  }
+    /* Hides optional tagline and schedule lines in compact mobile footer */
+    .footer-tagline,
+    .footer-hours {
+        display: none;
+    }
 
-  .footer-col h4 {
-    margin-bottom: 0.5rem;
-  }
+    /* Tighter heading margin inside mobile footer columns */
+    .footer-col h4 {
+        margin-bottom: 0.5rem;
+    }
 
-  .newsletter-form {
-    flex-direction: column;
-    gap: 0.5rem;
-  }
+    /* Stacks newsletter input above submit button on mobile */
+    .newsletter-form {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
 
-  .newsletter-form button {
-    width: 100%;
-  }
+    /* Full-width newsletter submit button on mobile */
+    .newsletter-form button {
+        width: 100%;
+    }
 
-  .footer-bottom {
-    margin-top: 1.25rem;
-    padding-right: 0;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.35rem;
-    font-size: 0.8rem;
-  }
+    /* Left-aligned stacked copyright row on mobile */
+    .footer-bottom {
+        margin-top: 1.25rem;
+        padding-right: 0;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.35rem;
+        font-size: 0.8rem;
+    }
 
-  /* Stub pages*/
-  .stub-main {
-    padding: 2.5rem 1.25rem 4.25rem 1.25rem;
-  }
+/* Stub pages media query*/
+    .stub-main {
+        padding: 4.5rem 1.25rem 4.25rem 1.25rem;
+    }
 
-  .stub-main h1 {
-    font-size: 1.85rem;
-    line-height: 1.15;
-  }
+    /* Scaled stub page H1 on mobile */
+    .stub-main h1 {
+        font-size: 1.85rem;
+        line-height: 1.15;
+    }
 
-  .stub-main p {
-    font-size: 0.88rem;
-    line-height: 1.65;
-  }
+    /* Scaled stub page paragraph copy on mobile */
+    .stub-main p {
+        font-size: 0.88rem;
+        line-height: 1.65;
+    }
 
+    /* Vertical spacing on stub containers on mobile */
     .stub-page,
-  .stub-container,
-  main {
-    padding-left: 1.25rem;
-    padding-right: 1.25rem;
-  }
+    .stub-container,
+    main {
+        padding-top: 2.5rem;
+        padding-bottom: 4.25rem;  /* space from whatsapp icon */
+    }
 
-  .stub-page,
-  .stub-container {
-    padding-top: 2.5rem;
-    padding-bottom: 4.25rem; /* space from whatsapp icon */
-  }
+    /* Centered scaled stub headings on mobile */
+    .stub-title,
+    .stub-page h1 {
+        font-size: 1.85rem;
+        line-height: 1.15;
+        text-align: center;
+    }
 
-  .stub-title,
-  .stub-page h1 {
-    font-size: 1.85rem;
-    line-height: 1.15;
-    text-align: center;
-  }
+    /* Scaled stub body text on mobile */
+    .stub-subtitle,
+    .stub-text,
+    .stub-page p {
+        font-size: 0.9rem;
+        line-height: 1.6;
+    }
 
-  .stub-subtitle,
-  .stub-text,
-  .stub-page p {
-    font-size: 0.9rem;
-    line-height: 1.6;
-  }
-
-  .stub-grid {
-    grid-template-columns: 1fr;
-    gap: 1.25rem;
-  }
+    /* Single-column stub card grid on mobile */
+    .stub-grid {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
 
     /*adapting padding of workshop booking page*/
-  .booking-page .stub-main {
+    .booking-page .stub-main {
         padding-top: 1.75rem;
         padding-bottom: 4.25rem;
     }
 
-    /*reducing wreath keeping it centered*/
+    /* Scaled centered wreath emblem on mobile booking page */
     .booking-page .wreath-symbol {
         width: 4.25rem;
         margin: 0 auto 0.5rem auto;
     }
 
-    /*smaller subtitle*/
+    /*Smaller subtitle*/
     .booking-page .booking-subtitle {
         font-size: 1.05rem;
         margin-top: 0.35rem;
         line-height: 1.35;
     }
 
-    /*resizing confirmation box*/
+    /* Full-width booking confirmation card on mobile */
     .booking-page #confirm-booking {
         max-width: 100%;
         margin: 1rem auto;
         padding: 1.35rem 1.1rem;
     }
 
+    /* Scaled heading inside mobile booking confirmation card */
     .booking-page #confirm-booking h2 {
         font-size: 1.65rem;
     }
 
-    /*resizing form and using 1rem (16px) over inputs to prevent automatic zooms on mobile */
+    /* Full-width booking form container on mobile */
     .booking-page #booking-form {
         max-width: 100%;
         padding: 1.25rem 1.1rem;
         gap: 0.9rem;
     }
 
+    /* 1rem font size prevents automatic iOS input zoom on focus */
     .booking-page .form-row input,
     .booking-page .form-row select {
         padding: 0.65rem 0.75rem;
         font-size: 1rem;
     }
 
-  .fioremma-carousel {
+    /* Compact lateral arrow padding for mobile gallery carousel */
+    .fioremma-carousel {
         max-width: 100%;
         padding-left: 2.65rem;
         padding-right: 2.65rem;
     }
 
+    /* Full-width inner carousel track on mobile */
     .fioremma-carousel .carousel-inner {
         max-width: 100%;
     }
 
+    /* Compact touch target size for mobile gallery carousel controls */
     .fioremma-carousel .carousel-control-prev,
     .fioremma-carousel .carousel-control-next {
         width: 2.25rem;
@@ -2549,27 +2651,31 @@ so the card does not touch screen edges.*/
     }
 }
 
-
-/* MAX WIDTH: 576 PX - CONTACT SECTION MEDIA QUERIES */
+/* Small mobile breakpoint (<= 576px): contact section adjustments */
 @media (max-width: 576px) {
+    /* Compact contact section height and padding on narrow phones */
     .contact-section {
         min-height: 28rem;
         padding: 2.5rem 1rem;
     }
 
+    /* Compact border padding around contact title box on narrow phones */
     .contact-box {
         padding: 0.8rem 1.4rem;
     }
 
+    /* Allows opening-hours list to shrink below 19.5rem on very narrow screens */
     .hours-list {
-        min-width: 100%; /* Overrides desktop 19.5rem min-width to prevent horizontal overflow on very narrow screens */
+        min-width: 100%;
         font-size: 0.84rem;
     }
 
+    /* Tighter column gap between day and hours on narrow screens */
     .hours-row {
         gap: 1rem;
     }
 
+    /* Slightly larger contact address text for readability on narrow screens */
     .contact-text {
         font-size: 0.92rem;
     }

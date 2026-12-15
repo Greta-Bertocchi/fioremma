@@ -34,7 +34,7 @@ body.season-christmas .stub-page .website-header .hamburger span {
 }
 
 
-/* High-contrast white header elements over crimson scrolled or stub header */
+/* High-contrast white header elements over red scrolled or stub header */
 body.season-christmas .website-header.scrolled .nav-menu a,
 body.season-christmas .stub-page .website-header .nav-menu a {
     color: #ffffff;
@@ -79,7 +79,7 @@ body.season-christmas .stub-page .website-header {
 
 /* Christmas mode: switches ticker banner to red with gold border */
 body.season-christmas .ticker-banner {
-    background-color: #8a0000; /* Festive crimson */
+    background-color: #8a0000; /* Festive red */
     color: #ffffff;
     border-bottom-color: rgba(255, 220, 166, 0.25);
 }
@@ -141,21 +141,38 @@ body.season-christmas .philosophy-section {
     background-color: rgba(50, 110, 64, 0.3);
 }
 
-/* Crimson section subtitles */
+/* Red section subtitles */
 body.season-christmas .philosophy-content .section-subtitle,
 body.season-christmas .section-subtitle {
     color: #8a0000;
 }
 
-/* Gold hairline borders on cards and containers */
+/* Philosophy heading: dark evergreen for "Beauty lies in", festive red for "simple things" */
+body.season-christmas .philosophy-content .section-title {
+    color: #3C4A3C;
+}
+
+body.season-christmas .philosophy-content .section-title span {
+    color: #8a0000;
+}
+
+/* Philosophy drop cap and pullquote left border in festive red */
+body.season-christmas .philosophy-text-lead::first-letter {
+    color: #8a0000;
+}
+
+body.season-christmas .pullquote {
+    border-left-color: #8a0000;
+}
+
+/* Gold borders on cards and containers */
 body.season-christmas .philosophy-card,
 body.season-christmas .workshop-container,
-body.season-christmas .collection-card,
-body.season-christmas .reviews-container {
+body.season-christmas .collection-card {
     border: 1px solid rgba(180, 137, 62, 0.5);
 }
 
-/* Crimson labels, tags, and pullquotes with gold left accent */
+/* red labels, tags, and pullquotes with gold left accent */
 body.season-christmas .detail-label,
 body.season-christmas .collection-card .tag,
 body.season-christmas .pullquote {
@@ -176,10 +193,6 @@ body.season-christmas .collection-card .tag .xmas-only,
 body.season-christmas .collection-card h2 .xmas-only,
 body.season-christmas .collection-card .mood .xmas-only {
     display: inline;
-}
-
-body.season-christmas .pullquote {
-    border-left-color: #b4893e;
 }
 
 /* --- Buttons & Footer --- */
@@ -212,7 +225,7 @@ body.season-christmas .btn-secondary:hover {
     background-color: rgba(179, 0, 0, 0.08);
 }
 
-/* Crimson footer with warm cream/gold typography */
+/* red footer with warm cream/gold typography */
 body.season-christmas .site-footer {
     background-color: #8a0000;
     color: #ffdca6;
